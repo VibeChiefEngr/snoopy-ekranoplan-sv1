@@ -41,3 +41,9 @@ Notes:
 - Bed-fit: 23 printed parts, all single valid solids, all fit 220×220×250. fdm-dfam: shoe needs supports under the tongue and plate-on-bed (0.3 mm detent nubs); towers as-modelled with supports; lids X-180, zero overhangs. No CAD geometry change from dfam.
 - Frozen as the Rev A baseline. Archive: `releases/revA/` with SHA256SUMS. Open physical checks: weigh packs, splash-test the cam lid, time a swap, coupon drop test, measure laser kerf. Nothing purchased.
 
+
+## 2026-12-16 - pitot/airspeed-loss safe return
+
+- Enabled the pitot/airspeed-loss safe return for SV1: on a latched pitot loss the estimator holds the last good airspeed and blends it into the GPS-minus-wind synthetic airspeed over 2.5 s, the director settles, turns home, flies back at 13 m/s and cuts power 57 m from the launch point for the standard flare.
+- Config: regression/config/control_tuned.toml [modular_V1] PL_* and [sensors_V1] pitot_hold_s / pitot_lost_debounce_s / baro_aid; SNP_PLEN = 1 in the generated SV1 param file.
+- Regression 129 PASS / 17 INFO (T9 12/12 PASS: engage 0.30 s, min float gap 63.3 mm, min speed 1.23 x stall, rest 1.40 m from launch). Lua SIL 30/30 PASS.

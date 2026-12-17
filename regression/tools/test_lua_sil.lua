@@ -165,6 +165,54 @@ boot_case("lua:ahrs_unhealthy", function(s, c) c.ahrs_ok = false end, false)
 boot_case("lua:servo94_duplicated", function(s, c) s.SERVO5_FUNCTION = 94 end, false)
 boot_case("lua:surface_ibit_not_run", function(s, c) s.SNP_IBT_OK = 0 end, false)
 
+-- ---- pitot/airspeed-loss safe return (SNP_PLEN = 1): hold/blend continuity, latch, one CRITICAL STATUSTEXT, SETTLE -> TURN/RETURN -> LAND (power cut + flare)
+local function pl_case(name, psi0, pn0, check)
+    local ok, msg = pcall(function()
+        local pf1 = readparam(GEN .. "/snoopy_v1.param")
+        local store = {}; for k, v in pairs(pf1) do store[k] = v end; store.SNP_INITM = 4
+        assert(store.SNP_PLEN == 1, "SV1 param file must enable SNP_PLEN")
+        local cur = { t = 0, h_est = 0.11, hdot_est = 0, v_est = 14.0, phi = 0, theta = 0.03, psi = psi0, az_est = 0, tof_ok = 1, armed = true, vn = 14.0 * math.cos(psi0), ve = 14.0 * math.sin(psi0), pn = pn0, pe = 0.0 }
+        store.SNP_VEH = 1; store.SNP_HCMD = 0.11; store.SNP_VCMD = 14.0
+        local upd, rec = load_fc(store, cur)
+        local vprev, vstep, phases, lat = 14.0, 0.0, {}, nil
+        for k = 1, 20 * 60 do
+            cur.t = k * 0.05
+            if cur.t > 1.0 then cur.pitot_ok = false; cur.v_est = 0 / 0 end
+            cur.pn = cur.pn + cur.vn * 0.05; cur.pe = cur.pe + cur.ve * 0.05
+            store.SNP_HCMD = 0.11; store.SNP_VCMD = 14.0; store.SNP_PSIEN = 0; store.SNP_TCLS = 0; store.SNP_MREQ = 0; store.SNP_PCUT = 0
+            upd()
+            local S = SNOOPY_FC; local v = S.B.v; vstep = math.max(vstep, math.abs(v - vprev)); vprev = v
+            phases[S.PL.phase] = true
+            if S.M.mode == 6 and not lat then lat = cur.t end
+        end
+        check.final(SNOOPY_FC, rec, vstep, phases)
+    end)
+    if not ok then nerr = nerr + 1; nfail = nfail + 1; results[#results + 1] = "pl " .. name .. " ERROR " .. tostring(msg) else results[#results + 1] = "pl " .. name .. " PASS" end
+end
+local function PL_D_CUT_CFG()
+    local f = assert(io.open(GEN .. "/snoopy_fc.lua")); local src = f:read("a"); f:close()
+    return tonumber(src:match("PL = {[^}]-D_CUT = ([%d%.]+)"))
+end
+local function count_sev(rec, txt) local n = 0; for _, m in ipairs(rec.text) do if m == txt then n = n + 1 end end; return n end
+pl_case("loss_aligned_to_home", math.pi, 400.0, { final = function(S, rec, vstep, ph)
+    assert(S.PL.latched and S.PL.conf == 0, "latched, confidence decayed to 0")
+    assert(vstep < 0.6, "airspeed estimate must stay continuous (max step " .. vstep .. ")")
+    assert(ph[1] and ph[3] and ph[4] and not ph[2], "SETTLE -> RETURN -> LAND with no turn when already within 20 deg of home")
+    assert(count_sev(rec, "PITOT LOST: HOLD/SYNTH ASPD, RTL ENGAGED") == 1, "exactly one engage message")
+    assert(count_sev(rec, "PITOT LOST: RTL LAND, POWER CUT") == 1, "one land message")
+    assert(S.M.mode == 6 and S.FD.pcut and S.FD.mreq == 1, "FLARE with power cut")
+    local dc = PL_D_CUT_CFG()
+    assert(S.PL.d_cut_at <= dc and S.PL.d_cut_at > dc - 4.0, "cut at PL_D_CUT " .. tostring(dc) .. ", got " .. tostring(S.PL.d_cut_at))
+    assert(S.FD.v_cmd <= 13.0 + 1e-9, "speed commanded <= PL_V_RTL")
+end })
+pl_case("loss_heading_away_turns", 0.0, 300.0, { final = function(S, rec, vstep, ph)
+    assert(ph[1] and ph[2], "SETTLE -> TURN when pointing away from home")
+    assert(count_sev(rec, "PITOT LOST: HOLD/SYNTH ASPD, RTL ENGAGED") == 1, "exactly one engage message")
+    assert(count_sev(rec, "PITOT LOST: RTL TURN") == 1, "turn message")
+    local w = 0; for _, m in ipairs(rec.text) do if m:find("RTL ACTIVE", 1, true) then w = w + 1 end end
+    assert(w >= 1, "periodic WARNING reminder")
+end })
+
 for _, l in ipairs(results) do print(l) end
 print(string.format("GEA max |dLua-Julia|: all scenarios %.3e  T10 scenarios %.3e  (worst: %s)", GEAMAX.all, GEAMAX.t10, GEAMAX.where))
 print(string.format("LUA SIL SUMMARY: %d checks, %d failed, %d runtime errors (%s)", #results, nfail, nerr, _VERSION))

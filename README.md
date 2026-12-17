@@ -16,7 +16,7 @@ Aerospace-style V-model verification cycle for the SV1 airframe: T0 IBIT, T1 sta
     julia --startup-file=no run_regression.jl --out runs/<id>        # scorecard.json + REGRESSION_REPORT.md + traces
     JULIA=julia LUA=lua5.4 bash tools/autocode_sil.sh               # ArduPilot param + Lua autocode (twice, byte-identical check) + Lua SIL parity
 
-Julia 1.13 stdlib only; Lua 5.4 for the SIL harness. Units are SI inside (m, s, kg, N, rad); reports use mm, deg, A, V where noted. Baseline at this snapshot: 134 gates, 117 PASS / 17 INFO, 0 WARN / 0 FAIL; Lua SIL 28/28 PASS.
+Julia 1.13 stdlib only; Lua 5.4 for the SIL harness. Units are SI inside (m, s, kg, N, rad); reports use mm, deg, A, V where noted. Baseline at this snapshot: 134 gates, 117 PASS / 17 INFO, 0 WARN / 0 FAIL; Lua SIL 28/28 PASS. With the pitot/airspeed-loss safe return enabled (2026-12-16): 146 gates, 129 PASS / 17 INFO, 0 WARN / 0 FAIL (new T9 pitot-loss safe-return test, 12 gates, all PASS); Lua SIL 30/30 PASS (adds the 2 pitot-lost checks on the SV1 param file).
 
 ## Publishing check
 

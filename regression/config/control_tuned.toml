@@ -184,3 +184,21 @@ K_HP = 50.0     # was 40.0: stiffer proportional term recovers the tracking lost
 
 [sensors_V1]
 est_omega = 2.2   # was 2.5 (shared): lower ToF-glint-to-height-estimate bandwidth -> T7 glint estimate error 15.7 -> ~14.2 mm
+
+# [2026-12-16] pitot/airspeed-loss hold/blend + latch + baro-aided height
+pitot_hold_s = 2.5            # s: hold the last valid airspeed with confidence decaying linearly 1 -> 0 over this window, blended into the synthetic airspeed (GPS ground velocity - held wind vector)
+pitot_lost_debounce_s = 0.10  # s: pitot invalid (NaN / out of range / spike / inconsistent with GPS) for TVA 0.15 s + this -> fault LATCHED, warning, safe return
+baro_aid = 1                  # 1: when latched and the ToF is invalid, pull the IMU height toward the baro height (bounds the accel-bias drift)
+
+# ---- [2026-12-16] pitot/airspeed-loss safe return enabled for SV1
+[modular_V1]
+PL_ENABLE = 1         # pitot-lost safe-return director (src/facs/facs_pitot_rtl.jl)
+PL_V_RTL = 13.0       # m/s return speed (cruise 14.0): >= 1.2 x the 10.2 m/s minimum, so the worst blind gust (-1.5 m/s) still leaves 1.13 x Vmin
+PL_DH = 0.010         # m ground-effect margin added to the height command while blind (SETTLE/TURN/early RETURN); the 110 mm cruise requirement is NOT changed
+PL_SETTLE_S = 2.5     # s keep heading while the airspeed confidence decays (= pitot_hold_s) before turning home
+PL_TURN_CLASS = 1     # 0 large (IGE, 8 deg) / 1 medium (20 deg pop-up) / 2 tight (30 deg pop-up)
+PL_D_CUT = 57.0       # m from the launch point (latency-compensated GPS): power cut + standard flare. SV1 T9 sweep 54-60 m: 56-60 PASS, smallest rest distance 1.40 m at 57
+PL_DH_OFF_DIST = 15.0 # m before the cut the height margin is ramped out
+PL_DV_RATE = 1.0      # (m/s)/s speed ramp
+PL_DH_RATE = 0.04     # m/s margin ramp
+PL_MSG_PERIOD = 5.0   # s STATUSTEXT reminder period
