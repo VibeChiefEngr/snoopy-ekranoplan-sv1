@@ -1,0 +1,15 @@
+{
+ "formers_sheets": 1,
+ "formers_cut_mm": 11388.917889518556,
+ "rib_cut_mm": {
+  "t1p6": 12807.739933657871,
+  "t1p5": 824.5876429414228,
+  "t3p0": 2082.3195365165625
+ },
+ "rib_minutes": 42.50156810874344,
+ "ply_minutes": 199.30606306657472,
+ "laser_hours_B": 5.239165342131894,
+ "laser_hours_wing_tail": 0.9208673090227747,
+ "laser_hours_wing": null,
+ "note": "x1.3 for engraving, travel and re-runs; speeds are the skill starting values (unverified)"
+}

@@ -1,0 +1,561 @@
+     WSEAS TRANSACTIONS on FLUID MECHANICS                                                  Karl Zammit, Howard Smith,
+     DOI: 10.37394/232013.2024.19.5                                           Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+         Vortex Lattice CFD Application and Modeling Validation for
+                          Ground Effect Aircraft
+
+    KARL ZAMMIT, HOWARD SMITH, NOEL SIERRA LOBO, IOANNIS K. GIANNOPOULOS
+                         Centre of Excellence for Aeronautics,
+                   School of Aerospace, Transport and Manufacturing,
+                                 Cranfield University,
+                                 Cranfield, MK43 0AL
+                                 UNITED KINGDOM
+
+Abstract: - This paper explores the application of vortex lattice computational fluid dynamics method capability
+to model aircraft flight near to ground, utilizing the ground effect. Computational results were correlated with
+existing analytic formulations and benchmarked against experimental data from the public domain. A case
+aerodynamics design study was formed, based on the Russian A-90 Orlyonok Ekranoplan wing. The study
+provided a verification and a validation step towards advancing ground effect aircraft turnaround conceptual
+and preliminary design time, using the rapid aerodynamics results generation vortex lattice CFD method.
+
+Key-Words: - Ekranoplan, CFD, Vortex Lattice method, AVL, Flight Ground Effect, A-90 Orlyonok.
+
+Received: December 27, 2023. Revised: January 21, 2024. Accepted: February 1, 2024. Published: February 9, 2024.
+
+
+
+1    Introduction                                                and a flight height corresponding to 20% of the
+Wing-in-ground, WIG-craft, are aircraft vehicles                 wing-chord length. In this In-Ground-Effect region
+that fly near a surface, mostly above water surfaces.            (IGE), the flow experiences significant constriction
+The vehicles make use of the Ground Effect (GE)                  in the vertical direction, leading to a predominantly
+being the increased lift curve slope and reduced                 two-dimensional flow with restricted vertical
+induced drag of the main lifting surfaces, [1].                  freedom. The second zone is referred to as the
+     GE effects are broadly understood as wing-span              region between one wing-chord length and ten
+and wing-chord effects, [1]. The wing-span                       wing-span lengths above the ground. Within this
+dominant GE is directly related to a reduction in the            zone, the wing’s span dominates the model. Inviscid
+induced drag, which is proportional to the wing’s                flow models are commonly employed in this region
+spanwise length. When a wing is close to the                     and demonstrate a marginal increase in the Lift to
+ground, there is insufficient space for the full                 Drag ratio (L/D), compared to the Out-of-Ground-
+development of wingtip vortices. Consequently, air               Effect (OGE) flight. A combination of the two
+pressure leakage from under the wing to the upper                models is necessary to accurately capture the
+section is reduced. Additionally, the ground’s effect            aerodynamic behavior of wings operating in the
+pushes the vortices outwards, effectively artificially           region between 20% - 100% of chord length, [4].
+increasing the wing’s aspect ratio beyond its                    Above ten wing-span lengths, free-flight models
+geometric value.                                                 used in conventional aerodynamic theory for aircraft
+     The wing-chord dominant GE involves an                      design are applicable.
+increase in static pressure of the oncoming air                      Distinct wing designs can be observed for WIG
+beneath the wing, which could be further enhanced                craft throughout history. Russian Ekranoplans such
+by utilizing wingtip side plates, [2]. The chord-                as the Korabl Market, the A-90 Orlyonok, and the
+dominant GE enables the wing to generate more lift               Lun-class craft, used a low aspect ratio straight wing
+per unit area, resulting in a higher lift coefficient for        with minimal taper and twist. In contrast, the
+the same power input, [1].                                       German RFB X-114 and Chinese XTW had wings
+     The distance between the wing and the ground                with a significantly low aspect ratio, a very high
+influences many of the effects experienced during                taper ratio, slightly sweptback leading and trailing
+flight. Three distinct models have emerged from the              edges, and an appreciably large wing setting angle.
+literature, each focused on a specific height zone               More recent WIG craft designs include the soon-to-
+above the surface, [3], [4]. The first zone is the               enter service Viceroy Seaglider by Regent, which
+operational region between the surface boundary                  has a noticeably different wing planform with a high
+
+
+
+     E-ISSN: 2224-347X                                      49                                        Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                                Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                                         Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+aspect ratio and quasi-organic shape. A part of the
+aviation industry has shown interest in the                                                                            (2)
+development of WIG-craft. The study below
+showcases the use of computational time-efficient
+aerodynamics tools capable of rapid design
+evaluation, mostly applicable to the early
+aerodynamic iterative aircraft design.
+                                                                                                                       (3)
+
+2 Ground Effect Flight
+At the early aircraft design stages, namely at the
+conceptual and initial design stages, a parametric
+design space of all the aircraft features to be                    It has been noted in [10], that eq.(3) tends to
+determined is explored, for configuring the most              significantly underpredict the induced drag for h𝑐̅/b
+important variables from the design perspective. To           < 1.
+reach an optimum set of design parameters framed
+by several constraints, usually rapid evaluation,             2.1.2 Induced Drag GE Influence Ratio
+lower fidelity analysis computational tools are               The induced drag coefficient over the lift coefficient
+employed. There are key aspects to be considered              squared IGE to that OGE shown eq.(4), is referred
+upon selecting such tools, namely, time efficiency            to as the induced-drag ground effect influence ratio,
+and results accuracy relative to the maturity level of        [10].
+the design stage.
+    The study herein, aimed at providing validation
+and verification insights in the utilization of Vortex
+Lattice computational fluid dynamics method                                                                            (4)
+(VLM) applied to WIG-craft. For that purpose,
+various analytical formulations and experimental
+data were benchmarked against the numerically                     Reference [10], derived several closed-form
+VLM derived solutions.                                        relations to estimate the induced drag and lift
+                                                              coefficients IGE. Starting from a review of earlier
+2.1 Analytical Formulations                                   equations, their first contribution improved the
+A thorough review of the analytical formulations of           approximation given in [7], by slightly modifying
+a wing IGE shed light on various metrics for                  the coefficients in eq.(5).
+efficiency comparison. The equations listed below-
+maintained adherence to the operational parameters
+analyzed in [5]. The main parameter utilized is the                                                                    (5)
+ratio of the height of the mean aerodynamic chord
+from the ground {hc} to the wingspan {b}, denoted                 Equations (6) and (7), followed as a closed-form
+herein by h𝑐̅/b.                                              relation for the induced drag IGE influence ratio,
+                                                              verified via a comparison with results obtained from
+2.1.1 Induced Drag GE Reduction Factor                        numerical lifting-line solutions.
+Derived from reference [6], various closed-form
+relations are available in literature that can be used
+to estimate the effect of IGE flight on the induced
+drag. The drag reduction factor, [7], shown in                                                                         (6)
+eq.(1), is the ratio of the induced drag in IGE flight
+condition versus the OGE one. The equations
+presented in [8], [9] for wings IGE are re-iterated
+below in eq.(2) and eq.(3).                                                                                            (7)
+
+                                                   (1)            Noting that eq.(6) agrees mostly only at small
+                                                              angles of attack, the correction factor {βD} in eq.(8)
+                                                              is applied by multiplying the result of eq.(6) to
+
+
+
+
+    E-ISSN: 2224-347X                                    50                                        Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                               Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                                        Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+increase the accuracy for higher angles of attack,              For non-dimensional ground flight distance
+[10].                                                       of h𝑐̅/b < 1 and for small free-air lift
+                                                            coefficients, experimental evidence highlights
+                                                            the need to account for the wing thickness when
+                                                 (8)        evaluating the GE on lift, [11]. The
+                                                            approximation for the wing thickness correction
+                                                            given by eq.(14), is suggested in the absence of
+2.1.3 Lift GE Influence Ratio                               experimental data.
+The ratio of the induced drag coefficient over the
+lift coefficient squared IGE to that OGE shown in
+eq.(9), is referred to as the induced-drag ground                                                                     (14)
+effect influence ratio, [10].
+                                                                 It is important to note that, in the context of the
+                                                 (9)        presented ESDU method, eq.(14) assumes the
+                                                            retraction of any high-lift devices at the same
+                                                            aircraft incidence
+Derived in [10], K3 is presented in eq.(10).
+                                                            2.2 Computational Tools
+                                                            Various aerodynamic computational solvers can be
+                                               (10)         employed in the design synthesis of aircraft design.
+                                                            The Navier-Stokes equations with turbulence
+                                                            modeling could potentially offer the most realistic
+                                               (11)         prediction of the aerodynamic forces and moments
+                                                            for complex geometries, [13]. Implementing Navier
+                                                            Stokes solvers can be quite computationally time
+    A correction factor to improve the accuracy at          inefficient, particularly when such tools are
+high lift coefficients was also suggested, [10], and        implemented within multivariable design synthesis
+given in eq.(12).                                           optimization processes, [14].
+                                                                 The inviscid Euler equations, derived by
+                                                            eliminating diffusion terms from the Navier-Stokes
+                                               (12)         equations, allow for the solution of rotational, non-
+                                                            isentropic shock flows, predicting well enough
+                                                            phenomena such as wave drag, [15]. Nonetheless,
+    ESDU 72023, [11], presented another equation            Euler solvers cannot predict viscous drag and are
+formed from the contribution of several studies,            computationally expensive due to the need to solve
+such as that documented in [12], to estimate the            at least five coupled first-order partial differential
+increment to the lift coefficient due to the ground         equation,s [16].
+effect given by eq.(13). The derivation of each                  A need for lower fidelity yet faster aerodynamic
+parameter may be found in the ESDU method, [11].            solvers is present, provided by non-linear and linear
+                                                            potential flow solvers. Linear potential flow codes
+                                                            based on the Laplace equations, are solved using
+                                                            panel or Vortex Lattice Method (VLM).
+                                                                 Panel methods provide an approximate solution
+                                                            distributed over the geometry’s surface and can be
+                                                            enhanced by higher-order modeling and the
+                                                            inclusion of lifting capability, unsteady flows, and
+                                               (13)         boundary layer effects, [17]. VLMs solve the
+                                                            Laplace potential flow equations using singularities
+                                                            on the mean surface of the geometry, [18].
+                                                            However, VLMs and panel methods cannot handle
+                                                            turbulence, viscosity, and flow separation, [17],
+                                                            [18]. Nonetheless, VLMs are computationally
+                                                            efficient and are currently widely used in the aircraft
+
+
+
+
+    E-ISSN: 2224-347X                                  51                                         Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                                  Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                                           Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+conceptual and initial design phases, [18], as well as         suction towards the ground, [1], the NACA0012
+in other similar fields of engineering, [19].                  profile was used due to the lack of other publicly
+                                                               available test data.
+2.2.1 Short Survey on VLM Aerodynamic Tools                         An identical wing to the experimental survey
+For the present study, several open-source panel               was constructed in AVL, having a chord of 63mm
+methods and VLMs were surveyed, including                      and a span of 400mm. The flight parameters were
+WINGBODY, PANAIR, XFLR5, and the Athena                        set at a flow velocity of V∞=20ms-1, air density of
+Vortex Lattice, AVL software platforms.                        ρ∞=1.225kgm-3, and viscosity of μ∞=1.75×10-5kgm-
+     WINGBODY [20], is a panel method useful for                s , which resulted in Re≈8.8×10-5. The
+                                                               1 -1
+
+simple 3D geometry analysis at subsonic and                    experimental study was performed for angles of
+supersonic conditions, though it lacks modeling                attack {𝛼} between -8° to 18°, at five non-
+capabilities for wing twists and complex geometries            dimensional heights h𝑐̅/b equal to 0.4, 0.6, 0.8, 1.0
+with multiple sections.                                        and 1.5. The value of h𝑐̅/b at 1.5 was considered
+     PANAIR [21], is a higher-order panel method               OGE by [5].
+that supports the analysis of complex 3D geometries                 Results convergence testing was conducted for
+in subsonic and supersonic aerodynamics. However,              the numerical VLM models generated grids via
+it has limited aero-foil options and cannot predict            systematic refinement of the discretisation of the
+flow characteristics accurately for configurations             wing, to ensure that the solution is independent of
+with different total pressures. Moreover, it requires          the element size. The results of the mesh sensitivity
+a commercial pre-processor for modeling flight                 are shown in Figure 1, Figure 2, Figure 3, Figure 4,
+control surfaces.                                              Figure 5 and Figure 6, in terms of calculated lift,
+     XFLR5 [22], is an aerodynamic suite that                  drag, and moment coefficients {CL, CD, Cm} for the
+incorporates both VLM and 3D panel methods and                 NACA0012 3D VLM modeled aerofoil section,
+allows the modeling of more complex                            versus a number of elements used and for angles of
+configurations at various angles of attack.                    attack {𝛼} from -5° to +5°. The chart abscissa
+Nevertheless, it involves complicated geometric                values are the coefficients residuals, namely the
+manipulation to swiftly model control surfaces and             actual coefficient subtracted from the average value
+lacks explicit stability and control derivatives.              of the coefficients calculated from the sum of the
+     The AVL method, [23], is based on VLM. It                 tests for various numbers of elements at that angle
+supports aerodynamic analysis of simple and                    of attack. The charts are interpreted in terms of the
+complex geometries at subsonic conditions. It offers           coefficient attaining a constant value after a certain
+quasi-steady      flow     analysis    and     includes        number of elements used in the mesh, an indication
+compressibility effects. AVL’s open-source nature              of the results being mesh independent, as well as the
+allows for remote operation, and it effectively                magnitude of the attained value being a measure of
+investigates geometric and aerodynamic twists and              the residual error. The numerical tests were
+control surface deflections, providing stability and           performed for OGE as well as for IGE at h𝑐̅/b =0.4.
+control derivatives without additional manipulation,                The numerical mesh discretization sensitivity
+[17], [23]. To capture the effects of ground effect,           testing, Figure 1, Figure 2, Figure 3, Figure 4,
+AVL has the capability of setting up a symmetry                Figure 5 and Figure 6, showed convergence of the
+plane whereby while the aerodynamic implications               results for the coefficients in question after a certain
+of ground effect are taken into account, the forces            number of elements and above. For the IGE
+are not calculated on the image surfaces. This                 scenario, a slightly increased number of elements
+method is similar in principle to the method in [24],          were required compared to OGE cases.
+where the study explores reducing induced drag in
+wings by employing an imaging method to estimate
+the drag reduction factor.
+
+2.2.2 Experimental Verification
+The VLM verification exercise was based on the
+findings of [5], which provided wind tunnel
+experimentally derived aerodynamic properties of a
+3D finite rectangular wing of NACA0012 profile at
+relatively lower Reynold’s numbers. Although a
+symmetrical aerofoil profile is generally not
+recommended for WIG-craft to avoid possible
+
+
+
+    E-ISSN: 2224-347X                                     52                                         Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                   Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                            Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+Fig. 1: NACA0012, OGE residuals CL               Fig. 4: NACA0012, IGE (h𝑐̅/b=0.4) residuals CL
+
+
+
+
+Fig. 2: NACA0012, OGE residuals CD,i             Fig. 5: NACA0012, IGE (h𝑐̅/b=0.4) residuals CD,i
+
+
+
+
+Fig. 3: NACA0012, OGE residuals Cm               Fig. 6: NACA0012, IGE (h𝑐̅/b=0.4) residuals Cm
+
+
+                                                 3 Results
+                                                 3.1 Analytic Formulations Correlations
+                                                 The induced drag reduction factor, K1, the induced
+                                                 drag ground effect influence ratio, K2, and the lift
+                                                 ground effect influence ratio, K3, of para 2.1 herein,
+                                                 were evaluated and displayed in Figure 7, Figure 8
+
+
+
+
+    E-ISSN: 2224-347X                       53                                        Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                           Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                                    Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+and Figure 9. The results refer to the NACA0012              It can be observed that the results generated by
+wing section described in para 2.2.2 herein, as a        the AVL VLM method correlate relatively well with
+function of the nondimensional height, h𝑐̅/b. The        the results from analytical formulations, for higher
+numerical results from AVL were superimposed on          values of the non-dimensional distance from the
+the figures as well.                                     ground. The closer the distance to the ground, the
+                                                         larger the deviation of the parameters in question.
+
+                                                         3.2 Experimental Results Benchmark
+                                                         The variation of lift and drag coefficients from the
+                                                         work of [5], were benchmarked against AVL results
+                                                         and are shown in Figure 10 and Figure 11. Given
+                                                         that AVL is recommended for small angles of
+                                                         attack, [23], simulations run in the range -8°≤ 𝛼
+                                                         ≤+8° and for the non-dimensional height off the
+                                                         ground plane dictated in para 2.2.2.
+
+
+
+
+Fig. 7: NACA0012, K1
+
+
+
+
+                                                         Fig. 10: NACA0012, CL, experimental vs AVL
+
+
+
+
+Fig. 8: NACA0012, K2
+
+
+
+
+                                                         Fig. 11: NACA0012, CD, experimental vs AVL
+
+                                                             The graphs revealed the congruence in the
+                                                         trends between the VLM results and the
+                                                         experimental data for the angles of attack range of
+                                                         interest. There are certainly deviations to be noted,
+                                                         related mostly to the negative angles:
+                                                             In terms of the lift curves, the experimental data
+                                                         have not captured a substantial increase in the lift
+Fig. 9: NACA0012, K3                                     curve slope upon varying the h𝑐̅/b distance, as
+
+
+
+    E-ISSN: 2224-347X                               54                                        Volume 19, 2024
+     WSEAS TRANSACTIONS on FLUID MECHANICS                                                 Karl Zammit, Howard Smith,
+     DOI: 10.37394/232013.2024.19.5                                          Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+theory would require and evident for the VLM
+simulations; the almost linear experimentally
+derived lift coefficient were shown to be transposed
+upwards rather than having a bigger inclination for
+smaller values of h𝑐̅/b; the VLM results were more
+congruent with what theory is dictating for the
+ground effect change in the lift curve slope; at zero
+angle of attack a more profound positive value for
+the lift coefficient was captured in the experiments;
+there are also a less aggressive lift curve slope than
+the VLM derived ones; for the zero angle of attack
+cases, the VLM showed a small increase in the lift,
+if at all, almost indifferent to the h𝑐̅/b distance; for
+the drag plot, the values spread across tenths of drag
+counts so the relative importance of properly
+assessing the drag seems crucial; in general, the
+experimental data show an aggressive trend for the
+negative angles of attack and a larger band of spread
+depending on the h𝑐̅/b distance; it is fair to suggest          Fig. 13: A-90 Orlyonok 2D normalized chord length
+that the results for drag, whether they have been               wing profile
+deducted from the experiments or from the
+simulations, are to be used only for comparative                     The analysis flow velocity was set to the
+initial design studies.                                         Orlyonok’s cruise speed of 104 ms-1, [4], while the
+                                                                operational height was set to the typical value of
+3.3 The A-90 Orlyonok Wing Case Study                           h𝑐̅/b = 0.4 for this WIG-craft. Given the differences
+Following the analytical results correlation and the            between the NACA0012 to the A-90 aerofoil
+experimental results benchmark against the VLM                  profile, area, and operational speed, the impact on
+computational method for a symmetric rectangular                wing discretisation was re-assessed. A grid
+wing, the required adjustments were made to                     dependence study was conducted for a typical range
+simulate the wing of the A-90 Orlyonok WIG-craft.               of angles of attack, with the updated operational
+The geometry of the wing profile and planform of                parameters and geometry shown in Figure 14, the
+the A-90 Orlyonok was found in [25] and is                      results of which are presented in Figure 15, Figure
+illustrated in Figure 12 and Figure 13.                         16 and Figure 17.
+
+
+
+
+Fig. 12: A-90 Orlyonok 3D wing representation                   Fig. 14: Mesh sensitivity analysis for the A-90 wing
+
+
+
+
+     E-ISSN: 2224-347X                                     55                                        Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                             Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                                      Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+                                                           approximately. The proposed grid was considered
+                                                           appropriate for the given purpose to ensure accuracy
+                                                           and reliability for subsequent parametric design
+                                                           analyses.
+
+
+                                                           4   Conclusions
+                                                           The Vortex Lattice CFD method was used in the
+                                                           present aerodynamic coefficient evaluation study for
+                                                           WIG-craft, where a few hundred simulations were
+                                                           performed efficiently in a relatively short amount of
+                                                           time, concerning higher fidelity CFD methods. The
+                                                           method is ideal for rapid model and results
+                                                           generation, ideal for early design optimization
+Fig. 15: A-90 3D wing, IGE residuals CL                    studies. Follow-on research, embedded the Vortex
+                                                           Lattice method within a Python genetic algorithm
+                                                           optimization script, aiming at optimizing the flight
+                                                           performance of WIG-craft, by refining several
+                                                           geometric parameters of various wing design
+                                                           concepts.
+                                                               The VLM method results for WIG-craft showed
+                                                           a relatively good correlation with the analytic
+                                                           formulations from the public domain, with
+                                                           deviations occurring for closer to the ground
+                                                           distances. The experimental results on the other
+                                                           hand exhibited essential differences in the form of
+                                                           the results generated, not uncommonly met when
+                                                           benchmarking       wind     tunnel     tests  against
+                                                           computational methods results. The take-away from
+                                                           the study was that VLM can be used for
+                                                           comparative initial design studies, but flight
+Fig. 16: A-90 3D wing, IGE residuals CD,i
+                                                           performance should be judged with higher fidelity
+                                                           computational models and flight testing.
+                                                               Finally, the study showed that the VLM results
+                                                           convergence does depend on the actual wing design
+                                                           and that there can be an acceptable level of
+                                                           convergence achieved for higher levels of
+                                                           discretization.
+
+
+                                                           References:
+                                                           [1] Yun L, Bliault A, Doo J, WIG Craft, and
+                                                                 Ekranoplan: Ground Effect Craft Technology,
+                                                                 Springer US, 2010.
+                                                           [2] Park K, Lee J, Influence of endplate on
+                                                                 aerodynamic characteristics of low-aspect-
+                                                                 ratio wing in ground effect, Journal of
+Fig. 17: A-90 3D wing, IGE residuals Cm                          Mechanical Science and Technology, 22(12),
+                                                                 2578–2589, 2008.
+    The mesh sensitivity analysis showed that the          [3] Rozhdestvensky K, Pappas P, Karaminas E,
+new aerofoil required a significant increase in the              Stubbs A, Pohl T, Hudson M, Stinton D,
+number of elements in the grid. The study indicated              Thomasson P, Ekranoplans: The GEMs of
+that a grid with approximately 2000 elements                     Fast     Water     Transport.    Discussion,
+provided results for the lift, drag, and moment                  Transactions of the Institute of Marine
+coefficients with a maximum error of  1%                        Engineers, 109(1), 47–74, 1997.
+
+
+
+    E-ISSN: 2224-347X                                 56                                        Volume 19, 2024
+       WSEAS TRANSACTIONS on FLUID MECHANICS                                              Karl Zammit, Howard Smith,
+       DOI: 10.37394/232013.2024.19.5                                       Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+[4]     Halloran M, O’meara S, Wing in Ground                  [16] Maier M, Kronbichler M, Efficient Parallel
+        Effect Craft Review. Melbourne Victoria,                    3D Computation of the Compressible Euler
+        1999.                                                       Equations      with    an     Invariant-domain
+[5]     Shirsath R A, Mukherjee R, Experimental and                 Preserving     Second-order      Finite-element
+        computational investigations of aerodynamic                 Scheme, in ACM Transactions on Parallel
+        characteristics of a finite rectangular wing-               Computing. Munich, Germany: Association
+        inground effect, Proceedings of the Institution             for Computing Machinery, 2021.
+        of Mechanical Engineers, Part G Journal of             [17] Kier T M, Verveld M J, Burkett C W, (2015)
+        Aerospace Engineering, SAGE Publications                    Integrated Flexible Dynamic Loads Models
+        Ltd, 2022.                                                  Based on Aerodynamic Influence Coefficients
+[6]     Prandtl L, Induced Drag of Multiplanes,                     of a 3D Panel Method, in International Forum
+        NACA-TN-182, 1965.                                          on Aeroelasticity and Structural Dynamics.
+[7]     Boschetti P J, Quijada G M, Cárdenas E M,                   Saint Petersburg, Russia, 2015.
+        Dynamic ground effect on the aerodynamic               [18] Okonkwo P, Jemitola P, Integration of the
+        coefficients of a wing using a panel method,                athena vortex lattice aerodynamic analysis
+        AIAA      Atmospheric     Flight    Mechanics               software into the multivariate design synthesis
+        Conference. American Institute of Aeronautics               of a blended wing body aircraft, Heliyon.
+        and Astronautics Inc., 2016.                                Elsevier Ltd, 9(3), 2023.
+[8]     Suh Y B, Ostowari C O, Drag Reduction                  [19] Solari P, Bagnerini P, Vernengo G, A vortex
+        Factor Due to Ground Effect, Journal of                     Lattice Method for the Hydrodynamic
+        Aircraft, 25(11): 1071–1072, 1988.                          Solution of Lifting Bodies Travelling clos and
+[9]     Laitone E V, Comment on Drag reduction                      across a free surface, WSEAS Transaction on
+        factor due to ground effect, Journal of                     Fluid Mechanics, 17:39-48, 2022.
+        Aircraft, 27(1): 96–96, 1990.                          [20] NASA-AMES WingBody Panel Code,
+[10]    Phillips W F, Hunsaker D F, Lifting-line                    [Online].
+        predictions for induced drag and lift in ground             https://www.pdas.com/wingbody.html,
+        effect, 31st AIAA Applied Aerodynamics                      (Accessed Date: February 5, 2024).
+        Conference. American Institute of Aeronautics          [21] The      PANAIR       Program      for    Panel
+        and Astronautics, 2013.                                     Aerodynamics,                          [Online].
+[11]    Chapell P D, Allan J W, Wood S, Low-Speed                   https://www.pdas.com/panair.html, (Accessed
+        Longitudinal Aerodynamic Characteristics of                 Date: February 5, 2024).
+        Aircraft in Ground Effect, ESDU 72023,                 [22] XFLR5,                                 [Online].
+        2015.                                                       http://www.xflr5.tech/xflr5.htm,     (Accessed
+[12]    Hoerner S, Borst H, Lift of Airplane                        Date: February 5, 2024).
+        Configurations, Fluid Dynamic Lift. 2nd ed.            [23] Drela M, Youngren H, AVL, [Online].
+        Bricktown, NJ: Hoerner Fluid Dynamics,                      https://web.mit.edu/drela/Public/web/avl/,
+        20.1-20.22, 1985.                                           (Accessed Date: February 5, 2024).
+[13]    Amjad Sohail M, Chao Y, Ullah R, Younis                [24] Wieselberger C, Wing Resistance near the
+        Yamin M, Computational Challenges in High                   Ground, (Uber den Flügelwiderstand in der
+        Angle of Attack Flow, World Academy of                      Nahe des Bodens, Zeitschift für Flugtechnik
+        Science, Engineering, and Technology, 56:                   und Motorluftschiffahrt) Magazine for
+        1148–1155, 2011.                                            aviation technology and motor aviation,
+[14]    Anderson R, Willis J, Johnson J, Ning A,                    25(11): 145–147, 1921.
+        Beard R, A comparison of aerodynamic                   [25] Мараев P, Flying over the waves (Ekranoplan
+        models for optimizing the takeoff and                       ‘Eaglet’)            1992,             [Online].
+        transition of a bi-wing tailsitter, in AIAA                 http://www.razlib.ru/transport_i_aviacija/ayer
+        Scitech 2021 Forum. American Institute of                   ohobbi_1992_02/p3.php, (Accessed Date:
+        Aeronautics and Astronautics Inc, AIAA, 1–                  February 5, 2024).
+        17, 2021.
+[15]    Kupiainen M, Kreiss G, Effects of Viscosity
+        on a Shock Wave Solution of the Euler
+        Equations, in Hou T Y, Tadmor E, (eds)
+        Hyperbolic Problems: Theory, Numerics,
+        Applications. 1st edn. Berlin, Heidelberg:
+        Springer Berlin Heidelberg, 655–664, 2003.
+
+
+
+       E-ISSN: 2224-347X                                  57                                        Volume 19, 2024
+    WSEAS TRANSACTIONS on FLUID MECHANICS                                  Karl Zammit, Howard Smith,
+    DOI: 10.37394/232013.2024.19.5                           Noel Sierra Lobo, Ioannis K. Giannopoulos
+
+
+
+
+Contribution of Individual Authors to the
+Creation of a Scientific Article (Ghostwriting
+Policy)
+- Karl Zammit: methodology, investigation, formal
+  analysis,      software,    validation,     project
+  administration.
+- Howard Smith: conceptualization, supervision,
+  project administration.
+- Noel Sierra Lobo: investigation.
+- Ioannis      K.      Giannopoulos:      validation,
+  visualization, writing.
+
+Sources of Funding for Research Presented in a
+Scientific Article or Scientific Article Itself
+No funding was received for conducting this study.
+
+Conflict of Interest
+The authors have no conflicts of interest to declare
+that are relevant to the content of this article.
+
+Creative Commons Attribution License 4.0
+(Attribution 4.0 International, CC BY 4.0)
+This article is published under the terms of the
+Creative Commons Attribution License 4.0
+https://creativecommons.org/licenses/by/4.0/deed.en
+_US
+
+
+
+
+    E-ISSN: 2224-347X                                   58                           Volume 19, 2024
+

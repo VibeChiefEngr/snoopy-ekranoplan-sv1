@@ -1,0 +1,63 @@
+{
+  "_doc": "INTERIM actuator + propulsion model, used until the owner's Dyad Prompt A run (outputs/sA_airframe_servos/) provides the model of record. SERVO numbers are overwritten at run time by lib/servo_model.py (= model_geom/servo_model.py: ES08MA II spec, P loop KP 25/s, 0.2 deg deadband, 5 ms latency + 50 Hz ZOH in the controller frame, aileron linkage table, thin-airfoil hinge moments); this file keeps the surface travels, hinge-load case and propulsion lags. Dyad outputs supersede it.",
+  "source": "interim",
+  "servo": {
+    "model": "EMAX ES08MA II",
+    "supply_v": 4.8,
+    "no_load_speed_s_per_60deg": 0.12,
+    "_t1": "[DATASHEET] 0.12 s/60 deg @4.8 V (0.10 @6 V)",
+    "stall_torque_kgfcm": 1.6,
+    "_t2": "[DATASHEET] @4.8 V (2.0 @6 V)",
+    "small_signal_lag_s": 0.04,
+    "_t3": "[ASSUMED, equals the first-order lag already in model/snoopy_physics.py: srv += (cmd-srv)*h/0.04] -> -3 dB at 4.0 Hz",
+    "update_hz": 50,
+    "_t4": "[ASSUMED] 50 Hz PWM frame, mean delay half a frame + 1 loop tick",
+    "deadband_deg": 0.5,
+    "_t5": "[ASSUMED] ~5 us class",
+    "linkage_efficiency": 0.6,
+    "_t6": "[ASSUMED] pushrod/torque-rod friction and slop",
+    "horn_over_hinge_arm": 1.0,
+    "_t7": "[ASSUMED] servo arm / control-horn arm ratio (Dyad snoopy_actuators.dyad has the real linkage)"
+  },
+  "surfaces": {
+    "aileron": {
+      "travel_deg": 25,
+      "surfaces_per_servo": 2,
+      "Ch_delta": 0.915,
+      "Ch_alpha": 0.47,
+      "_t": "[CAD] travel per prompt; Ch from thin-airfoil flap theory (flap_aileron_split wing.py)"
+    },
+    "flap": {
+      "travel_deg": 30,
+      "surfaces_per_servo": 2,
+      "Ch_delta": 0.904,
+      "Ch_alpha": 0.43
+    },
+    "elevator": {
+      "travel_deg": 25,
+      "surfaces_per_servo": 2,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "chord_frac": 0.3
+    },
+    "rudder": {
+      "travel_deg": 25,
+      "surfaces_per_servo": 1,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "chord_frac": 0.3
+    }
+  },
+  "hinge_load_case": {
+    "speed_mps": 16.0,
+    "alpha_deg": 8.0,
+    "_t": "[ASSUMED] worst credible: 14 m/s pop-up + 15 % margin, 8 deg local alpha"
+  },
+  "propulsion": {
+    "contra_lag_s": 0.15,
+    "_t1": "[ASSUMED] motor+ESC+prop spool-up time constant (Himax CR2805 + APC 7x5); Dyad snoopy_propulsion.dyad supersedes",
+    "edf_lag_s": 0.3,
+    "_t2": "[ASSUMED] AEO 30 mm EDF spool",
+    "throttle_slew_per_s": 4.0
+  }
+}

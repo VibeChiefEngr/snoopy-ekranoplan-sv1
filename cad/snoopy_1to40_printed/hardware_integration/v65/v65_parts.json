@@ -1,0 +1,224 @@
+{
+ "T0c_nacelle_cr2805_v65": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 28.071,
+  "mass_g": 17.4,
+  "centroid": [
+   1065.45,
+   -0.0,
+   310.55
+  ],
+  "bbox": [
+   975.0,
+   -20.63,
+   293.62,
+   1162.95,
+   20.62,
+   331.88
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v6_parts/T0c_nacelle_cr2805_v6.step",
+  "note": "v6.5: bottom skin +1 mm (2 walls) inside over x 1050-1140, y +-12 (pylon footprint + flare); pin bores and wire hole re-cut; iteration 2: 1.2 mm inner doubler on both side walls across the box-to-tailcone corner, x 1112-1147; dV total +4.05 cm3"
+ },
+ "PETG_tof_frame_v65": {
+  "material": "PETG",
+  "rho": 1.27,
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 0.708,
+  "mass_g": 0.9,
+  "centroid": [
+   637.11,
+   -40.0,
+   2.36
+  ],
+  "bbox": [
+   622.0,
+   -48.3,
+   1.2,
+   658.0,
+   -31.7,
+   5.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v6_parts/PETG_tof_frame_v6.step",
+  "note": "v6.5: frame + bonded 0.8 mm doubler flange 36 x 16.6 (r3 corners) epoxied to the skin around the 12.4 x 10.4 window hole; opening = hole; dV +0.242 cm3"
+ },
+ "CF_sleeve_6x4_v65": {
+  "material": "CF",
+  "rho": 1.55,
+  "up": null,
+  "vol_cm3": 4.778,
+  "mass_g": 7.41,
+  "centroid": [
+   555.03,
+   0.0,
+   19.14
+  ],
+  "bbox": [
+   544.8,
+   -150.63,
+   15.24,
+   572.17,
+   150.63,
+   22.6
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "new",
+  "note": "v6.5: pultruded carbon tube 6/4, bonded (epoxy) inside the 8/6 spar over |y| <= 150 (3 legs: hull 99.3 + 2 x 102.6 mm, L 305 mm, 7.4 g). NOTE: follows the CAD spar path, which kinks 12.1 deg at each wing root",
+  "length_mm": 304.5,
+  "mass_calc_g": 7.41
+ },
+ "T0b_stub_pylon_v65": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 26.288,
+  "mass_g": 16.3,
+  "centroid": [
+   1128.24,
+   0.0,
+   274.38
+  ],
+  "bbox": [
+   1036.91,
+   -18.0,
+   262.0,
+   1242.95,
+   18.0,
+   293.6
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v6_parts/T0b_stub_pylon_v6.step",
+  "note": "v6.5: base-hole bosses +1.5 mm (P4 r4.9, P3 r6.0, wire-hole ring), 3 mm concave flare at the nacelle face, +1 mm (2 walls) inward over the top 10 mm; dV +2.40 cm3"
+ },
+ "H2_battery_avionics_bay_v65": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 100.406,
+  "mass_g": 62.25,
+  "centroid": [
+   355.32,
+   0.05,
+   57.22
+  ],
+  "bbox": [
+   252.0,
+   -44.63,
+   -12.51,
+   456.0,
+   44.63,
+   126.87
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "shop_next/hull_v6_parts/H2_battery_avionics_bay.step",
+  "note": "v6.5: keelson x 252.5-455.5: 2 mm wide x 4 mm tall keel stringer with 45-ish fillets to an 8 mm base (iteration 2; the plain 2x4 stringer gave SF 1.97); dV +3.05 cm3"
+ },
+ "H4a_servo_bay_v65": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 88.438,
+  "mass_g": 54.83,
+  "centroid": [
+   741.26,
+   0.07,
+   51.09
+  ],
+  "bbox": [
+   690.0,
+   -49.63,
+   -16.13,
+   805.0,
+   49.63,
+   123.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "shop_next/hull_v6_parts/H4a_servo_bay.step",
+  "note": "v6.5: one fore-aft rib 1.2 thick at y +-38.5 under each wing-root stub floor (floor -> shelf / root skin, x 690.5-742), torque-tube bore re-opened + iteration 2: 3.5 mm fillet in each stub floor/outer-wall corner, x 690.5-728; dV +1.05 cm3 total"
+ },
+ "W1L_wing_inboard_v65": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 139.904,
+  "mass_g": 86.74,
+  "centroid": [
+   615.92,
+   149.52,
+   14.02
+  ],
+  "bbox": [
+   470.08,
+   49.62,
+   -0.01,
+   759.95,
+   275.75,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "regen_v6/W1L_wing_inboard.step",
+  "note": "v6.5: bottom skin 1.2 mm (was 0.8) over the aft 40 mm (inboard and flap-cutout trailing edges), added inside the closed cells only; dV +2.42 cm3"
+ },
+ "W1R_wing_inboard_v65": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 139.904,
+  "mass_g": 86.74,
+  "centroid": [
+   615.92,
+   -149.52,
+   14.02
+  ],
+  "bbox": [
+   470.08,
+   -275.75,
+   -0.01,
+   759.95,
+   -49.62,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "regen_v6/W1R_wing_inboard.step",
+  "note": "v6.5: bottom skin 1.2 mm (was 0.8) over the aft 40 mm (inboard and flap-cutout trailing edges), added inside the closed cells only; dV +2.42 cm3"
+ }
+}

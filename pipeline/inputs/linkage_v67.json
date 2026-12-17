@@ -1,0 +1,11 @@
+{
+ "_doc": "v6.7 linkage (E1 + F2 from analysis/v67_trades): copy these keys into overrides.json as {'linkage': {...}} or into the mass JSON as a top-level 'linkage' block.",
+ "elevator": {
+  "arm_servo_m": 0.0075,
+  "arm_horn_m": 0.013
+ },
+ "flap": {
+  "arm_servo_m": 0.008,
+  "arm_horn_m": 0.013
+ }
+}

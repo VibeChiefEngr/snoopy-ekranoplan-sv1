@@ -1,0 +1,10 @@
+{
+ "stage": "gust_sweep",
+ "status": "skipped",
+ "metrics": {
+  "gust_sweep_ran": false
+ },
+ "notes": [
+  "gust/turbulence sweep not implemented yet. Interface: a Lua/physics scenario that injects 1-3 m/s vertical + side gusts at cruise and mid-turn, metrics gust_min_float_gap_mm / gust_max_bank_deg; implement as stages/gust_sweep like sitl_turns (see PIPELINE.md \"how to add a stage\")."
+ ]
+}

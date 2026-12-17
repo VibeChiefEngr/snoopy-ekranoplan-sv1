@@ -1,0 +1,4 @@
+[   2.4s]   dropped 1448 sliver faces from snoopy_1to40_T0b_stub_pylon_PRINT_fin-face-down_centered_v65.stl
+[   2.5s]   collapsed 8 short non-manifold edges in snoopy_1to40_T0b_stub_pylon_PRINT_fin-face-down_centered_v65.stl
+T0b_stub_pylon_v65 [206.03, 36.0, 31.6] vol 26.288 watertight False valid True
+STL DONE

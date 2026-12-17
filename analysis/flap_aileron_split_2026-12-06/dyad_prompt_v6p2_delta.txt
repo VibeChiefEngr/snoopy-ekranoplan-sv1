@@ -1,0 +1,37 @@
+Context: PROMPT DELTA v6.2 (2026-12-06) for SnoopySystems. Apply on top of prompt A v6, prompt B v6.1 and prompt C v6.1; it changes only the items below, everything else stays. Cause: a flap/aileron split study (geometry-derived VLM x 0.8 plus the ES08MA II servo model in the loop, OpenFOAM and AeroSandbox cross-checks, 5 SITL turn logs) found the flaps (0.12525 m/side) too small for the 30 deg landing flap and the ailerons (0.246 m/side) larger than needed. The CAD is NOT changed; run the AS-BUILT split (S274) and the PROPOSED split (S337) side by side and report both. Study files: analysis/flap_aileron_split_2026-12-06/report.md, outputs/*.csv. Tags as before; [DER] = derived in that study.
+
+1. GEOMETRY, two cases, parameter y_b (flap/aileron boundary, m):
+ - case as_built: y_b = 0.27375 (flap y 0.1485-0.27375, span 0.12525 m, 47.5 cm2/side; aileron y 0.27375-0.51975, span 0.246 m, 93.4 cm2/side).
+ - case S337 (proposed): y_b = 0.337 (flap y 0.1485-0.337, span 0.1885 m, 71.5 cm2/side; aileron y 0.337-0.51975, span 0.18275 m, 69.4 cm2/side). Chord 0.03795 m both. Hinge masses scaled by span [ASSUMED, re-weigh after any CAD]: aileron 8.9 g -> 6.6 g, flap 5.9 g -> 8.9 g; inertia about hinge m*c^2/3. Keep every servo, horn, pushrod and the aileron lookup table (prompt A line 22: servo deg -> left,right) UNCHANGED. Flap torque tube: use the as-built tube and report its k = G*J/L with the longer flap (flap carbon 4/3 mm; check the +0.063 m span).
+ - Do not model the airliner-style splits (aileron 25-33 % of flap span): rejected in the study (roll power -66..-75 %).
+
+2. DERIVATIVE CHECKS (report Dyad value, study value, % difference; flag |diff| > 30 %; the study VLM x 0.8 is the lower bound of a 0.18-0.42 bracket, so a larger Dyad value is plausible, a smaller one is not):
+ - Cl_delta_a at h/c 0.35, per rad, effective (dL-dR)/2: as_built 0.181 [DER]; S337 0.134 [DER]; free air 0.155 / 0.117 [DER]. Minimum for the gust rule below: 0.121.
+ - Flap: dCL for 30 deg, free air 0.116 (as_built) / 0.172 (S337); at 85 mm GE 0.150 / 0.219 [DER]; effectiveness eta(d) = 1 - 0.5*d/45 deg [ASSUMED]. Landing-flap V_lift analytic (CLmax 1.2 + 0.8*dCL): 9.40 / 9.24 m/s vs 9.77 clean.
+ - Cl_p -0.455, Cl_beta -0.087, Cl_r +0.139, Cn_p -0.119, Cn_r -0.059, CY_beta -0.268, Cn_beta -0.007 (range -0.05 .. +0.03; report YOUR Cn_beta and the lateral eigenvalues for Cn_beta = -0.05, -0.007, +0.026), Cl_delta_r -0.021, Cn_delta_a (Etkin) -0.020, GE roll spring -0.10 per rad at 85 mm (CL 0.731); the old sim used Cn_beta +0.124, CY_beta -0.61 (sign flip, check which Dyad lattice reproduces VLM/OpenFOAM).
+ - Cross-check against OpenFOAM: VLM CL_alpha is +7/+10/+17/+6 % above OF at free/h/c 0.5/0.3/0.2, Cm_alpha +12/+7/+0.6/+1.3 %.
+
+3. SERVO / HINGE ACCEPTANCE (prompt A servo analysis, now with explicit pass/fail):
+ - ES08MA II: 0.12 s/60 deg at 4.8 V, 0.10 at 6.0 V, interpolate at the 5.0 V UBEC; stall 1.6 kgf.cm at 4.8 V (use for gates), 2.0 at 6.0 V. Expected: step t63 about 64 ms, t90 about 118 ms; amplitude/lag at 1/2/5 Hz (+-5 deg): 0.95/19 deg, 0.88/37 deg, 0.60/78 deg (50 Hz ZOH + 5 ms + deadband 0.2 deg, P loop 25 1/s). Accept within +-20 %; if not, say why.
+ - Hinge moment H = q*S_f*c_f*(Ch_a*alpha + Ch_d*delta). Run BOTH Ch sets: Dyad -0.2/-0.55 [ASSUMED] and thin-airfoil Glauert [DER]: aileron (-0.470, -0.914), flap (-0.431, -0.904), elevator and rudder (-0.627, -0.965). Report torque SF = stall(4.8 V) / torque at full deflection at 16 m/s (157 Pa) and 13 m/s (104 Pa), rule SF >= 3, per channel and per case (as_built, S337). Expected with thin-airfoil Ch: aileron 4.7/6.4 at 16 m/s (as_built/S337), flap one servo both sides 6.2/4.1 at 13 m/s, elevator 2.9 at 13 and 1.9 at 16 m/s (FAILS), rudder 5.3 at 13 and 3.5 at 16.
+ - Elevator fix: the elevator servo fails SF 3 at 16 m/s. Evaluate (a) servo arm 10 mm instead of 12 mm (SF x1.2, surface rate x0.83), (b) elevator travel limited to +-20 deg above 13 m/s, (c) a 3 kgf.cm-class servo; report SF and the effect on the pitch loop bandwidth and trim authority.
+ - Flap is deployed only below 13 m/s [ASSUMED]; S337 flap SF at 13 m/s about 4.1, at 16 m/s 2.7 (state that the flap must be retracted above about 15 m/s).
+ - Achievable deflection/rate: report the surface deflection each channel actually reaches at 13 and 16 m/s and the surface rate at full hinge load.
+
+4. NEW REQUIREMENT CHECKS (add to sA and sB outputs, one PASS/FAIL row each, as_built and S337):
+ - R1: 45 deg pop-up (T2) peak aileron <= 50 % of +-25 deg at 13 m/s. Expected S337 about 8.8 deg (35 %), as_built 6.5 deg.
+ - R2: 1 m/s one-wing vertical gust at 10 m/s, hold <= 3 deg bank with <= 50 % aileron. Expected S337 45 %, as_built 33 %.
+ - R3: 4.5 deg aileron step at 13 m/s, h_w 0.27 m: time to 20 deg bank <= 1.0 s. Expected S337 0.87 s, as_built 0.65 s (servo in the loop).
+ - R-F: flap dCL (30 deg, free air) >= 0.164 [ASSUMED, ~5 % lower V_lift]; take-off at flap 0.26 rad: report t_lift, distance, V_lift vs Julia (S337 15 deg: 2.73 s, 14.7 m, 9.46 m/s; clean 2.80 s, 15.4 m, 9.77 m/s). The split barely changes take-off time; say so if Dyad agrees.
+ - Float gap: bank overshoot x 0.534 m x pi/180 = 9.3 mm per degree; report overshoot and min gap in T1, T2 and the 2.6/5/10 deg turns for both cases; gate gap >= 30 mm.
+
+5. AUTOPILOT / JULIA TUNING (prompt B PART 1):
+ - Tune the roll loops with the servo model in the loop (rate, torque, 50 Hz ZOH, 5 ms, deadband), both cases; margins GM >= 6 dB, PM >= 45 deg. For the ArduPlane params used in SITL (RLL_RATE_FF 0.20, P 0.08, I 0.08, RLL2SRV_TCONST 0.4), the authority per unit command vs the old lumped model is x1.13 for as_built (0.181*25/(0.20*20)) and x0.84 for S337 (0.134*25/(0.20*20)), so gains scale x0.89 and x1.19: propose RLL_RATE_FF/P/I = 0.24/0.095/0.095 for S337 and 0.18/0.07/0.07 for as_built [DER, to be confirmed in SITL].
+ - Report roll-rate onset (time to 10 dps), peak roll rate, overshoot, peak aileron % for the five turn scenarios (1 lazy 2.6 deg at 85 mm, 2 5 deg at 140 mm, 3 10 deg at 180 mm, 4 20 deg at 270 mm, 5 pop-up 45 deg) vs the SITL table and vs the study closed-loop values (peak roll rate old -> new, as_built plant: 3.7->4.2, 7.8->9.5, 16->19.6, 35->42, 51->59 dps; overshoot <= 1.0 deg).
+ - Because the roll spring is weak at >= 270 mm (-0.006 Cl at 20 deg), the bank must be held by the loop; report the roll-mode/spiral eigenvalues open- and closed-loop for both Cn_beta values (-0.007 and -0.05).
+
+6. RUN ORDER AND GATES:
+ A (v6 + this delta) first: servo + hinge + take-off + derivative checks for as_built and S337. STOP and report if (i) Dyad Cl_delta_a(S337, h/c 0.35) < 0.121, or (ii) aileron/flap SF < 3 at 13 m/s in either case, or (iii) flap dCL(30 deg) < 0.164. Elevator SF failure alone does NOT stop the run (known, see item 3).
+ B (v6.1 + this delta) second: tune and verify with the corrected servo and the S337 / as_built cases; turn checks T1/T2, the five-turn comparison, gusts, eigenanalysis incl. the Cn_beta sweep.
+ C (v6.1 + this delta) last: summary adds the split verdict table (R1, R2, R3, R-F, SF, float gap, as_built vs S337), the elevator-servo decision, the Cn_beta finding, and a list of every number with its tag.
+ Do not edit the CAD. State plainly where Dyad and the study disagree by > 30 % and which one you would trust and why.

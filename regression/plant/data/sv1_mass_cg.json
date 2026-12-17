@@ -1,0 +1,25 @@
+{
+ "rev": "SV1 v6.6 baseline mass/CG roll-up: base airframe + nose ballast per CG point (extracted from the CAD roll-up 2026-12-16)",
+ "base": {
+  "auw_g": 1760.2,
+  "cg_x": 637.86,
+  "cg_z": 78.95,
+  "pct_mac": 48.19
+ },
+ "ballast": {
+  "44": {
+   "v66_g": 33.6,
+   "ballast_x": 64.0
+  },
+  "45": {
+   "v66_g": 25.9,
+   "ballast_x": 62.0
+  },
+  "46": {
+   "v66_g": 18.4,
+   "ballast_x": 61.0
+  }
+ },
+ "mac_mm": 244.03,
+ "x_mac_le": 520.25
+}

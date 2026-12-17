@@ -1,0 +1,611 @@
+{
+ "PRINT_spar_joiner_12deg_v66": {
+  "material": "HyperPLA",
+  "rho": 1.24,
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 21.701,
+  "mass_g": 26.91,
+  "centroid": [
+   541.71,
+   0.0,
+   19.99
+  ],
+  "bbox": [
+   529.95,
+   -47.59,
+   9.67,
+   553.14,
+   47.59,
+   30.33
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "new",
+  "note": "v6.6: printed V-joiner for two straight 8/6 tubes (12.1 deg each side of y). Hub beam 13 x 20 mm (w x h) through the V vertex at x 537.2, full-length box-beam arms around the 8.2 bores from |y| 21 to 46.5; print flat, 100 % infill, Hyper PLA (or PETG-CF); bond tubes with 30-min epoxy",
+  "vertex": [
+   537.2,
+   0.0,
+   20.27
+  ],
+  "axis_dir": [
+   0.2088,
+   0.9779,
+   -0.0133
+  ]
+ },
+ "CF_spar_8x6_L_v66": {
+  "material": "CF",
+  "rho": 1.55,
+  "up": null,
+  "vol_cm3": 8.253,
+  "mass_g": 12.79,
+  "centroid": [
+   580.87,
+   204.5,
+   17.49
+  ],
+  "bbox": [
+   537.78,
+   20.16,
+   11.0,
+   623.96,
+   388.84,
+   23.99
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "new",
+  "note": "v6.6: straight pultruded carbon tube 8/6 x 375 mm, |y| 21 -> 388 along the wing spar bore (replaces the single kinked 792 mm spar)",
+  "length_mm": 375.3,
+  "mass_calc_g": 12.79
+ },
+ "CF_sleeve_6x4_L_v66": {
+  "material": "CF",
+  "rho": 1.55,
+  "up": null,
+  "vol_cm3": 2.072,
+  "mass_g": 3.21,
+  "centroid": [
+   555.46,
+   85.5,
+   19.11
+  ],
+  "bbox": [
+   538.75,
+   20.37,
+   15.24,
+   572.17,
+   150.63,
+   22.99
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "new",
+  "note": "v6.6: straight carbon tube 6/4 x 132 mm bonded inside the L spar from its inner end to |y| 150",
+  "length_mm": 131.9,
+  "mass_calc_g": 3.21
+ },
+ "CF_spar_8x6_R_v66": {
+  "material": "CF",
+  "rho": 1.55,
+  "up": null,
+  "vol_cm3": 8.253,
+  "mass_g": 12.79,
+  "centroid": [
+   580.87,
+   -204.5,
+   17.49
+  ],
+  "bbox": [
+   537.78,
+   -388.84,
+   11.0,
+   623.96,
+   -20.16,
+   23.99
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "new",
+  "note": "v6.6: straight pultruded carbon tube 8/6 x 375 mm, |y| 21 -> 388 along the wing spar bore (replaces the single kinked 792 mm spar)",
+  "length_mm": 375.3,
+  "mass_calc_g": 12.79
+ },
+ "CF_sleeve_6x4_R_v66": {
+  "material": "CF",
+  "rho": 1.55,
+  "up": null,
+  "vol_cm3": 2.072,
+  "mass_g": 3.21,
+  "centroid": [
+   555.46,
+   -85.5,
+   19.11
+  ],
+  "bbox": [
+   538.75,
+   -150.63,
+   15.24,
+   572.17,
+   -20.37,
+   22.99
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "new",
+  "note": "v6.6: straight carbon tube 6/4 x 132 mm bonded inside the R spar from its inner end to |y| 150",
+  "length_mm": 131.9,
+  "mass_calc_g": 3.21
+ },
+ "H3a_wing_stub_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 89.331,
+  "mass_g": 55.38,
+  "centroid": [
+   515.25,
+   0.06,
+   48.8
+  ],
+  "bbox": [
+   456.0,
+   -49.63,
+   -15.86,
+   573.0,
+   49.63,
+   123.83
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "../shop_next/hull_v6_parts/H3a_wing_stub.step",
+  "note": "v6.6: lateral spar tunnel removed; pocket for the printed 12 deg V-joiner (+0.25 mm bond gap); straight 8.3 bores along each wing spar axis through the side walls; dV -5.37 cm3; 0 loose slivers dropped"
+ },
+ "W1L_wing_inboard_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 160.805,
+  "mass_g": 99.7,
+  "centroid": [
+   618.32,
+   147.48,
+   13.91
+  ],
+  "bbox": [
+   469.8,
+   49.34,
+   -0.29,
+   760.11,
+   275.75,
+   39.49
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v66/W1L_wing_inboard_v66.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 7.5 (bore r 4.15) over |y| 150-290 inside the closed cells + 1.5 mm key-pocket collar; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0;700,765,240,272,1.8;700,745,145.4,148.45,25;625,672,49.6,82,40; flap-cove corner fills (x0,x1,|y0|,|y1|,z0,z1) 705,742,136,148.9,0,2.2;716.5,719.55,146,160,0,2.0;717.0,719.55,145,149.05,0,14; dV +20.92 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2 | v6.6 wire holes (0, grommet/PTFE sleeve): ; dV +0.000 cm3 | v6.6 forced wire holes at the route crossing (5): I2 2.6 mm at (671,104,12) [-3 mm3]; I2 2.6 mm at (679,157,11) [-4 mm3]; I2 2.6 mm at (680,165,11) [-3 mm3]; I2 2.6 mm at (689,226,11) [-3 mm3]; I2 2.6 mm at (691,239,11) [-4 mm3]; dV -0.019 cm3",
+  "holes": [
+   "I2 2.6 mm at (671,104,12) [-3 mm3]",
+   "I2 2.6 mm at (679,157,11) [-4 mm3]",
+   "I2 2.6 mm at (680,165,11) [-3 mm3]",
+   "I2 2.6 mm at (689,226,11) [-3 mm3]",
+   "I2 2.6 mm at (691,239,11) [-4 mm3]"
+  ]
+ },
+ "W1R_wing_inboard_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "vol_cm3": 161.148,
+  "mass_g": 99.91,
+  "centroid": [
+   618.42,
+   -147.31,
+   13.92
+  ],
+  "bbox": [
+   470.08,
+   -275.75,
+   -0.01,
+   759.95,
+   -49.62,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/W1R_wing_inboard_v65.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 7.5 (bore r 4.15) over |y| 150-290 inside the closed cells + 1.5 mm key-pocket collar; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0;700,765,240,272,1.8;700,745,145.4,148.45,25;625,672,49.6,82,40; flap-cove corner fills (x0,x1,|y0|,|y1|,z0,z1) 705,742,136,148.9,0,2.2;716.5,719.55,146,160,0,2.0;717.0,719.55,145,149.05,0,14; dV +21.24 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2"
+ },
+ "H5a_fin_socket_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 79.851,
+  "mass_g": 49.51,
+  "centroid": [
+   999.63,
+   0.04,
+   72.92
+  ],
+  "bbox": [
+   918.45,
+   -44.58,
+   2.95,
+   1091.55,
+   44.55,
+   124.22
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "../shop_next/hull_v6_parts/H5a_fin_socket.step",
+  "note": "v6.6 wire holes (2, grommet/PTFE sleeve): fin root (H5a/T0) 6.0 mm at (947,-2,108); fin root, servo leads 6.0 mm at (947,3,108); dV -0.109 cm3",
+  "holes": [
+   "fin root (H5a/T0) 6.0 mm at (947,-2,108)",
+   "fin root, servo leads 6.0 mm at (947,3,108)"
+  ]
+ },
+ "T0_fin_lower_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 36.91,
+  "mass_g": 22.88,
+  "centroid": [
+   987.33,
+   -0.28,
+   143.23
+  ],
+  "bbox": [
+   871.55,
+   -10.86,
+   108.98,
+   1111.99,
+   10.85,
+   192.62
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v6_parts/T0_fin_lower_v6.step",
+  "note": "v6.6 wire holes (2, grommet/PTFE sleeve): fin root plate 6.0 mm at (948,-2,110); fin root plate, servo leads 6.0 mm at (947,3,110); dV -0.082 cm3 | v6.6 forced wire holes at the route crossing (2): P5P6 5.0 mm at (961,-2,173) [-16 mm3]; S3S4B2 4.0 mm at (963,3,174) [-17 mm3]; dV -0.033 cm3",
+  "holes": [
+   "fin root plate 6.0 mm at (948,-2,110)",
+   "fin root plate, servo leads 6.0 mm at (947,3,110)",
+   "P5P6 5.0 mm at (961,-2,173) [-16 mm3]",
+   "S3S4B2 4.0 mm at (963,3,174) [-17 mm3]"
+  ]
+ },
+ "T0b_stub_pylon_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 26.152,
+  "mass_g": 16.21,
+  "centroid": [
+   1128.57,
+   0.02,
+   274.33
+  ],
+  "bbox": [
+   1036.9,
+   -18.01,
+   261.98,
+   1242.95,
+   18.01,
+   294.82
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/T0b_stub_pylon_v65.step",
+  "note": "v6.6 wire holes (1, grommet/PTFE sleeve): pylon base / pylon-nacelle joint 6.0 mm at (1063,-2,263); dV -0.029 cm3 | v6.6 forced wire holes at the route crossing (1): P5P6 5.0 mm at (1068,-2,291) [-107 mm3]; dV -0.107 cm3",
+  "holes": [
+   "pylon base / pylon-nacelle joint 6.0 mm at (1063,-2,263)",
+   "P5P6 5.0 mm at (1068,-2,291) [-107 mm3]"
+  ]
+ },
+ "T0c_nacelle_cr2805_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 28.007,
+  "mass_g": 17.36,
+  "centroid": [
+   1065.44,
+   0.0,
+   310.58
+  ],
+  "bbox": [
+   974.88,
+   -21.35,
+   292.9,
+   1163.67,
+   21.35,
+   332.6
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/T0c_nacelle_cr2805_v65.step",
+  "note": "v6.6 wire holes (1, grommet): pylon-nacelle joint (nacelle floor) 5.5 mm at (1068,-2,~294), aligned with the T0b top hole; dV -0.064 cm3",
+  "holes": [
+   "pylon-nacelle joint 5.5 mm at (1068,-2,294)"
+  ]
+ },
+ "H3b_wing_stub_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 90.199,
+  "mass_g": 55.92,
+  "centroid": [
+   631.13,
+   0.16,
+   47.64
+  ],
+  "bbox": [
+   572.61,
+   -49.63,
+   -16.32,
+   690.39,
+   49.63,
+   123.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v6_parts/H3b_wing_stub_tof_v6.step",
+  "note": "v6.6 wire holes (2, grommet/PTFE sleeve): H3b/H4a joint bulkhead 6.0 mm at (686,-38,45); wing-root wall (J2 / ToF lead) 3.5 mm at (640,-28,5); dV -0.060 cm3 | v6.6 forced wire holes at the route crossing (3): I2 2.6 mm at (636,-35,8) [-9 mm3]; I2 2.6 mm at (658,44,24) [-8 mm3]; I2 2.6 mm at (660,49,20) [-8 mm3]; dV -0.026 cm3",
+  "holes": [
+   "H3b/H4a joint bulkhead 6.0 mm at (686,-38,45)",
+   "wing-root wall (J2 / ToF lead) 3.5 mm at (640,-28,5)",
+   "I2 2.6 mm at (636,-35,8) [-9 mm3]",
+   "I2 2.6 mm at (658,44,24) [-8 mm3]",
+   "I2 2.6 mm at (660,49,20) [-8 mm3]"
+  ]
+ },
+ "H4a_servo_bay_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 88.357,
+  "mass_g": 54.78,
+  "centroid": [
+   741.29,
+   0.09,
+   51.09
+  ],
+  "bbox": [
+   689.84,
+   -49.63,
+   -16.13,
+   805.16,
+   49.63,
+   123.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/H4a_servo_bay_v65.step",
+  "note": "v6.6 wire holes (1, grommet/PTFE sleeve): H3b/H4a joint bulkhead (H4a side) 6.0 mm at (693,-38,36); dV -0.040 cm3 | v6.6 forced wire holes at the route crossing (2): S2 3.2 mm at (708,14,65) [-18 mm3]; S2 3.2 mm at (738,-15,64) [-23 mm3]; dV -0.041 cm3",
+  "holes": [
+   "H3b/H4a joint bulkhead (H4a side) 6.0 mm at (693,-38,36)",
+   "S2 3.2 mm at (708,14,65) [-18 mm3]",
+   "S2 3.2 mm at (738,-15,64) [-23 mm3]"
+  ]
+ },
+ "W2L_wing_outboard_v66": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 105.284,
+  "mass_g": 65.28,
+  "centroid": [
+   648.47,
+   384.4,
+   12.39
+  ],
+  "bbox": [
+   529.71,
+   273.44,
+   -0.32,
+   753.05,
+   521.75,
+   33.43
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "regen_v6/W2L_wing_outboard.step",
+  "note": "v6.6 wire holes (1, grommet/PTFE sleeve): outer wing rib 4.0 mm at (696,274,10); dV -0.013 cm3 | v6.6 forced wire holes at the route crossing (8): I2 2.6 mm at (697,280,10) [-4 mm3]; I2 2.6 mm at (700,301,10) [-3 mm3]; I2 2.6 mm at (712,359,9) [-3 mm3]; I2 2.6 mm at (714,367,9) [-5 mm3]; I2 2.6 mm at (724,417,9) [-3 mm3]; I2 2.6 mm at (732,455,8) [-5 mm3]; I2 2.6 mm at (736,475,8) [-3 mm3]; I2 2.6 mm at (742,508,12) [-11 mm3]; dV -0.037 cm3",
+  "holes": [
+   "outer wing rib 4.0 mm at (696,274,10)",
+   "I2 2.6 mm at (697,280,10) [-4 mm3]",
+   "I2 2.6 mm at (700,301,10) [-3 mm3]",
+   "I2 2.6 mm at (712,359,9) [-3 mm3]",
+   "I2 2.6 mm at (714,367,9) [-5 mm3]",
+   "I2 2.6 mm at (724,417,9) [-3 mm3]",
+   "I2 2.6 mm at (732,455,8) [-5 mm3]",
+   "I2 2.6 mm at (736,475,8) [-3 mm3]",
+   "I2 2.6 mm at (742,508,12) [-11 mm3]"
+  ]
+ },
+ "W1L_wing_inboard_v66_b1": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 146.302,
+  "mass_g": 90.71,
+  "centroid": [
+   616.14,
+   150.88,
+   13.97
+  ],
+  "bbox": [
+   470.08,
+   49.62,
+   -0.01,
+   759.95,
+   275.75,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/W1L_wing_inboard_v65.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 6.5 (bore r 4.15) over |y| 150-275 inside the closed cells; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0; dV +6.40 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2"
+ },
+ "W1L_wing_inboard_v66_b2": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 146.625,
+  "mass_g": 90.91,
+  "centroid": [
+   616.34,
+   151.06,
+   13.94
+  ],
+  "bbox": [
+   470.08,
+   49.62,
+   -0.01,
+   759.95,
+   275.75,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/W1L_wing_inboard_v65.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 6.5 (bore r 4.15) over |y| 150-275 inside the closed cells + 1.5 mm key-pocket collar; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0;700,765,240,272,1.8; dV +6.72 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2"
+ },
+ "W1L_wing_inboard_v66_c1": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 147.189,
+  "mass_g": 91.26,
+  "centroid": [
+   616.74,
+   151.03,
+   13.89
+  ],
+  "bbox": [
+   470.08,
+   49.62,
+   -0.01,
+   759.95,
+   275.75,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/W1L_wing_inboard_v65.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 6.5 (bore r 4.15) over |y| 150-275 inside the closed cells + 1.5 mm key-pocket collar; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0;700,765,240,272,1.8; flap-cove corner fills (x0,x1,|y0|,|y1|,z0,z1) 705,742,136,148.9,0,2.2;716.5,719.55,146,160,0,2.0; dV +7.28 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2"
+ },
+ "W1L_wing_inboard_v66_c2": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 147.325,
+  "mass_g": 91.34,
+  "centroid": [
+   616.84,
+   151.03,
+   13.89
+  ],
+  "bbox": [
+   470.08,
+   49.62,
+   -0.01,
+   759.95,
+   275.75,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/W1L_wing_inboard_v65.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 6.5 (bore r 4.15) over |y| 150-275 inside the closed cells + 1.5 mm key-pocket collar; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0;700,765,240,272,1.8;700,745,145.4,148.45,25; flap-cove corner fills (x0,x1,|y0|,|y1|,z0,z1) 705,742,136,148.9,0,2.2;716.5,719.55,146,160,0,2.0;717.0,719.55,145,149.05,0,14; dV +7.42 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2"
+ },
+ "W1L_wing_inboard_v66_c3": {
+  "material": "LWPLA",
+  "rho": 0.62,
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 161.148,
+  "mass_g": 99.91,
+  "centroid": [
+   618.42,
+   147.31,
+   13.92
+  ],
+  "bbox": [
+   470.08,
+   49.62,
+   -0.01,
+   759.95,
+   275.75,
+   39.21
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "source": "v65/W1L_wing_inboard_v65.brep",
+  "note": "v6.6: v6.5 + spar-bore boss r 7.5 (bore r 4.15) over |y| 150-290 inside the closed cells + 1.5 mm key-pocket collar; bottom-skin doublers (x0,x1,|y0|,|y1|,t) 690,765,110,185,2.0;700,765,240,272,1.8;700,745,145.4,148.45,25;625,672,49.6,82,40; flap-cove corner fills (x0,x1,|y0|,|y1|,z0,z1) 705,742,136,148.9,0,2.2;716.5,719.55,146,160,0,2.0;717.0,719.55,145,149.05,0,14; dV +21.24 cm3. Material note: print in Hyper PLA if the LW-PLA SF < 2"
+ }
+}

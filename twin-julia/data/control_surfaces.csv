@@ -1,0 +1,6 @@
+surface,qty,span_m,host_chord_m,E,cf_m,Sf_m2,AR,Ch_alpha_2d,Ch_alpha,Ch_delta,Cl_delta_2d,dmax_deg,note
+elevator,2,0.43,0.1522,0.3,0.0456,0.01963,5.7,-0.6274,-0.4644,-0.9655,4.152,20,"T-tail elevator, 2 halves split by fin (1 servo each); rev 2 tail AR 5.7"
+rudder,1,0.198,0.29,0.3,0.087,0.01723,1.37,-0.6274,-0.2546,-0.9655,4.152,25,"fin rudder 198 mm (deck->tailplane), 30 % chord; T-tail endplate -> effective AR x2"
+flap,2,0.1406,0.3333,0.138,0.046,0.00647,3.26,-0.4087,-0.2532,-0.8989,2.901,30,"inboard TE flap y 150-291 mm, EDF-assist takeoff/landing (down only)"
+aileron,2,0.2344,0.2845,0.162,0.0461,0.0108,3.26,-0.4453,-0.2759,-0.9076,3.131,20,outboard aileron y 291-525 mm (roll; in GE also height trim)
+outlet,2,0.05,0.06,1.0,0.03,0.0015,0,0,0,0,0,40,"swivelling bow-EDF exhaust outlet (pivot 10 mm off jet axis), load = jet thrust x offset"

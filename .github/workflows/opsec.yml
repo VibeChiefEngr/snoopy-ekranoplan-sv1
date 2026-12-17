@@ -1,0 +1,15 @@
+name: opsec-scan
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: OPSEC scan (term list from the OPSEC_TERMS_B64 repository secret; fails closed if it is missing)
+        env:
+          OPSEC_TERMS_B64: ${{ secrets.OPSEC_TERMS_B64 }}
+        run: python3 scripts/opsec_scan.py --rev HEAD

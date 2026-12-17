@@ -1,0 +1,7 @@
+cg scan done: lw_design
+cg scan done: v4
+cg scan done: v4_optB
+lw_design: aft limit (SM>=5% everywhere incl. OGE) 66% MAC ; trim-authority window 30..70% MAC
+v4: aft limit (SM>=5% everywhere incl. OGE) 66% MAC ; trim-authority window 30..70% MAC
+v4_optB: aft limit (SM>=5% everywhere incl. OGE) 66% MAC ; trim-authority window 30..70% MAC
+done cgband

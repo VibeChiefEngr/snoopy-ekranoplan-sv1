@@ -1,0 +1,186 @@
+# Tuned flight-control law (ver2 gains, used by --law ver2 and by the default --law modular architecture; see ARCHITECTURE.md). This file feeds the Julia suite and is the port spec for snoopy_popup.lua.
+# Law: HT reference model (first order KR, rate limited, descent limit DN0..DNMAX scheduled with height, floor HMIN)
+#      theta_c = theta_ff(HT, Va) + bank_ff + K_HP*(HT-h) + K_HD*(HT_dot - h_dot) + I(K_HI*(HT-h)) ; elevator trim feedforward de_ff(HT, Va)
+#      theta_ff / de_ff = level-flight trim tables (10 heights, 2 speeds V_REF and V_REF+2) regenerated from the CAD mass/CG every run; the integrator trims out model error.
+[gains]
+K_HP = 40.0      # deg pitch per m of height error
+K_HD = 16.0      # deg pitch per m/s of height-rate error
+K_HI = 80.0      # deg per (m s), active only when |err| < 20 mm, clamp IMAX
+IMAX = 3.0       # deg
+KR = 3.0         # 1/s  reference-model bandwidth
+DN0 = 0.05       # m/s  descent-rate limit at the floor
+DN1 = 1.2        # (m/s)/m  descent-rate limit slope with height above HMIN
+DNMAX = 0.4      # m/s
+UPMAX = 0.35     # m/s
+HMIN = 0.035     # m  command floor (float clearance ~7 mm)
+K_VTH = 0.0      # extra deg pitch per m/s airspeed above V_REF (unused: the speed schedule below does this)
+K_VSCH = 1.0     # speed schedule of theta_ff between the trim tables at V_REF and V_REF+2 m/s (1 = plant trim)
+K_VSDE = 2.5     # speed schedule of the elevator trim feedforward (acts immediately, bypasses the pitch-loop lag)
+K_FFE = 1.0      # elevator trim-schedule feedforward scale
+K_V = 10.0       # throttle gain on airspeed error, %/(m/s) (was 20: smaller = fewer thrust-driven height kicks in gusts)
+
+[cruise]
+h_m = 0.110        # cruise hold height (wing TE over water). 2026-12-12 PDR baseline: bumped 100 -> 110 mm (T5 longitudinal gust all-green)
+v_mps = 14.0
+
+[scheduler]
+# aerospace-style multi-rate frame scheduler (src/scheduler.jl). ARK FPV STM32H743, ArduPilot SCHED_LOOP_RATE = 400.
+physics_hz = 400              # plant RK4 + IMU/EGI sample (EGI analog)
+pfcs_hz = 100                 # PFCS (SAS, attitude hold, gust alleviation, coordinated turn) + OSM; configurable 100-400
+facs_hz = 20                  # FACS + Mode Manager (flight director, height reference, throttle); 10-20
+actuator_transport_s = 0.0075 # DroneCAN to the tail CAN-node servos (5-10 ms)
+servo_deadtime_s = 0.015      # ES08MA II PWM frame + internal dead time
+servo_tau_s = 0.0193          # ES08MA II first-order response
+servo_slew_dps = 269.2        # ES08MA II no-load slew
+log_hz = 50                   # trace logging rate
+
+[sensors]
+# LRU rates / latencies used by the ISM (src/ism/). Noise + fault scripts for T7 come from SensorCfg (src/sensors.jl).
+tof_hz = 50.0                 # ToF / laser altimeter (25-50 Hz)
+tof_latency_s = 0.030         # 20-40 ms
+pitot_hz = 100.0              # MS4525DO (Matek ASPD-4525) 50-100 Hz
+pitot_latency_s = 0.010
+pitot_lag_s = 0.015           # 10-20 ms first-order lag
+gps_hz = 10.0
+gps_latency_s = 0.100
+est_omega = 2.5               # height observer bandwidth (rad/s): kh = 3 w Ts, kv = 3 w^2 Ts, kb = w^3 Ts, Ts = 1/tof_hz
+est_tlat_s = 0.030            # ToF latency compensation
+est_vatau_s = 0.25            # pitot airspeed filter (throttle, gain scaling)
+est_vfast_tau_s = 0.04        # fast pitot filter for PFCS gust alleviation
+est_tof_med_n = 3            # [2026-12-16 smoothing] ToF spray/outlier filter: median of the last 3 accepted ToF innovations (1 = off). 50 Hz ToF: rejects single-sample spray/glints inside the RM gate; adds no ramp lag (innovation is referenced to its own inertial prediction); at most one-sample (20 ms) delay on the innovation path, which the observer weights only below est_omega (2.5 rad/s): see analysis/ge_adaptive_height_2026-12-16/FILTERS.md for the phase lag at the height-loop crossover
+est_tof_spike_m = 0.020      # an accepted ToF sample the median moves by > 20 mm (= 5 sigma of the 4 mm ToF noise; 2.7x the 7.4 mm per-sample change of a 25 mm / 6 m wave at 14 m/s) counts as suspect in the reject rate, so a ToF bias step still trips the fail-safe as fast as before
+est_wave_tvar_s = 0.35       # [2026-12-16 smoothing] sea-state estimator: UNBIASED (symmetric) variance EWMA of the filtered innovation. 0.35 s ~ one encounter period of the 6 m wave at 14 m/s (0.43 s); chosen so the 25 mm wave-onset exit is no slower than the old estimator (0.50 s gave 0.58 s vs 0.52 s); the envelope below removes the extra ripple
+est_wave_env_tatk_s = 0.05   # crest envelope attack (s): ~one FACS frame, so the envelope adds no exit delay
+est_wave_env_tdcy_s = 4.0    # crest envelope decay (s): holds through wave groups (~9 encounter periods) -> no entry/exit chatter; re-entry is held 8 s anyway (HRM_T_REENTRY)
+est_wave_tof_sigma_m = 0.0030 # calm-water sigma of the FILTERED (median-of-3) ToF innovation with the spec sensor model: P50 2.95 mm, 8 seeds (tools/gea_noisecal.jl -> runs/GEA_STUDY/noisecal_filt_precal.json); was 0.0066 for the raw innovation; removed in quadrature
+est_wave_kpk = 2.0            # crest = 2 sigma: the significant-wave amplitude of a random sea (Hs/2 = 2 sigma) - kept for safety; a pure sine reads sqrt(2) = 1.41x high by design
+est_tof_rej_tau_s = 2.0       # ToF reject-rate filter
+est_gust_hp_s = 2.0           # turbulence estimator: high-pass of v_fast (s)
+est_gust_tvar_s = 0.5         # [2026-12-16 smoothing] unbiased variance EWMA of the high-passed v_fast (s)
+est_gust_env_tatk_s = 0.05    # gust RMS envelope attack (s)
+est_gust_env_tdcy_s = 5.0     # gust RMS envelope decay (s)
+est_gust_vfast_sigma_mps = 0.091 # calm sigma of the high-passed v_fast with the unbiased variance EWMA, spec pitot model: P50 0.091 m/s, 8 seeds (runs/GEA_STUDY/noisecal_filt_precal.json); was 0.148 with the biased asymmetric EWMA; removed in quadrature
+
+[speed_height_mix]
+# [2026-12-16 GEA] speed-height mixing (src/pfcs/pfcs_gust_alleviation.jl, src/facs/facs.jl). Study: tools/gea_study_B.jl (runs/GEA_STUDY).
+SHM_SPLIT = 1         # command/deviation split of the airspeed->elevator schedule: commanded part x SHM_K_DC, deviation from the command x K_VSDE (gust response unchanged)
+SHM_K_DC = 1.0        # commanded-speed elevator schedule = exact plant trim at constant height (K_VSDE 2.5 over-trimmed slow speed changes: +29..49 mm excursion)
+SHM_K_TDE = 0.0       # throttle->elevator mixing (fraction of the thrust-line moment z_T*dT cancelled). Implemented + studied, OFF: with the command split it cost 3 mm of 1.5 m/s gust clearance for <1 mm step benefit (gea_study_B)
+SHM_TAU_ESC = 0.08    # s ESC/motor lag model for the thrust estimate (= plant throttle lag)
+SHM_VCMD_RATE = 0.5   # m/s^2 airspeed-command slew limit (speed changes ramp instead of stepping the throttle); 0 = legacy step
+
+[ge_adaptive]
+# [2026-12-16 GEA] adaptive cruise height (src/facs/facs_height_ref_mgr.jl), derivations in analysis/ge_adaptive_height_2026-12-16/REQUIREMENTS.md (GEA-REQ-xxx)
+HRM_ENABLE = 1
+HRM_H_LOW = 0.085          # m low-cruise height (target floor; never commanded lower)
+HRM_H_NOM = 0.110          # m nominal cruise ([cruise] h_m); the manager only acts while the FD commands it (+/- HRM_H_NOM_TOL)
+HRM_H_NOM_TOL = 0.002
+HRM_D_FLOAT = 0.030        # m float keel below the wing reference: 27.9 mm (V1 trim, CAD points) + 2 mm gust-pitch allowance
+HRM_S_G = 0.029            # m closed-loop heave per m/s longitudinal gust (V1 worst, 85-110 mm, gea_study_A)
+HRM_G_MIN = 0.5            # m/s minimum admissible unwarned gust while low (1/3 of the 1.5 m/s design gust; full design gust verified no-strike at 85 mm)
+HRM_G_KPK = 3.0            # peak factor on the ISM gust RMS
+HRM_E_SENS = 0.010         # m 3 x RSS(T7 est_h_rms 1.44, T7 hold_rms 2.84 mm) = 9.5 -> 10 mm
+HRM_M_CLR = 0.025          # m float clearance kept under g_adm = T5.lgust/T5.vgust gate
+HRM_A_ENTER = 0.015        # m wave-crest estimate allowed for entry / exit (hysteresis)
+HRM_A_EXIT = 0.020
+HRM_G_ENTER = 0.6          # m/s G_KPK x gust RMS allowed for entry / exit
+HRM_G_EXIT = 0.9
+HRM_PHI_ENTER = 3.0        # deg bank
+HRM_PHI_EXIT = 6.0
+HRM_V_LO = 13.0            # m/s airspeed band (cruise 14; widened by V_HYS once low)
+HRM_V_HI = 15.5
+HRM_V_HYS = 0.3
+HRM_REJ_ENTER = 1.0        # 1/s ToF reject rate (RM innovation gate) allowed for entry; above REJ_EXIT = sensor fault
+HRM_REJ_EXIT = 2.5
+HRM_DH_MIN = 0.005         # m go low only if the floor is at least this far below nominal
+HRM_T_ENTER = 3.0          # s all conditions held before stepping down
+HRM_T_REENTRY = 8.0        # s after an exit
+HRM_T_REENTRY_FAULT = 20.0 # s after a sensor fault
+HRM_RATE_DN = 0.020        # m/s descent of the reference decrement
+HRM_SHAPE = 1              # [2026-12-16 smoothing, t1344u] 2nd-order acceleration-limited S-curve on the decrement (0 = legacy ramp)
+HRM_ACC_DN = 0.02          # m/s^2 entry: reaches RATE_DN 0.02 m/s in 1 s; a 25 mm descent takes 2.25 s (ramp: 1.25 s); peak command accel 0.02 m/s^2 = 0.2 % g
+HRM_ACC_UP = 1.0           # m/s^2 normal climb-back: 25 mm in 0.32 s (triangular, peak 0.16 m/s < RATE_UP 0.30); urgent exits keep the ramp
+HRM_RATE_UP = 0.30         # m/s climb back (HT reference model then limits at UPMAX 0.35)
+HRM_APPROACH_DIST = 30.0   # m before the homing-leg power cut the planner clears FD.low_ok (landing calibrated from 110 mm)
+
+[modular]
+# FACS turn director / heading hold
+K_PSI = 1.0                   # deg bank per deg heading error (heading hold)
+PSI_HOLD_PHI = 3.0            # deg bank limit for heading hold (inside phimax at cruise)
+V_TURN_DELTA = 0.5            # pop-up turn speed = cruise + 0.5 m/s
+H_TURN = 0.80                 # m pop-up height (medium/tight)
+LARGE_H = 0.145               # m large IGE turn height: tip gap = h - 28 mm - 534 mm sin(phi) >= 25 mm + margin at 8 deg
+LARGE_BANK = 8.0              # deg
+MEDIUM_BANK = 20.0
+TIGHT_BANK = 30.0
+# PFCS coordinated turn (IMU a_y ball-in-centre)
+K_AY_SCALE = 1.0              # K_AY = K_BETA * m / (q S |CY_beta|) * K_AY_SCALE
+KFF_RDDRMIX = 0.2             # aileron -> rudder mix (ArduPlane KFF_RDDRMIX)
+# Mode Manager / recovery
+H_CRIT = 0.030                # m: h_est below this (or ToF invalid) -> RECOVERY_HEIGHT_PITCH
+H_SAFE = 0.120                # m: recovery pitch attitude = theta_trim(H_SAFE)
+REC_DTH = 0.0                 # deg extra pitch in recovery
+# FACS flare director (simplified 2026-12-12): exponential height reference toward an aim point below the water (constant-tau flare),
+# time-ramped pitch-up bias (no height feedback in the bias), touchdown latch -> attitude hold + elevator release to centre on the water
+FLARE_TAU = 1.2               # s   flare time constant: hdot_ref = -(HT - FLARE_AIM) / FLARE_TAU
+FLARE_AIM = 0.015             # m   aim point (below first water contact at ~28 mm wing height -> gentle positive sink at contact; V1 skips at <= 10 mm, sweep 2026-12-12)
+FLARE_SINK_MIN = 0.020        # m/s minimum reference sink (guarantees arrival)
+FLARE_DEG = 2.0               # deg pitch-up bias, ramped in over FLARE_TBIAS after the power cut
+FLARE_TBIAS = 1.5             # s
+REL_DELAY = 0.50              # s   after touchdown: hold (de-rotating to TH_PLANT_DEG) this long, then
+REL_T = 0.50                  # s   ramp the elevator servo to centre over REL_T (no full-up elevator held on the water)
+REL_TO_TRIM = 1.0             # 1: release the elevator servo to centre = SERVO8_TRIM (cruise trim position, PFCS output 0); 0: to de = 0 (re-lifts V1: more nose-up than trim)
+H_TD = 0.027                  # m touchdown detection (h_est)
+AZ_TD = 4.0                   # m/s^2 touchdown detection (vertical accel spike, h_est < 60 mm)
+TH_PLANT_DEG = 1.0            # deg planing attitude the touchdown hold de-rotates to (kills residual lift, no skip)
+TH_RELAX_DPS = 2.0            # deg/s de-rotation rate
+PL_VMIN = 10.2                # m/s minimum flyable airspeed (stall margin reference for the pitot-lost return, T9.stall)
+
+[ibit]
+# T0 IBIT (src/ibit_tests.jl) + boot interlocks (src/mode_manager.jl) + snoopy_fc.lua preflight. Electrical COTS v6.4: CNHL 3S 1300 mAh.
+batt_cells = 3
+batt_capacity_mah = 1300
+batt_vmin_cell = 3.70         # V resting, takeoff allowed (fresh pack 4.20)
+batt_vmax_cell = 4.25         # V (catches a 4S pack plugged into a 3S config)
+batt_soc_min = 60.0           # % capacity remaining for takeoff
+deadtime_tol_s = 0.0025       # one 400 Hz tick
+travel_min_ratio = 0.99       # end-hold position / command
+flap_full_deg = 30.0          # flap travel (ES08MA II), not in the 6-DOF plant: actuator sweep only
+surface_full_deg = 25.0
+lru_rate_tol_pct = 1.0
+tof_min_m = 0.002             # ToF range check (ISM + RNGFND1_MIN)
+tof_max_m = 2.0               # ToF range check (ISM + RNGFND1_MAX)
+va_max_mps = 45.0             # pitot range check (ISM): above -> sample rejected
+gps_stale_s = 0.5             # GPS stale -> gps_ok = false
+
+[ardupilot]
+# ARK FPV (STM32H743) ArduPlane 4.5 output plan for tools/autocode_arkfpv.jl. Channels from electrical COTS v6.4 (E12-E17) [pin map ASSUMED].
+fw = "ArduPlane 4.5.x"
+scaling_speed = 13.0          # SCALING_SPEED; also used by the OSM gain scaling (src/osm/osm.jl)
+airspeed_min = 10.0           # m/s ARSPD_FBW_MIN / AIRSPEED_MIN (T6b touchdown at ~11.4 m/s is power-off, below FBW min by design)
+airspeed_max = 18.0
+qcmd_max_dps = 20.0           # PFCS pitch-rate command limit (src/pfcs/pfcs_attitude_hold.jl) -> PTCH2SRV_RMAX_UP/DN
+rngfnd_type = 16              # VL53L0X/VL53L1X (Pololu VL53L1X #3415)
+rngfnd_addr = 41              # 0x29
+arspd_type = 1                # I2C MS4525DO (Matek ASPD-4525)
+can_tail_servo_channels = [7, 8]   # rudder + elevator on the tail DroneCAN node
+lua_facs_period_ms = 50       # snoopy_fc.lua update period (= 1/facs_hz)
+servos = [
+  { ch = 1, fn = 70, name = "contra front motor (ARK 4IN1 ESC)", min = 1000, max = 2000, trim = 1000 },
+  { ch = 2, fn = 70, name = "contra rear motor (ARK 4IN1 ESC)", min = 1000, max = 2000, trim = 1000 },
+  { ch = 3, fn = 94, name = "bow EDF port (Script1, owner: edf_rampoff -> popup)", min = 1000, max = 2000, trim = 1000 },
+  { ch = 4, fn = 95, name = "bow EDF stbd (Script2, owner: edf_rampoff -> popup)", min = 1000, max = 2000, trim = 1000 },
+  { ch = 5, fn = 4,  name = "aileron (E12 ES08MA II)", min = 1100, max = 1900, trim = 1500 },
+  { ch = 6, fn = 2,  name = "flap (E13 ES08MA II)", min = 1100, max = 1900, trim = 1100 },
+  { ch = 7, fn = 21, name = "rudder (E14 ES08MA II, DroneCAN tail node)", min = 1100, max = 1900, trim = 1500 },
+  { ch = 8, fn = 19, name = "elevator (E15 ES08MA II, DroneCAN tail node)", min = 1100, max = 1900, trim = 1500 },
+]
+
+[gains_V1]
+KR = 2.0        # KR2.0 alternative [2026-12-14]; was 1.5 in the first WARN fix; was 3.0 (shared): slower reference model -> T7 100->164 mm step overshoot 12.6 -> ~6.4 mm
+K_HI = 40.0     # was 80.0: less integrator wind-up through the step
+K_HP = 50.0     # was 40.0: stiffer proportional term recovers the tracking lost to the slower reference model
+# K_HD stays 16.0 (shared)
+
+[sensors_V1]
+est_omega = 2.2   # was 2.5 (shared): lower ToF-glint-to-height-estimate bandwidth -> T7 glint estimate error 15.7 -> ~14.2 mm

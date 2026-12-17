@@ -1,0 +1,709 @@
+             Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+             Low-Aspect-Ratio Wings for Wing-Ships
+                           Antonino Filippone* and Michael S. Selig*
+                    Department of Aeronautical & Astronautical Engineering
+                          University of Illinois at Urbana-Champaign
+                                    Urbana, IL 61801-2935
+
+
+Abstract                                                     Introduction
+ Flying in ground poses technical and aerodynam-            Wing-in-ground planes (wing-ships) are aircraft
+ ical challenges. The requirements for compact-             that fly in near-ground. Since the lift is generated
+ ness, efficiency, maneuverability, off-design oper-        by forward flight, the wing-ship is fundamentally
+ ation, open new areas of investigations in the field       different from a hover-craft, which generates a jet
+ of aerodynamic analysis and design. A review of            of high pressure flow to lift itself. Due to the rela-
+ the characteristics of low-aspect ratio wings, in and      tively low resistance of the air (1/800th of that of
+ out-of-ground, is presented. It is shown that the          the water), the wing-ship can fly at a much higher
+ performance of such wings is generally inferior to         speed than any existing ship. Experiences made
+that of slender wings, although in ground place-            in the former Soviet Union showed that the vehi-
+ ment can yield substantial improvements in the             cles traveled fast, reliably, and were insensitive to
+aerodynamic efficiency. The use of tip devices, such        rough seas.
+as winglets and endplates, or an appropirate tip               Although ideas about hybrid ship-planes go back
+design, can change substantially the characteris-           over a hundred years, the earliest practical designs
+tics of the wing. Thin and thick airfoil sections          were developed in the Soviet Union in the 1960s1.
+are designed in ground effect, by using a multi-           Some of the most outstanding vehicles are listed
+point inverse design method based on conformal             in Table 1. The prototypes were designed for mil-
+mapping, to perform best either at constant lift or        itary purposes, rescue operations, civil transport,
+at increasing ground clearance. Three-dimensional          and cargo services. One of the first commercial
+computations have been performed with a panel              vehicles was the KM model (Korabl Maket, ship
+code (VSAERO), and compared with available exper-          model), developed at the Central Hydrofoil Design
+imental data at aspect-ratios as low as 1. Wings           Bureau at Gorkii in the early 1960s. It flew over the
+of aspect-ratio 1.5 to 2.5 having the airfoil sections     Caspian Sea at a top speed of 500 km/h powered
+presented in this work have been computed at var-          by 10 jet engines. The A-90 Orlyonok wing-ship,
+ious ground clearances. It is concluded that de-           designed in 1979 at Gorkii, could operate at a sea
+sign in ground effect is possible, and that the ex-        State 5, travel up beach and over flat terrain. The
+isting computational methods are adequate for an           Lun' Spasatel, a later model derived from the KM
+approximate study of low-aspect-ratio wings, al-           in the late 1980s, had a larger wing span and a
+though many flow phenomena require detailed in-            shorter fuselage. It was propelled by 8 jet engines,
+vestigastions.                                             and had a cruise height of 1-4 meters above calm
+                                                           sea, although it could fly in 3.5 m high waves! The
+   'Post-doctoral Fellow, Member AIAA.                     cruise height of other (less famous) Soviet wing-
+   t Assistant Professor, Senior Member AIAA. Copyright ships varied from 4 to 90 m on snow-bound terrain,
+© 1998, by A. Filippone and M. Selig. All rights reserved.
+Published by the American Institute of Aeronautics and As- flat tundra, and ocean seas. The construction of
+tronautics, Inc with permission.                           such vehicles was generally preceded by
+
+                                                         1
+               Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+        Data          Korabl Maket     Lun Spasatel       Orlyonok A90   Beriev VVA-14    Raketa 2-2
+ wing-span (m)             32-40           44                  31              —             19.5
+ total length (m)         93-106            73                58               —            33.5
+ loaded weight (t)          500            400              125-140            —              31
+ speed (Km/h)            400-500           450              350-400            —             180
+ max range (Km)            3000           3000             1100-3000          8000           500
+ cruise height (m)          —              1-4                —                —              —
+
+   Table 1: Various dimensions of existing Soviet wing-sbips. Ranges given in each box are dependent on the
+   vehicle's version (commercial, military, cargo). Weights are intended for loaded vehicles. Some data are
+   unknown.
+                                                              The KM vehicle had rectangular wings mounted
+ experimentation on smaller ones, single- or double-       high, no dihedral, tail-wing tapered, swept, with
+ seaters, although a large vehicle weighing nearly         large dihedral angle. The Lun' Spasatel had rect-
+ 1000 tons (Beriev VVA-14) was designed and                angular wing mounted low. The Orlyonok had
+tested in 1976.                                            wing mounted lower, small tip skegs, trailing edge
+   In the late 1980s it was estimated2 that                flaps. Tapered and swept tail-plane with zero dihe-
+with improved aerodynamics a wing-ship weighing            dral and four elevetors/side. Raketa 2-2 had small
+300 tons would have a chord of 36 m, a wing span           canards, down-turned tips, rectangular main wings
+of 40 m, a total fuselage length of about 100 m, and       with wing skegs, wing flaps, elevens, aspect-ratio
+would fly in ground effect at a cruise height of 3.5-      about 1. The Beriev VVA-14 had short anhedral
+7.0 m. Cruise speed would be about 250 km/h, and           wings.
+the vehicle would require 40,000 kW thrust from               Wing-ships operate on the principle that by fly-
+the propulsion system. Such a vehicle could oper-          ing in close proximity to the ground the induced
+ate year-around over 90% of the world seas, in        drag is reduced for a given lift coefficient because
+particular: inland waters and offshore areas (life boats,     the downwash is inhibited by physical bounds.
+coast guard units, high speed ferries), coastal traffic    Ground effect become significant at cruise altitudes
+(as fast passenger ferries and freight), and overland      of h/c ~ 0.1-0.3. Assuming a design ground clear-
+(crossing flat areas, ice and snow, along with possi-      ance of h/c = 0.25 with a design cruise height of
+ble mono-rail vehicles). Other advantages include:         3-4 m, the wing chord becomes 12-15 m. To main-
+reduced fuel consumption, high payload, high de-           tain a compact shape, a wing-ship must have a rel-
+gree of comfort, easy to pilot, and low take-off           atively short semi-span. The required lift, on the
+speed. The low power required by this type of craft        other hand, can be achieved by increasing the wing
+is a result of improved lift/drag ratio of a wing-in-      chord, which — at constant ground clearance —
+ground effect as compared with flight out of ground        improves the ground effect gains. There sometimes
+effect.                                                    appears to be a lower limit for h/c of approximately
+   More recently wing ships have been designed             0.1 below which the wing experiences a downforce
+and produced in Germany, China and USA. These              termed suck-down. The effect depends on the ge-
+are generally much smaller units, often prototypes,        ometry (in particular, on the amount of camber),
+with limited passenger capabilities. A preliminary         and must be seriously investigated, to avoid the
+design of a wing-in-ground aircraft was performed          sinking effect on the ship. The concept of sinking
+at the University of Illinois in 19933. A critical         a wing is widely applied in race car aerodynamics
+analysis of wing-ship conceptual design is presented       to increase the grip and the cornering speed of the
+in4.                                                       car. The phenomenon is caused by a Venturi-type
+   The experience briefly reported above has led           flow, where the acceleration below the wing leads
+to the introduction of wings of various planforms          to a pressure drop, that is enhanced as the ground
+(trapezoidal, rectangular, tapered, with/without           clearance decreases.
+dihedral) and the most disparate configurations.              Low-aspect-ratio wings, while best suited for the
+             Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+present applications, are not well suited for conven-  A combination of partial and progressive separa-
+tional aircraft transport, since the efficiency L/D tion may cause destabilizing changes in tne pitch-
+of the wing increases with the aspect-ratio. There-        ing moment, frequently at low values of CL and in
+fore, the wing-ship performance must be compared           both incompressible and compressible flow6. This
+to that an air-cushion machine (hover-craft) flying        behavior is known as breakdown in the pitching
+over water, rather than an aircraft.                       moment, and the lift obtained at that point is the
+   The aim of this paper is to investigate the perfor-     inflection lift.
+mance of ground effect performances of low aspect-            Experiments carried out in Germany in the
+ratio wings suited for wing-ship applications. Al-         1940s7 for swept and unswept wings of aspect-
+though high lift devices are sometimes an integral         ratios A = 1-5 at Re = 106 showed that the CLmax
+part of a wing-ship, high lift devices (e.g. flaps) are    is relatively insensitive to A for A > 2, with an al-
+not addressed in this paper.                               most constant angle of maximum lift.
+                                                              For smaller aspect-ratios (1 < A < 2) the an-
+                                                          gle of maximum lift moves upwards to 30 deg.
+Low Aspect-Ratio Wings:                            A      At even smaller aspect-ratios (A < 1) experimen-
+                                                          tal investigations8 show that the values of the lift
+Review                                                    coefficient are considerably larger than those pre-
+                                                          dicted by linear wing theory. The lift coefficient
+Aerodynamic flows past low aspect-ratio wings             grows at a faster rate because the tip vortices
+are strongly three-dimensional and vorticity-             strongly interact with each other, while the cen-
+dominated, with some degree of trailing-edge sep-         ter of the wake is pushed downwards. Some non-
+aration. In some cases the tip vortices can interact      linear lifting line theory computations8"12 are re-
+with each other downstream; whereas, on the wing          markably close to the measurements for both delta
+itself the tip flow can reach the symmetry plane.         wings and swept-back wings with A = 1. Exper-
+   Low sweep is required to fly at high lift and slow     imental data for squared wings (^4 = 1) report
+speeds. In fact, low-.4 wings have a high angle of        'maximum lift coefficients that are extraordinarily
+attack at Cxma., a low lift-curve slope, and (gener-      high'11 (CLmax ~ 1.3).
+ally) a longitudinal stability that deteriorates with         Another important detail is the leading-edge de-
+the increasing angle of attack and moderate to high       sign, especially for swept-back wings. Sharp lead-
+sweep angles. Sweepback causes the load on the            ing edges promote early flow separation (as with
+wing of a given A to be further concentrated out-         the delta wing) even at small angles of attack. An
+board when the increasing sweep angle. This pro-          empirical correlation yielding the limiting leading-
+motes undesirable tip stall.                              edge radius is given in5 , deduced from the analysis
+   Experimental investigations on highly swept            of a large number of wings.
+wing showed that the root sections do not expe-               The effect of aspect-ratio on lift and drag have
+rience high leading-edge pressure peaks5. In ad-          been compared by Betz and Wieselsberger12 using
+dition, the spanwise pressure gradients cause an          the Lanchester-Prandtl correlation, given by
+outward drain of the boundary layer from the root
+sections. The combined influence of these two ef-
+                                                                                +             -J            (1)
+fects makes the root sections highly resistant to                                        A    A0
+flow separation and therefore capable of developing
+local lift coefficients that more than compensate for     where the index 'o' is relative to the reference data.
+the lift losses that occur when the tip sections of       The above expression was originally obtained for a
+the wing stall. As a consequence, the wing root           lifting surface with elliptic spanwise loading. With
+sections stall at very high angles, and the tip sec-      Eq. 1 measured polars can be transformed to a
+tions stall at much smaller angles. The thinner the       known polar of given aspect-ratio. For wings in
+wing, the lower the angle of attack at which the          ground effect, such a correlation does not exist.
+vortex flow is observed5.                                 The wing aspect-ratio influences the lift curve slope
+             Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+according to C'L/C'Loo = A/(A+2). The total drag        to 6, untwisted wings, with/without winglets at
+of a wing consists of both the profile (viscous) drag   various ground clearances have been treated by
+and induced drag. The profile drag is largely inde-     Fink and Lastinger16. Aspect-ratio 2 (or higher)
+pendent from A. The induced drag is created by          whig, untwisted, at various sweep angles, 18%-
+the downwash generated by the tip vortices. Low-        thick, round tip, with without flaps and elevens,
+A wings have generally higher induced drag than         and fuselage (wing-body combination) have been
+slender wings.                                          tested by Paulson and Kjelgaard15. Aspect-ratio
+   Rolling moment due to sideslip of rectangular        5 whig, untwisted, unswept, 12% thick, without
+wings is considerably lower than that for delta         other devices, out-of-ground effect17. High lift sys-
+wings and swept-back wings. For aspect-ratios           tems and short aspect-ratio wings in ground ef-
+in the range 2 < A < 3 experimental results             fect have been tested more recently at Gottingen18.
+show an increase for the decreasing aspect-ratios       Furthermore, there is a large body of experimen-
+(NACA measurements13). The response of rectan-          tal work from Lockeed19 and Douglas Aircraft20.
+gular wings, delta wings and wings with sweptback       Other experimental data for low aspect-ratio wings
+to yawing moment due to sideslip is similar to that     are available in some older literature21"22.
+of rolling moment.
+
+                                                        Airfoil Requirements
+Tip Effects
+                                                      For this study, two airfoils were designed using the
+ Only few of the studies mentioned above has ad- multipoint inverse method for multi-element air-
+ dressed the influence of the tip flows on the over- foil design documented in23. This design method
+ all performances of the low aspect-ratio wings. In is driven by a MATLAB-based graphical user inter-
+fact, as the wing becomes shorter, the geometry of face (GUI) enabling rapid, interactive design. The
+the tip becomes essential hi determining the aero- method couples an isolated-airfoil inverse design
+dynamic characteristics. Round tips and fairings code documented in24"25 with a panel method for
+increase the effective aspect-ratio, promote or de- multi-element airfoil analysis. In the current de-
+lay tip stall, and contribute in considerable amount sign problem, the single-element airfoil in ground
+to the total lift and drag forces. Tip separation oc- effect is modeled as a two-element airfoil — the ac-
+curs before than the wing trailing edge. The way tual airfoil and its image due to the presence of the
+separation occurs is strongly dependent on the ge- ground.
+ometry.                                                  The two airfoils design here are referred to as
+    Vertical winglets/endplates are useful in improv- "thin" and "thick" with design requirements listed
+ing the L/D ratio. The tip design should be a com- in Table 2. The objective in setting the require-
+promise between the extra vortex lift obtainable ments was to study the effects of the operational
+from a low-,4 wing and its lateral and longitudinal lift range — low lift for the thin airfoil, high lift
+stability.                                            for the thick airfoil. The indicated nondimensional
+                                                      chord c is a measure of the resulting chord required
+                                                      for a whig hi ground effect ship such that the take-
+Earlier Experimental Work                             off gross weight remains constant which nominally
+                                                      scales with c<7/. The thickness requirement was
+There are several publications reporting experi- dictated by assuming a constant span loading, and
+ments on low aspect-ratio wings. Ref14 deals with hence a desired constant physical wing thickness.
+aspect-ratio 1 wings, untwisted, unswept, 11- and The h'/c ratio was determined by the requirement
+22%-thick, with flat tip or lower winglet, at vari- of operating in the same sea state, e.g. constant
+ous ground clearances. Experimental data for 11%- height h' — as measured from the lowest point of
+thick wing with winglet obtained by Carter14 and the airfoil, hi this case the trailing edge. Since h' is
+Paulson-Kjelgaard15 do not agree. Aspect-ratio 1 a constant hi the design while the chord changes,
+            Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+the h'/c changes accordingly.                               A stronger effect — the ram effect — dominates,
+                                                            however. The lower surface flow is brought much
+                                                            closer to stagnation, and consequently this larger
+              Parameter     Thin    Thick                   effect combined with the image vortex effect leads
+              ^t,design      10       2                     to a net increase in lift as shown Fig. 2. The
+              C               1      0.5                    dominant ram effect for the lower ground heights
+              cd~L            1       1                     is driven mainly by the angle of attack of the airfoil,
+              t/C             6       12                    resulting in slowing of the flow beneath the airfoil
+              h'/c          0.12     0.24                   — the higher the angle, the greater the ram-effect
+              a (deg)        3.1      6.0                   contribution to lift for a given ground height.
+                                                               For the thick airfoil, the lift close to the ground
+    Table 2: Tiin and thick airfoil design require-
+    ments and resulting design angle of attack.
+                                                            as indicated in Fig. 2 does not rise as it did with
+                                                            the thin airfoil for two reasons. First, the image
+The resulting airfoils at the required angles of at-        vortex effect dominates largely as a result of the
+tack are plotted to the design chord lengths (Table         higher lift coefficients of the thick airfoil. This ef-
+2) in Fig. 1.                                               fect dominates the velocity distributions shown in
+    The effects on the lift coefficient of operating in     Fig. 3b for an angle of attack of 6 deg for h/c of
+ ground effect as shown in Fig. for both the thin           0.25, 0.75, and oo. Second, the ram effect is not as
+ and thick airfoils. For the thin airfoil, the angles of   large because the angle for a given lift coefficient is
+ attack of 4.5, 6.5, and 8.5 deg correspond to out-        not as great as it is for the thin airfoil.
+ of-ground effect lift coefficients of 0.938, 1.167, and       Another ground effect not appreciably displayed
+ 1.393, while for the thick airfoil 4, 6, and 8 deg        in these results for lifting airfoils is the venturi ef-
+correspond to lift coefficients of 2.316, 2.546 and        fect. This latter effect is present with inverted air-
+2.772, respectively. What is clear from Fig.2 is           foils, such as those employed in auto racing, e.g.
+that the thin and thick airfoils behave differently        Indy cars. In this case, the flow is greatly accel-
+close in ground effect, while for h/c's values greater     erated between the airfoil in the ground resulting
+than approximately 2 a trend emerges. It should            in a suck-down effect, or in motorsports terminol-
+be noted that h/c is measured from the 1/4 chord           ogy, downforce. Also, the "forward-wash" effect
+point, and the airfoil rotates about this point on         becomes a "rear-wash" leading to a locally higher
+the chord line.                                            freestream and hence greater downforce.
+    Some understanding of the changes in lift with             The effect of the ground on the maximum lift
+proximity to ground can be gleaned from the ve-            coefficients of the thin and thick airfoils can be
+locity distributions about the thin airfoil at ground      deduced from the velocity distributions shown in
+heights h/c of 0.25, 0.75, and oo for a = 6.5 deg          Figs. 4a and 4b, which correspond to respective
+as shown in Fig. 3a. As the airfoil approaches the         constant lift coefficients, rather than constant an-
+ground from oo, the first effect on the airfoil is that    gles of attack as in Fig. 3a and Fig. 3b. For the thin
+due to the image vortex, in particular the "forward-       airfoil since the lift at h/c = 0.75 is less than that
+wash" on the airfoil produced by the image-airfoil         out-of-ground effect (Fig. 2), the angle of attack
+bound vortex. Thus, the "freestream" seen by the           must increase for this height. For h/c = 0.25, how-
+airfoil is effectively reduced, resulting in a reduced     ever, the gain in lift with ground proximity leads
+lift coefficient as ground is first approached. This       to a lowering of the angle of attack. In particular,
+reduction in the "freestream" is the cause for the         the constant lift coefficient of 1.167 yielded corre-
+overall lower velocity distribution about the thin         sponding angles of attack of 6.5, 6.83, and 5.45 deg
+airfoil for h/c = 0.75 in Fig. 3a as compared with         for h/c values of oo, 0.75 and 0.25 respectively. As
+the out-of-ground effect case. As the airfoil moves        can be seen, while the angle of attack is less near
+closer to the ground, the "forward-wash" effect in-        the ground (h/c = 0.25), the suction-side pressure
+creases as can be seen by a lowering of the upper          gradient on the airfoil changes very little. Thus, it
+surface velocity (non-dimensionalized still be FQO).       can be expected that for this airfoil the maximum
+             Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+lift coefficient is hardly changed by ground effect. data are compared with experiments with a wing
+    For the thick high-lift airfoil, however, the trends out of ground. The computation was performed by
+are reversed. To compensate for the dramatic loss         using a free wake analysis and a boundary layer it-
+ in lift, the angle of attack must be increased sub-      eration, that works very well under mild pressure
+stantially. Specifically, to maintain the constant        gradients. The computed polar is very close to the
+lift coefficient of 2.186, angles of attack of 2.9, 6.4   experimental data for a wide range of angles of at-
+and 12 deg were required for h/c values of oo,            tack.
+0.75 and 0.25 respectively. From Fig. 4b it can
+                                                             Wings of aspect-ratio as low as one, Fig. 6, have
+be seen that the high angle of attack in ground           been computed both in- and out of ground ef-
+effect leads to a strong adverse pressure gradient
+                                                          fect, after the wake separation line has been ad-
+on the leading-edge upper surface. When this is
+                                                          justed. The results are generally satisfactory, al-
+compared with the out-of-ground effect case, it can       though problems of tip flow separation are very dif-
+be deduced that the out-of-ground effect maximum
+                                                          ficult to handle. Also the results of Fig. 7 have been
+lift coefficient will be greater than that in ground
+                                                          obtained with a free wake analysis and a boundary
+effect. Thus, the maximum lift characteristics of         layer interaction.
+airfoils in ground effect as compare with the out-
+of-ground effect conditions depends strongly on the          Figure 8 shows the computed CL and the effi-
+airfoil geometry — the maximum lift coefficient of        ciency CL/CD versus aspect-ratio for the two wings
+highly cambered airfoils will decrease with decreas-      at a = 0 at the design ground clearances. The val-
+ing ground clearance owing to the occurrence of a         ues obtained for the thick wing are considerably
+strong leading-edge suction peak.                         higher.
+                                                             The lift characteristics of two wings, having the
+                                                          thin and the thick airfoil sections, respectively,
+The Low Aspect-Ratio Wings                                have been computed as shown in Fig. 9. The thin
+Methods used to predict the performance of wings          wing was at the design clearance of h/c = 0.12, has
+in ground range from 2-D potential flow meth-             an aspect-ratio A = 2.0, with a unit chord (design
+ods, with/without boundary layer displacement
+                                                          conditions of Table 2), while the thick wing was
+effects18, to 3-D steady/unsteady lifting surface         placed at the design clearance h/c = 0.24, had the
+method26. Approximated linear methods, such               same span, but half the chord, hence an aspect-
+that of Multhopp9, Betz11 and Truckenbrodt17 are          ratio A = 4.0. The lift values of the thick wing are
+sometimes used for wings with moderate sweeps.            much larger, showing a gap ACx of about 0.75 in
+                                                          ground effect.
+   In the present work the low-order panel method
+VSAERO27"28 has been used for the calculations                With the airfoils section described in this pa-
+shown in this paper. Currently, problems described        per we have computed rectangular wings of aspect-
+by several hundred body and wake panels require           ratios A = 1.5, 2.0, 2.5, at the design ground clear-
+no more than a few minutes per run on a personal          ances h/c = 0.12, 0.24 and out of ground, with
+computer. The low computing cost makes VSAERO             round tips and endplates. Figure. 8a shows the
+a practical tool for solving complex non-linear aero-     lift characteristics for the thin wing, FigSb shows
+dynamic problems. An interface is provided to             the corresponding aerodynamic efficiency CL/CD-
+VSAERO to compute entire polar characteristics of a       The angle of attack was a = 0.0. The values ob-
+given wing. This computer code has been validated         tained for a wing with a rectangular endplate are
+in the present work by computing low-aspect ratio         considerably higher than the values obtained wih a
+wings in- and out of ground. The results have been        simple round tip. The ffect of the plate is to diffure
+compared with experimental data.                          the tip vortex and reduce the loss of lift at the outer
+   Figure 5 shows the results for the computed po-        board. The effect of the spanwise lift distribution
+lar of an aspect-ratio A = 5 wing having a con-           is shown in Fig. , at ground clearance h/c = 0.12
+staint airfoil section NACA 2412. The computed            and out of ground.
+             Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+Conclusions                                             size. Computations performed on the thin wing at
+                                                        all aspect-ratios, in and out-of-ground effect, have
+It is possible to design airfoils in ground effect, us- shown a substantial reduction in the loss of lift due
+ing multi-point design techniques, that include ge- to end-effects, and tip vortex roll-up. Other tech-
+ometrical constraints and specified pressure distri- nical solutions may include boundary layer fences
+bution. The method features the possibility of de- to reduce the three-dimensionality of the flow.
+signing an airfoil with a flap system (also in ground      The nature of the tip geometry is essential hi
+effect).                                                determining the characteristics of the wings of low
+   The inverse design method is very useful to aspect-ratio. It is not possible to compute flow sep-
+analyze finite wings (an inverse design method aration with inviscid methods; however, separation
+for finite wings in ground effect does not exist). affects the wing characteristics in a stronger degree
+The analysis has been carried out with a three- than in slender wings.
+dimensional panel method, for both simple wings            Main problems are believed to be the tip effects
+and wings with tip devices (endplates).                (which can change consistently the wing charac-
+   For the airfoil in ground effect is was found that teristics, in and out of ground), the stability of the
+the airfoil loses lift (with respect to an airfoil out of wing, both static and dynamic, the take-off condi-
+ground) at high lift, and gains lift at low lift. This tions, and the behavior during banking flight.
+is due to the negative effect of the mirror image
+airfoil with the airfoil itself is highly loaded. Neg- Acknowledgements
+ative ground effects have been found on cambered
+airfoils in ground placement.                             The authors with to thank Ashok Gopalarathnam
+   The lift curve slope increases in ground effect for for his help in developing the MATLAB-GUI in-
+both the thin and thick wing. At some negative terface used extensively in the airfoil design part
+angles of attack there is an inversion in the lift of this effort.
+generated, since the wing-in-ground becomes less
+effective than the wing out of ground.
+   Low aspect-ratio wings in ground effect have References
+been computed with a three-dimensional panel 1
+method (VSAERO). The results have been compared B. Gurton. The Encyclopedia of Russian Air-
+with experimental data. At relatively high aspect- craft 1875-1995, pages 511-526. Motorbooks In-
+ratios (A ~ 5) the results are encouraging, both in- ternational Publishers & Wholesalers, Osceola, WI
+and out of ground. At lower aspect ratios tip sep- 54020,   2
+                                                                  USA, 1995.
+aration occurs. If the separation line is known, the          R. Di Trillo, editor. Jane's High-Speed Marine
+results are in excellent agreement with the experi- Craft and Air-Cushion Vehicles. Jane's Tranport
+mental data for aspect ratios as low as 1 (squared Data, 1989.
+wings).                                                     3
+                                                              F.A. Balow IE, J.G. Guglielmo, and K.R.
+   The wing CL increases slightly with the increas- Sivier. Design and Evaluation of a Midsize Wing-
+ing aspect-ratio, and shows values sensibly higher in-Ground Effect Transport. AIAA Paper 93-3952,
+for the thick wing. The lift coefficients are in both 1993.
+cases much lower than the values computed for the           4
+2D airfoils in the design stage. This is clearly due          S. Ando. Critical Review of Design Philoso-
+to the three dimensional effects.                         phies  for Recent Transport WIG Effect Vehicles.
+   The thick wing has also a larger aerodynamic ef-       Trans.   Japan Soc. Aero. Space Sci., Vol. 33, No.
+ficiency, both hi- and out-of-ground. At the aspect-      99, pp.  31-40, 1990.
+                                                            5
+ratios considered the thick wing is about three               C.G. Furlong and J.G. McHugh. A Summary
+tunes as efficient.                                       and Analysis of the Low-Speed Longitudinal Char-
+   Three-dimensional effects on the lift can be re- acteristics of Swept Wings at High Reynolds Num-
+duced by using endplates of appropriate shape and ber. Report NACA 1339, 1957.
+           Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+  6                                                      17
+       J.C. Cooke and G.C. Brenner. Boundary Layer          H. Schlichting and E. Truckenbrodt. Aerody-
+ and Flow Control, The Nature of Separation and namics of the Airplane. McGraw-Hill, New York,
+ Its Prevention by Geometric Design in a Wholly 1979.
+ Subsonic Flow, pages 144-185. Pergamon Press,           18
+                                                            D. Steinbach and K. Jacob.      Some Aero-
+ Oxford, 1961.                                        dynamic Considerations of Wings near Ground.
+    7
+      K. Bussmann and K. Kupfermann.            The-   Trans. Japan Soc. Aero. Space Sci.. Vol. 34,
+ oretische und experimentelle Untersuchngen No. 104, pp. 56-70, Aug. 1991.
+ an schiebenden Flugeln insbesondere Pfeil und           19
+                                                           Lockeed Company. Wind Tunnel Investigation
+ Deltafliigeln. ZWB Lufo. TB 11, Vol. 8, pp. of Single and Tandem Low Aspect-Ratio Wings in
+ 245-251, 1944.                                       Ground Effect. Technical Report L-53, Lockeed
+    8
+      .K Gersten.     Nichtlineare tragflachentheorie Fluid Dynamics Laboratory, Calif., May 1963.
+ insbesondere fur tragfliigel mit kleinem Seiten-        20
+                                                           Douglas Aircraft Co. Wing-in-Ground Effect
+ verhaltnis. Ing-Arch, Vol. 30, pp. 431-452, 1961. Vehicles. Technical Report, 1977.
+    9                                                    21
+     H. Multhopp. Methods for Calculating the              L. Prandtl. Application of Modern Hydrody-
+Lift Distribution of Wings (Subsonic Lifting Sur- namics to Aeronautics. NACA 116, 1921.
+face Theory). Report ARC RM-2884, 1950/55.              22
+    10
+                                                           I.H. Abbott and A.E. Von Doenhoff. Theory
+       E. Truckenbrodt.       Tragflachentheorie bei of Wing Sections. Dover Ed., New York, 1959.
+Inkompressibler Stromung. Jb. WGL, pp. 40-65,           23
+                                                           A. Gopalarathnam and M. Selig. A Multipoint
+ 1953.
+                                                      Inverse Design Method for Multi-Exlement Airfoil
+    n
+      Betz. A. Aerodynamic Theory, Applied Air- Design. J. Aircraft, (to appear).
+foil Theory, Vol. 4, Division J. Pergamon Press,        24
+                                                           Selig.M.S. and M.D. Maughmer. Generalized
+Oxford, 1934.                                         multipoint inverse airfoil design. AIAA J., Vol.
+    12
+        C. Wieselberger.     Experimentelle Priifung 30, No. 11, pp. 2618-2625, Nov. 1992.
+ der Umrechnungsformeln.        Oldenbourg, Berlin-     25
+                                                           Selig.M.S. and M.D. Maughmer. Multipoint
+Munchen, 1921. in Prandtl, Wieselberger, and inverse airfoil design method based on confonnal
+Betz : Ergebnisse der Aerodynamischen Versuch- mapping. AIAA J., Vol. 30, No. 5, pp. 1162-
+sanstalt zu Gottingen, Vol. 1, pp. 49-53.             1170, May 1992.
+    13
+       J. Fischel, R.L. Naeseth, J. Hagermn, and        26
+                                                           A.O. Nuhait and D.T. Mook. Numerical Sim-
+W.O. O'Hare. Effect of Aspect-Ratio on the Low ulation of Wings in Steady and Unsteady Ground
+Speed Characteristics of Low Aspect-Ratio Wings Effects. J. Aircraft, Vol. 26, No. 12, pp. 1081-
+Equipped with Flap and Retractable Ailerons. Re- 1089, Dec. 1989.
+port NACA 1091, 1952. (formerly TN 2347, TN-            27
+2348).                                                     B. Maskew. Prediction of Subsonic Aeoro-
+   14
+                                                      dynamic    Characteristics: A Case for Low-Order
+       A.W. Carter. Effect of Ground Proximity of Panel Methods. J. Aircraft, Vol. 19, No. 2, pp.
+the Characteristics of Aspect-Ratio 1 Airfoils with 157-163, Feb. 1982.
+and without Endplates. TN D-970, NACA, 1961.            28
+   15
+                                                           J. Nathman. Vsaero User's Manual, Version
+       J.W. Paulson and Kjelgaard S.O. An Ex- V 5.6. Analytical Methods Inc.
+perimental and Theoretical Investigation of Thick
+Wings at Various Sweep Angles in and out of
+Ground Effect. Report NASA 2068, 1982.
+  16
+    M.P. Fink and J.L. Lastinger.         Aerody-
+namic Characteristics of Low-Aspect-Ratio Wings
+in Close Proximity to the Ground. TN D-926,
+NACA, 1961.
+
+                                                 8
+           Copyright© 1998,                 American Institute of Aeronautics and Astronautics, Inc.
+
+
+                                                                              AC,/C,
+
+                 thin airfoil: Cl = 1, alfa = 3.1 ——
+                thick airfoil: Ci = 2, alfa = 60 •-••••
+
+
+
+
+                                                                       -0.5
+
+
+Figure 1. : Designed airfoils sections. Design                      Figure 2. : Lift characteristics of the thin and
+points are: thin airfoil CL = 1.0, a = 3.1 deg,                      thick ajrfOJ7<j <& a function of the angle of attack
+h/c = 0.12; thick airfoil: CL = 6.0, a = 2.0                             ground clearance.
+deg, h/c = 0.24.
+      v
+                     Thin Airfoil [alfa = 6.5]                                               Thick Airfoil [alfa = 6 deg]
+      2                                                                 2
+                                                h/c = 0.25
+     1.8                                        h/c = 0.75            1.8
+                                                 h/c = inf
+     1.6                                                              1.6
+     1.4                                                              1.4
+     1.2                                                              1.2
+      1                                                                 1
+
+    0.8                                                              0.8
+    0.6                                                              0.6
+    0.4                                                              0.4
+    0.2                                                              0.2
+                                                              a.)                                                                  b.)
+      0                                                                0
+              0.2                         0.6
+                          0.4. 1
+                                   X/C               0.8                               0.2         0.4
+                                                                                                         X/C 0.6            0.8
+
+     Figure 3. Computed velocity distributions on the thin a.) and thick airfoil b.), as function
+     of the ground clearance.
+      v
+                    Thin Airfoil [Cl = 1.167]                                                Thick Airfoil [Cl = 2.106]
+      2                                                              2.5
+                                    h/c = 0.25, alfa = 5.45                                               h/c = 0.25, alfa =12.
+    1.8                             h/c = 0.75, alfa = 6.83                                               h/c = 0.75, alfa = 6.4
+                                      h/c = inf, alfa = 6.5                                                h/c = inf, alfa = 2.9
+    1.6
+    1.4
+
+    1.2                                                              1.5
+      1
+
+    0.8
+
+    0.6
+    0.4                                                              0.5
+    0.2
+                                                              a.)                                                                  b.)
+     0 I
+              0.2        0.4.            0.6        0.8                            0.2                         .0.6         0.8
+                                ^-/ v                                                                    X/C
+    Figure 4. Computed velocity distributions at constant Ci on the thin a.) and thick airfoil
+    b.), as function of the ground clearance.
+           Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+ CL
+ 1.5                                                           1.5
+                                                                                                           20.0 deg
+
+
+
+                                                 22.4
+
+
+
+
+0.5                                                           0.5
+
+
+
+
+                                   Calculation                                           Wing in Ground (calculated)
+                                    Exp. Data                                         Wing out of Ground (calculated)
+
+               0.05   0.1   0.15         0.2                                 0.05      0.1         0.15         0.2
+                  CD                                                  CD
+  Figure 5. Computed polar for a NACA 2412 wing with A = 5 having a round tip. Graphic
+  of the left shows comparison between the calculated polar and the experimental data. The
+  graphic on the right shows a comparison of predictions between in- and out-of-ground effect
+  for the same wing.
+
+
+
+
+CL                                                             CL
+1.6                                                           1.6
+
+       Calculated                                                    Calculated -*-
+1.4     Exp. data                                             1.4     Exp. data *
+
+1.2                                                           1.2
+
+  1                                                             1
+
+0.8                                                           0.8
+
+0.6                                                           0.6
+
+0.4                                                           0.4
+
+0.2                                                           0.2
+
+ 0                                                             0
+          -5                 10         15          20                  -5                          10         15       20
+
+
+ Figure 6. Computed CL-curve for a rectangular wing of aspect-ratio 2 with fiat tip, Glen-
+ Martin 22 airfoil section (22%-thick), out- and in-ground effect (left and right graphic,
+ respectively). The present results are compared with the experimental data of Ref. 14.
+
+
+
+
+                                                         10
+               Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+  CL                                                                 CL
+  i                                                                  I
+                                            Calculated
+                                             Exp. data                    Calculated
+                                                                           Exp. data
+0.8                                                                 0.8
+
+
+0.6                                                                 0.6
+
+
+0.4                                                                 0.4
+
+
+
+0.2                                                                 0.2 •
+
+
+  0 -                                                                0 -
+
+
+              -5                 5     10          15    20                   -5                   10   15    20
+                                 a
+      Figure 7. Computed CL -curve for a rectangular wing of aspect-ratio 1 with Hat tip, Glen-
+      Martin 11 airfoil section (11%-thick), out- and in-ground effect (left and right graphic,
+      respectively). The present results are compared with the experimental data ofRef. 14.
+
+
+
+
+      1
+               Thin Wing
+0.9           Thick Wing
+
+0.8
+
+0.7
+
+0.6
+
+0.5
+                                     ground
+0.4 •
+
+0.3       •
+
+0.2       •
+
+0.1
+      1.4          1.6     1.8         2.2        2.4    2.6          1.4          1.6   1.8   2   23   2.4
+                                 A                                                             A
+      Figure 8. Computed CL (left) and CL/CD (right) versus wing aspect-ratio for two rectan-
+      gular wings having round tip. Angle of attack a = 0 deg. Ground clearances: h/c = 0.12,
+      0.24, and oo.
+
+
+
+
+                                                               11
+                 Copyright© 1998, American Institute of Aeronautics and Astronautics, Inc.
+
+
+
+
+                                                                              0.4
+                                                                                                            in ground: h/c = 0.12
+                                                                                                                   out of ground
+                                                                             0.35
+
+                                                                              0.3
+
+
+                                                                             0.25
+
+                                                                              0.2
+
+                                                                             0.15
+
+                                                                              0.1
+
+
+                                                                             0.05
+    -0.2                                                                            0   0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9         1
+           -4       -2     0   2   4         6     8   10                                               2y/b
+Figure 9.: Computed lift curves for wings in- and                      Figure 10.: Computed Ci(s] spanwise distribu-
+out-of-ground effect. Thick wing A = 4.0 and h/c =                     tion for a rectangular thin wing of aspect-ratio
+0.24; thin wing A = 2.0 and h/c = 0.12.                                A = 1.5 at a = 0 deg, with round tip and end-
+                                                                       plate, in- and out-of-ground.
+
+
+
+
+     0.4                                                          30
+
+                    Endplate                                                  Endplate
+                   Round Tip                                                 Round Tip
+    0.35
+                                                                  25
+
+     0.3
+                                                                  20
+
+    0.25
+
+                                                                  15
+     0.2 -
+
+                                                                  10
+    0.15
+
+
+     0.1
+           1.4      1.6                2.2       2.4   2.6             1.4     1.6       1.8          2.2        2.4       2.6
+
+      Figure 11. Computed CD and CL/CD versus aspect-ratio for rectangular wings having a
+      thin airfoil section with and without endplates Ground clearances: h/c = 0.12, 0.24, oo.
+
+
+
+
+                                                             12
+

@@ -1,0 +1,19 @@
+h/c=0.050  NP_theta= 143.2 NP_cg= 149.1 x_h=  74.7 SSM=+0.686 | wing x_th= 10.6 x_h= 96.3 | eps 0.015/0.096 | analytic 76.7/75.7
+h/c=0.075  NP_theta= 133.3 NP_cg= 113.6 x_h=  45.0 SSM=+0.883 | wing x_th= 16.9 x_h=-76.1 | eps 0.036/0.110 | analytic 77.3/75.7
+h/c=0.100  NP_theta= 123.6 NP_cg= 103.9 x_h=  54.2 SSM=+0.694 | wing x_th= 20.5 x_h= 16.7 | eps 0.055/0.124 | analytic 77.9/75.7
+h/c=0.125  NP_theta= 116.6 NP_cg=  98.8 x_h=  55.0 SSM=+0.616 | wing x_th= 22.3 x_h= 26.2 | eps 0.071/0.136 | analytic 78.4/75.7
+h/c=0.150  NP_theta= 111.5 NP_cg=  95.5 x_h=  55.5 SSM=+0.560 | wing x_th= 23.2 x_h= 29.4 | eps 0.086/0.148 | analytic 78.9/75.7
+h/c=0.200  NP_theta= 104.8 NP_cg=  91.6 x_h=  56.8 SSM=+0.480 | wing x_th= 24.0 x_h= 31.5 | eps 0.112/0.170 | analytic 79.6/75.6
+h/c=0.250  NP_theta= 100.6 NP_cg=  89.2 x_h=  58.8 SSM=+0.419 | wing x_th= 24.2 x_h= 32.2 | eps 0.133/0.189 | analytic 80.0/75.5
+h/c=0.300  NP_theta=  97.7 NP_cg=  87.5 x_h=  61.1 SSM=+0.366 | wing x_th= 24.3 x_h= 32.4 | eps 0.152/0.208 | analytic 80.2/75.3
+h/c=0.400  NP_theta=  93.9 NP_cg=  85.2 x_h=  66.5 SSM=+0.274 | wing x_th= 24.2 x_h= 32.4 | eps 0.182/0.241 | analytic 79.9/74.8
+h/c=0.500  NP_theta=  91.3 NP_cg=  83.5 x_h=  72.4 SSM=+0.189 | wing x_th= 24.1 x_h= 32.0 | eps 0.207/0.270 | analytic 79.1/74.2
+h/c=0.600  NP_theta=  89.4 NP_cg=  82.1 x_h=  78.3 SSM=+0.111 | wing x_th= 24.0 x_h= 31.4 | eps 0.228/0.295 | analytic 78.1/73.5
+h/c=0.700  NP_theta=  87.9 NP_cg=  80.9 x_h=  83.9 SSM=+0.040 | wing x_th= 24.0 x_h= 30.9 | eps 0.246/0.317 | analytic 77.2/72.9
+h/c=0.800  NP_theta=  86.6 NP_cg=  79.9 x_h=  89.0 SSM=-0.024 | wing x_th= 23.9 x_h= 30.3 | eps 0.261/0.336 | analytic 76.2/72.2
+h/c=0.900  NP_theta=  85.6 NP_cg=  79.0 x_h=  93.6 SSM=-0.081 | wing x_th= 23.9 x_h= 29.7 | eps 0.274/0.353 | analytic 75.3/71.7
+h/c=1.000  NP_theta=  84.6 NP_cg=  78.2 x_h=  97.7 SSM=-0.131 | wing x_th= 23.8 x_h= 29.2 | eps 0.285/0.367 | analytic 74.5/71.1
+h/c=1.500  NP_theta=  81.5 NP_cg=  75.4 x_h= 111.8 SSM=-0.302 | wing x_th= 23.7 x_h= 27.4 | eps 0.325/0.415 | analytic 71.5/69.2
+h/c=2.000  NP_theta=  79.9 NP_cg=  73.9 x_h= 118.9 SSM=-0.391 | wing x_th= 23.7 x_h= 26.5 | eps 0.346/0.440 | analytic 69.9/68.2
+OGE: NP_theta=77.0 (no hull 80.9) NP_cg=71.2  eps_vlm=0.383 eps_horseshoe=0.485 eps_datcom=0.348 analytic=66.8 (no hull 70.7) wing AC=23.6 CLa=4.773
+done static

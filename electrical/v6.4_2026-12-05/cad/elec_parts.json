@@ -1,0 +1,92 @@
+{
+ "BATT_3S1300": [
+  "1",
+  "Battery 3S 1300",
+  "#2e8b57"
+ ],
+ "ARK_PAB_12S": [
+  "3",
+  "ARK 12S PAB",
+  "#1f4e9a"
+ ],
+ "ARK_ESC_4IN1": [
+  "4",
+  "ARK 4IN1 ESC",
+  "#333333"
+ ],
+ "ARK_FPV_FC": [
+  "5",
+  "ARK FPV FC",
+  "#0b6e2e"
+ ],
+ "BEC_5V_D24V50F5": [
+  "6",
+  "Pololu 5V BEC",
+  "#c9b000"
+ ],
+ "RX_RP1": [
+  "7",
+  "RP1 ELRS RX",
+  "#a01818"
+ ],
+ "ARK_SAM_GPS_MINI": [
+  "8",
+  "SAM GPS MINI",
+  "#d07a00"
+ ],
+ "CAM_runcam_thumb": [
+  "9",
+  "RunCam Thumb",
+  "#444444"
+ ],
+ "EDF_L": [
+  "10",
+  "EDF-L",
+  "#b03a2e"
+ ],
+ "EDF_R": [
+  "11",
+  "EDF-R",
+  "#b03a2e"
+ ],
+ "CONTRA_CR2805": [
+  "12",
+  "CR2805 contra",
+  "#b03a2e"
+ ],
+ "SERVO_aileron": [
+  "13",
+  "Servo aileron",
+  "#6c3483"
+ ],
+ "SERVO_flap": [
+  "14",
+  "Servo flap",
+  "#6c3483"
+ ],
+ "SERVO_rudder": [
+  "15",
+  "Servo rudder",
+  "#6c3483"
+ ],
+ "SERVO_elevator": [
+  "16",
+  "Servo elevator",
+  "#6c3483"
+ ],
+ "TOF_module": [
+  "17",
+  "VL53L1X ToF",
+  "#117a65"
+ ],
+ "WAND_as5600": [
+  "18",
+  "AS5600 wand",
+  "#117a65"
+ ],
+ "RESERVE_pitot_tube": [
+  "22",
+  "pitot reserve",
+  "#95a5a6"
+ ]
+}

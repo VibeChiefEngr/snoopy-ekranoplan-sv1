@@ -1,0 +1,42 @@
+[
+ {
+  "name": "PETG_tray_xt60",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_tray_xt60_PRINT_floor-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   190.0,
+   54.0,
+   18.0
+  ],
+  "zmin": 1.0000000116860974e-07,
+  "vol_cm3": 23.887
+ },
+ {
+  "name": "PETG_battery_shoe",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_battery_shoe_PRINT_floor-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   102.0,
+   43.2,
+   50.0
+  ],
+  "zmin": 0.0,
+  "vol_cm3": 11.547
+ }
+]

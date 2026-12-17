@@ -1,0 +1,22 @@
+[
+ {
+  "name": "T0b_stub_pylon_v65",
+  "stl": "snoopy_1to40_T0b_stub_pylon_PRINT_fin-face-down_centered_v65.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": false,
+  "extents": [
+   206.03,
+   36.0,
+   31.6
+  ],
+  "zmin": 1.0000002248489182e-07,
+  "vol_cm3": 26.288
+ }
+]

@@ -1,0 +1,148 @@
+--- <repo>/flight_sw/turn_scenarios_2026-12-06/model/snoopy_physics.py	2026-12-06 14:18:20.455354731 -0500
++++ model_geom/snoopy_physics_geom.py	2026-12-06 20:29:31.268473941 -0500
+@@ -1,5 +1,11 @@
+ #!/usr/bin/env python3
+ """Snoopy v6.6 6-DoF physics backend for ArduPilot SITL (JSON interface, UDP 9002, lockstep).
++*** GEOMETRY-DERIVED VARIANT (snoopy_physics_geom.py) ***  copy of model/snoopy_physics.py (original untouched).
++Differences: the lumped stability/control/damping block is replaced by derivatives computed from the v6.6 CAD geometry
++(analysis/flap_aileron_split_2026-12-06: VLM + image-method ground effect + DATCOM/Munk corrections, tagged in data/geom_derivs.json),
++scheduled with h/c; GE roll spring from the VLM (fixed water plane, banked wing); flap deflection (--flap-deg) and the flap/aileron
++split (--split) are modelled; DA_MAX default 25 deg (Dyad prompt) instead of 20.  --legacy restores the original lumped numbers.
++The OpenFOAM CL/CD/Cm(alpha, h/c) tables are kept unchanged (VLM cross-check: CL_a within 6-17 %, Cm_a within 1-12 %).
+ 
+ Frames: earth NED, body FRD. Height h_w = wing flat-bottom height above the water at the CG station.
+ Aero: 3D OpenFOAM RANS tables (CL, CD, Cm about 45 % MAC vs h/c and alpha, elevator 0, tail i -2.5 deg).
+@@ -18,6 +24,13 @@
+ ap.add_argument('--tend', type=float, default=75.0, help='seconds after release'); ap.add_argument('--seed', type=int, default=1)
+ ap.add_argument('--rudfail', action='store_true', help='rudder stuck at 0 (EDF-only yaw test)')
+ ap.add_argument('--chop', type=float, default=0.0, help='water chop amplitude m (sinusoid)')
++ap.add_argument('--split', default='S274', help='flap/aileron split S274|S310|S337|S370|S400|FLAPERON (control derivatives from the geometry)')
++ap.add_argument('--flap-deg', type=float, default=0.0, help='static flap deflection, deg (TE down); the original has no flaps')
++ap.add_argument('--da-max', type=float, default=25.0, help='aileron surface travel for +-1 command, deg (original 20)')
++ap.add_argument('--servo', default='model', help="actuator: model (ES08MA II + linkage + hinge load, 50 Hz ZOH, 5 ms) | lag (original 40 ms first-order lag)")
++ap.add_argument('--ch', default='thin', help="hinge-moment Ch source for the servo torque limit: thin (Glauert thin-airfoil, conservative) | dyad (-0.2/-0.55)")
++ap.add_argument('--legacy', action='store_true', help='use the original lumped derivatives and DA_MAX 20 (regression check)')
++ap.add_argument('--cn-da', default='etkin', help="Cn_da source: etkin (DEFAULT: 2*K*CL*Cl_da, K=-0.075 adverse; VLM has no profile drag so it under-predicts adverse yaw) | vlm (lattice, small proverse) | legacy")
+ A = ap.parse_args()
+ rng = np.random.default_rng(A.seed)
+ g = 9.81; rho = 1.225
+@@ -56,13 +69,50 @@
+ def kge(hc): c = coeffs(hc); return (c[0] + c[1] * math.radians(3)) / (FREE[0] + FREE[1] * math.radians(3))
+ CLMAX = 1.2                                   # free-air, flaps up [ASSUMED, Dyad v5]
+ A_STALL = (CLMAX - FREE[0]) / FREE[1]         # ~11.3 deg
+-# control and damping derivatives [EST from tail volume V_H 1.127, a_t 3.47, V_V 0.055; tau 0.5, eta 0.9]
+-CL_de, Cm_de = 0.62, -1.76                    # per rad, de + = trailing edge down
+-Cl_da, Cn_da = 0.20, -0.012                   # da + = roll right
+-Cn_dr, CY_dr, Cl_dr = 0.062, -0.08, 0.004     # dr + = yaw right
+-Cm_q, Cl_p, Cn_r, Cl_r, Cn_p = -20.0, -0.45, -0.12, 0.10, -0.03
+-CY_b, Cn_b, Cl_b = -0.61, 0.124, -0.05
+-DE_MAX, DA_MAX, DR_MAX = math.radians(25), math.radians(20), math.radians(25)
++# ---- legacy lumped block (original, kept for --legacy) ----
++L_ = dict(CL_de=0.62, Cm_de=-1.76, Cl_da=0.20, Cn_da=-0.012, Cn_dr=0.062, CY_dr=-0.08, Cl_dr=0.004, Cm_q=-20.0, Cl_p=-0.45, Cn_r=-0.12, Cl_r=0.10,
++          Cn_p=-0.03, CY_b=-0.61, Cn_b=0.124, Cl_b=-0.05)
++# ---- geometry-derived derivatives (CAD -> VLM, see data/geom_derivs.json; tags in analysis/.../report.md) ----
++GD = json.load(open(f'{HERE}/data/geom_derivs.json'))
++_hcg = [0.2, 0.3, 0.35, 0.5, 1.0, 2.5]                        # 2.5 = free air [ASSUMED beyond h/c 1.0 the VLM free-air value]
++_keys = ['0.2', '0.3', '0.35', '0.5', '1.0', 'free']
++_names = [k for k, v in GD['table']['0.35']['D'].items()]
++GT = {n: np.array([GD['table'][k]['D'].get(n, 0.0) for k in _keys]) for n in _names}
++CLV = GT['CL_trim_vlm'][2]                                       # VLM CL the roll spring/Cn_p were derived at (weight at 12.5 m/s)
++SPL = GD['splits'][A.split]
++SPLK = {'0.3': SPL['0.3'], '0.35': SPL['0.35'], 'free': SPL['free']}
++def gd(name, hc):
++    """linear interpolation over h/c of a geometry-derived derivative"""
++    return float(np.interp(hc, _hcg, GT[name]))
++def roll_ge(hw, roll, CL, ylev=0.22 * b):
++    """Nonlinear GE roll/yaw moment: integral of the VLM linear spring k(h/c) over bank, with the height of the lower wing strip falling as the wing banks
++    (h_low = h_w - ylev*sin(phi'), ylev = 0.22 b [EST, as the original sim]).  At small bank = the VLM spring at h_w (exact); at large bank the low wing nears the water and the restoring moment grows."""
++    ph = max(-0.4, min(0.4, math.sin(roll))); n = 8; sgn = 1.0 if ph >= 0 else -1.0; a = abs(ph); sl = sc = 0.0
++    for i in range(n):
++        x = (i + 0.5) / n * a                                   # midpoint rule over |sin(phi)|
++        hc = max((hw - ylev * x) / MAC, 0.2); sl += gd('roll_spring', hc); sc += gd('roll_spring_dCn', hc)
++    return sgn * CL / CLV * sl * a / n, sgn * CL / CLV * sc * a / n
++def gsplit(name, hc):
++    """per-split control derivative: tabulated at h/c 0.30, 0.35 and free (2.5); below 0.30 scaled with the S274 GE trend"""
++    ref = np.array([0.3, 0.35, 2.5]); v = np.array([SPLK['0.3'][name], SPLK['0.35'][name], SPLK['free'][name]])
++    if hc >= 0.3: return float(np.interp(hc, ref, v))
++    g3 = gd(name, 0.3) if name in GT else 0.0
++    return float(v[0] * gd(name, hc) / g3) if abs(g3) > 1e-9 else float(v[0])
++FLAP_AREA = {'S274': 47.53, 'S310': 61.29, 'S337': 71.54, 'S370': 84.06, 'S400': 95.44, 'FLAPERON': 140.89}   # cm2 per side [CAD, analysis make_params]
++DFLAP = math.radians(A.flap_deg)
++CL_de, Cm_de = L_['CL_de'], L_['Cm_de']                        # placeholders (overridden in derivs unless --legacy)
++Cl_da, Cn_da = L_['Cl_da'], L_['Cn_da']
++Cn_dr, CY_dr, Cl_dr = L_['Cn_dr'], L_['CY_dr'], L_['Cl_dr']
++Cm_q, Cl_p, Cn_r, Cl_r, Cn_p = L_['Cm_q'], L_['Cl_p'], L_['Cn_r'], L_['Cl_r'], L_['Cn_p']
++CY_b, Cn_b, Cl_b = L_['CY_b'], L_['Cn_b'], L_['Cl_b']
++DE_MAX, DA_MAX, DR_MAX = math.radians(25), math.radians(20 if A.legacy else A.da_max), math.radians(25)
++# ---- servo / linkage model (servo_model.py, constants frozen from the CAD in servo_consts.json) ----
++USE_SERVO = (A.servo == 'model') and not A.legacy
++if USE_SERVO:
++    sys.path.insert(0, HERE)
++    import servo_model as SM
++    SERVO = {'ail': SM.Channel('aileron', da_full=A.da_max, ch=A.ch), 'ele': SM.Channel('elevator', de_full=25.0, ch=A.ch), 'rud': SM.Channel('rudder', dr_full=25.0, ch=A.ch)}
++    SERVO_LOG = {'ail_th': 0.0}
+ # thrust: Julia tables, 6x4 contra x1.23 for 7x5, EDFs off in flight
+ TT = np.loadtxt(f'{HERE}/data/thrust_vs_airspeed.csv', delimiter=',', skiprows=1)
+ Vt = np.unique(TT[:, 0]); Th = np.unique(TT[:, 1])
+@@ -130,11 +180,25 @@
+     hw = water_D(pos[0], pos[1], t) - pos[2] - ZCG; hc = hw / MAC
+     c = coeffs(hc); qd = 0.5 * rho * V * V
+     da, de, dr = srv[0] * DA_MAX, -srv[1] * DE_MAX, srv[3] * DR_MAX
++    hcg = min(max(hc, 0.2), 2.5)
++    if A.legacy:
++        D = dict(L_); D.update(CL_df=0.0, Cm_df=0.0, CD_df=0.0, CY_p=0.0, CY_r=0.0)
++        kspr = None
++    else:
++        D = {n: gd(n, hcg) for n in ('CL_de', 'Cm_de', 'Cm_q', 'Cl_p', 'Cn_r', 'Cl_r', 'Cn_p', 'CY_b', 'Cn_b', 'Cl_b', 'CY_dr', 'Cn_dr', 'Cl_dr', 'CY_p', 'CY_r')}
++        for n in ('Cl_da', 'Cn_da', 'CL_df', 'Cm_df', 'CD_df'): D[n] = gsplit(n, hcg)
++        kspr = (gd('roll_spring', hcg) / CLV, gd('roll_spring_dCn', hcg) / CLV)
++        if A.cn_da == 'etkin': D['Cn_da'] = 2 * (-0.075) * last.get('CL', 0.7) * D['Cl_da']
++        elif A.cn_da == 'legacy': D['Cn_da'] = L_['Cn_da']
+     CLlin = c[0] + c[1] * al; CLf = FREE[0] + FREE[1] * al
+     if al > A_STALL: CL = (c[0] + c[1] * A_STALL) - 2.5 * (al - A_STALL); CDx = 1.2 * (al - A_STALL)
+     else: CL = CLlin; CDx = 0.0
+-    CL += CL_de * de
++    CL += D['CL_de'] * de
++    if DFLAP != 0.0 and not A.legacy:        # static flap: effectiveness falls with deflection (eta(d)/eta0 = 1 - 0.5 d/45 deg) [ASSUMED, DATCOM trend]
++        fe = DFLAP * (1 - 0.5 * abs(DFLAP) / math.radians(45))
++        CL += D['CL_df'] * fe
+     CD = c[4] + c[5] * CL * CL + 0.15 * max(0.0, CLf - 0.65) ** 2 + CDx + 0.3 * be * be
++    if DFLAP != 0.0 and not A.legacy: CD += 0.15 * DFLAP ** 2 * FLAP_AREA[A.split] / FLAP_AREA['S274']   # profile+interference drag [ASSUMED Dyad 0.15 d^2 x area]
+     p, qq, r = w; ph = 0.5 * b / V; qh = 0.5 * MAC / V
+     # roll moment from differential ground effect (lower wing sees more lift) [EST]
+     roll, pitch, _ = q2euler(q)
+@@ -142,11 +206,14 @@
+     hL = hw - math.sin(roll) * yL; hR = hw - math.sin(roll) * yR
+     kL, kR = kge(max(hL, 0.02) / MAC), kge(max(hR, 0.02) / MAC)
+     Cl_ge = CL * 0.21 * (kL - kR) / (0.5 * (kL + kR))
+-    Cm = c[2] + c[3] * al + Cm_de * de + Cm_q * qq * qh
+-    Cl = Cl_b * be + Cl_p * p * ph + Cl_r * r * ph + Cl_da * da + Cl_dr * dr + Cl_ge
++    Cn_ge = 0.0
++    if not A.legacy:                           # VLM static roll spring (banked wing over a fixed water plane), per unit CL per rad
++        Cl_ge, Cn_ge = roll_ge(hw, roll, CL)
++    Cm = c[2] + c[3] * al + D['Cm_de'] * de + D['Cm_q'] * qq * qh + (D['Cm_df'] * DFLAP * (1 - 0.5 * abs(DFLAP) / math.radians(45)) if DFLAP != 0.0 and not A.legacy else 0.0)
++    Cl = D['Cl_b'] * be + D['Cl_p'] * p * ph + D['Cl_r'] * r * ph + D['Cl_da'] * da + D['Cl_dr'] * dr + Cl_ge
+     if A.rudfail: dr = 0.0
+-    Cn = Cn_b * be + Cn_r * r * ph + Cn_p * p * ph + Cn_da * da + Cn_dr * dr
+-    CY = CY_b * be + CY_dr * dr
++    Cn = D['Cn_b'] * be + D['Cn_r'] * r * ph + D['Cn_p'] * p * ph + D['Cn_da'] * da + D['Cn_dr'] * dr + Cn_ge
++    CY = D['CY_b'] * be + D['CY_dr'] * dr + D['CY_p'] * p * ph + D['CY_r'] * r * ph
+     ca, sa = math.cos(al), math.sin(al)
+     Fb = qd * S * np.array([-CD * ca + CL * sa, CY, -CD * sa - CL * ca])
+     T = thrust(V, thr); TL, TR = thrust_edf(V, edf_f[0]), thrust_edf(V, edf_f[1]); Fb += np.array([T + TL + TR, 0, 0])
+@@ -200,7 +267,14 @@
+     edf_cmd = np.clip((np.array([pwm[8], pwm[9]], dtype=float) - 1000) / 1000, 0, 1)   # SERVO9/10 = scripting 94/95
+     nsub = max(1, int(round(dt / 0.001))); h = dt / nsub
+     for _ in range(nsub):
+-        srv += (np.r_[cmd[0], cmd[1], 0, cmd[3]] - srv) * min(1, h / 0.04); srv[2] = 0
++        if USE_SERVO:
++            qn = 0.5 * rho * last.get('V', 12.5) ** 2; aln = math.degrees(last.get('al', 0.1))
++            srv[0] = SM.ail_eff(SERVO['ail'].step(cmd[0], h, qn, aln)) / A.da_max          # aileron: effective (L-R)/2 deflection / full-throw
++            srv[1] = -SERVO['ele'].surf(SERVO['ele'].step(-cmd[1], h, qn, aln)) / 25.0     # de = -srv[1]*DE_MAX (TE-down +)
++            srv[3] = SERVO['rud'].surf(SERVO['rud'].step(cmd[3], h, qn, aln * 0.0)) / 25.0
++            srv[2] = 0
++        else:
++            srv += (np.r_[cmd[0], cmd[1], 0, cmd[3]] - srv) * min(1, h / 0.04); srv[2] = 0
+         thr_f += (cmd[2] - thr_f) * min(1, h / 0.12)
+         edf_f += (edf_cmd - edf_f) * min(1, h / 0.15)
+         if phase == 'HOLD':

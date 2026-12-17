@@ -1,0 +1,324 @@
+[
+ {
+  "part": "T0_fin_nacelle_pylon",
+  "module": "T0",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   260.7,
+   149.2,
+   31.0
+  ],
+  "fits": true,
+  "how": "diagonal 40 deg, height 149 mm"
+ },
+ {
+  "part": "W0h_wing_stub_belly",
+  "module": "W0",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   195.6,
+   66.0,
+   36.4
+  ],
+  "fits": true,
+  "how": "flat, height 36 mm"
+ },
+ {
+  "part": "W1_RF_root_fitting_tower_port",
+  "module": "W1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   185.9,
+   50.0,
+   20.2
+  ],
+  "fits": true,
+  "how": "flat, height 20 mm"
+ },
+ {
+  "part": "W2_RF_root_fitting_tower_stbd",
+  "module": "W2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   185.9,
+   50.0,
+   20.2
+  ],
+  "fits": true,
+  "how": "flat, height 20 mm"
+ },
+ {
+  "part": "M1_outlet_port",
+  "module": "M1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   25.0,
+   25.0,
+   11.2
+  ],
+  "fits": true,
+  "how": "flat, height 11 mm"
+ },
+ {
+  "part": "M1_outlet_stbd",
+  "module": "M1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   25.0,
+   25.0,
+   11.2
+  ],
+  "fits": true,
+  "how": "flat, height 11 mm"
+ },
+ {
+  "part": "M1_hull_bow_edf_swingnose",
+  "module": "M1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   190.0,
+   92.5,
+   60.0
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M2_hatch_lid",
+  "module": "hatch",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   84.7,
+   47.1,
+   5.5
+  ],
+  "fits": true,
+  "how": "flat, height 6 mm"
+ },
+ {
+  "part": "M2_hull_fwd_esc_power_bay",
+  "module": "M2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   126.3,
+   90.9,
+   59.5
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M3_H3_batt_hatch_lid",
+  "module": "hatch",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   107.5,
+   47.1,
+   5.5
+  ],
+  "fits": true,
+  "how": "flat, height 6 mm"
+ },
+ {
+  "part": "M3_H4_hatch_lid",
+  "module": "hatch",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   47.1,
+   32.5,
+   5.5
+  ],
+  "fits": true,
+  "how": "flat, height 6 mm"
+ },
+ {
+  "part": "M3_hull_centre_battery_servo_bay",
+  "module": "M3",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   206.4,
+   88.0,
+   59.5
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M4_hull_aft_step",
+  "module": "M4",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   99.6,
+   92.8,
+   59.5
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M5_hull_tailcone_fin_socket",
+  "module": "M5",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   190.0,
+   82.3,
+   60.1
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "SLED_esc_fc_M2",
+  "module": "M2",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   60.0,
+   56.7,
+   12.6
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ },
+ {
+  "part": "SLED_pab_bec_M2",
+  "module": "M2",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   56.7,
+   36.0,
+   12.6
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ },
+ {
+  "part": "BAT_cradle",
+  "module": "M3",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   100.0,
+   56.7,
+   19.2
+  ],
+  "fits": true,
+  "how": "flat, height 19 mm"
+ },
+ {
+  "part": "BAT_shoe",
+  "module": "M3",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   90.5,
+   42.5,
+   37.6
+  ],
+  "fits": true,
+  "how": "flat, height 38 mm"
+ },
+ {
+  "part": "BAT_cam_bar_front",
+  "module": "M3",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   46.4,
+   5.0,
+   1.9
+  ],
+  "fits": true,
+  "how": "flat, height 2 mm"
+ },
+ {
+  "part": "BAT_cam_knob_front",
+  "module": "M3",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   17.1,
+   15.0,
+   15.0
+  ],
+  "fits": true,
+  "how": "flat, height 15 mm"
+ },
+ {
+  "part": "BAT_cam_bar_rear",
+  "module": "M3",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   46.4,
+   5.0,
+   1.9
+  ],
+  "fits": true,
+  "how": "flat, height 2 mm"
+ },
+ {
+  "part": "BAT_cam_knob_rear",
+  "module": "M3",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   17.1,
+   15.0,
+   15.0
+  ],
+  "fits": true,
+  "how": "flat, height 15 mm"
+ },
+ {
+  "part": "SLED_aft_M4",
+  "module": "M4",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   72.0,
+   56.7,
+   13.2
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ }
+]

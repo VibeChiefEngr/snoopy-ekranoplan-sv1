@@ -1,0 +1,722 @@
+[
+  {
+    "part": "H1a_bow",
+    "height": 80.0,
+    "watertight": true,
+    "volume_cm3": 17.86,
+    "oh45": 461.5,
+    "flat": 345.8,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 1,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 78.5,
+        "area_mm2": 241.6,
+        "x": [
+          -4.9,
+          13.8
+        ],
+        "y": [
+          -7.7,
+          7.7
+        ]
+      },
+      {
+        "z": 68.0,
+        "area_mm2": 67.6,
+        "x": [
+          -8.5,
+          -3.5
+        ],
+        "y": [
+          -7.2,
+          7.2
+        ]
+      },
+      {
+        "z": 8.5,
+        "area_mm2": 27.6,
+        "x": [
+          -14.6,
+          29.3
+        ],
+        "y": [
+          3.9,
+          19.6
+        ]
+      },
+      {
+        "z": 6.5,
+        "area_mm2": 9.1,
+        "x": [
+          -4.6,
+          -1.2
+        ],
+        "y": [
+          -30.7,
+          -27.3
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(78.5, 241.6, [-4.9, 13.8], [-7.7, 7.7]), (68.0, 67.6, [-8.5, -3.5], [-7.2, 7.2])]",
+      "open/dangling layers=1"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H1b_edf_camera",
+    "height": 160.0,
+    "watertight": true,
+    "volume_cm3": 109.12,
+    "oh45": 3343.1,
+    "flat": 639.1,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 2,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 153.0,
+        "area_mm2": 207.1,
+        "x": [
+          -64.8,
+          62.6
+        ],
+        "y": [
+          -43.9,
+          43.9
+        ]
+      },
+      {
+        "z": 112.0,
+        "area_mm2": 130.7,
+        "x": [
+          -29.1,
+          2.0
+        ],
+        "y": [
+          -26.8,
+          26.7
+        ]
+      },
+      {
+        "z": 103.0,
+        "area_mm2": 94.7,
+        "x": [
+          -66.8,
+          -63.5
+        ],
+        "y": [
+          -8.2,
+          8.2
+        ]
+      },
+      {
+        "z": 54.0,
+        "area_mm2": 69.6,
+        "x": [
+          -17.3,
+          3.2
+        ],
+        "y": [
+          -36.2,
+          36.2
+        ]
+      },
+      {
+        "z": 38.0,
+        "area_mm2": 58.8,
+        "x": [
+          -50.7,
+          -49.0
+        ],
+        "y": [
+          -26.7,
+          26.7
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(153.0, 207.1, [-64.8, 62.6], [-43.9, 43.9]), (112.0, 130.7, [-29.1, 2.0], [-26.8, 26.7]), (103.0, 94.7, [-66.8, -63.5], [-8.2, 8.2]), (54.0, 69.6, [-17.3, 3.2], [-36.2, 36.2])]",
+      "open/dangling layers=2",
+      "note height 160.0 >150"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H2_battery_avionics_bay",
+    "height": 216.0,
+    "watertight": true,
+    "volume_cm3": 104.39,
+    "oh45": 577.6,
+    "flat": 52.1,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 1,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 8.5,
+        "area_mm2": 30.4,
+        "x": [
+          -67.2,
+          30.7
+        ],
+        "y": [
+          8.0,
+          31.5
+        ]
+      },
+      {
+        "z": 209.0,
+        "area_mm2": 11.8,
+        "x": [
+          -65.4,
+          66.7
+        ],
+        "y": [
+          -43.3,
+          43.3
+        ]
+      },
+      {
+        "z": 6.5,
+        "area_mm2": 9.1,
+        "x": [
+          4.3,
+          7.7
+        ],
+        "y": [
+          -42.3,
+          -38.9
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "open/dangling layers=1",
+      "note height 216.0 >150"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H3a_wing_stub",
+    "height": 117.0,
+    "watertight": true,
+    "volume_cm3": 105.13,
+    "oh45": 2717.8,
+    "flat": 854.7,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 2,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 14.73,
+        "area_mm2": 257.7,
+        "x": [
+          39.7,
+          40.4
+        ],
+        "y": [
+          -46.3,
+          46.3
+        ]
+      },
+      {
+        "z": 14.48,
+        "area_mm2": 231.2,
+        "x": [
+          41.2,
+          42.4
+        ],
+        "y": [
+          -39.9,
+          39.9
+        ]
+      },
+      {
+        "z": 86.28,
+        "area_mm2": 136.7,
+        "x": [
+          33.5,
+          35.3
+        ],
+        "y": [
+          -47.2,
+          47.2
+        ]
+      },
+      {
+        "z": 14.19,
+        "area_mm2": 123.8,
+        "x": [
+          43.3,
+          44.2
+        ],
+        "y": [
+          -37.4,
+          37.4
+        ]
+      },
+      {
+        "z": 86.25,
+        "area_mm2": 31.3,
+        "x": [
+          34.3,
+          34.5
+        ],
+        "y": [
+          -47.2,
+          47.2
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(14.73, 257.7, [39.7, 40.4], [-46.3, 46.3]), (14.48, 231.2, [41.2, 42.4], [-39.9, 39.9]), (86.28, 136.7, [33.5, 35.3], [-47.2, 47.2]), (14.19, 123.8, [43.3, 44.2], [-37.4, 37.4])]",
+      "open/dangling layers=2"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H3b_wing_stub",
+    "height": 117.0,
+    "watertight": true,
+    "volume_cm3": 105.9,
+    "oh45": 585.9,
+    "flat": 40.3,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 2,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 8.5,
+        "area_mm2": 30.4,
+        "x": [
+          -67.8,
+          42.0
+        ],
+        "y": [
+          8.8,
+          38.4
+        ]
+      },
+      {
+        "z": 6.5,
+        "area_mm2": 9.1,
+        "x": [
+          11.2,
+          14.6
+        ],
+        "y": [
+          -42.3,
+          -38.9
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "open/dangling layers=2"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H4a_servo_bay",
+    "height": 115.0,
+    "watertight": true,
+    "volume_cm3": 99.32,
+    "oh45": 1120.8,
+    "flat": 456.1,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 2,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 12.0,
+        "area_mm2": 290.9,
+        "x": [
+          -7.9,
+          42.1
+        ],
+        "y": [
+          -23.3,
+          23.3
+        ]
+      },
+      {
+        "z": 34.1,
+        "area_mm2": 47.2,
+        "x": [
+          -7.9,
+          -7.2
+        ],
+        "y": [
+          -3.9,
+          3.9
+        ]
+      },
+      {
+        "z": 62.1,
+        "area_mm2": 47.2,
+        "x": [
+          -7.9,
+          -7.2
+        ],
+        "y": [
+          -3.9,
+          3.9
+        ]
+      },
+      {
+        "z": 8.5,
+        "area_mm2": 29.3,
+        "x": [
+          -67.8,
+          42.4
+        ],
+        "y": [
+          8.8,
+          38.6
+        ]
+      },
+      {
+        "z": 22.02,
+        "area_mm2": 26.3,
+        "x": [
+          47.4,
+          48.5
+        ],
+        "y": [
+          -44.8,
+          44.8
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(12.0, 290.9, [-7.9, 42.1], [-23.3, 23.3])]",
+      "open/dangling layers=2"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H4b_aft",
+    "height": 115.0,
+    "watertight": true,
+    "volume_cm3": 66.95,
+    "oh45": 744.5,
+    "flat": 233.1,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 1,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 64.25,
+        "area_mm2": 192.8,
+        "x": [
+          -68.3,
+          52.9
+        ],
+        "y": [
+          -43.3,
+          43.3
+        ]
+      },
+      {
+        "z": 8.5,
+        "area_mm2": 30.4,
+        "x": [
+          -67.8,
+          42.4
+        ],
+        "y": [
+          8.8,
+          38.6
+        ]
+      },
+      {
+        "z": 6.5,
+        "area_mm2": 9.1,
+        "x": [
+          11.5,
+          14.9
+        ],
+        "y": [
+          -42.3,
+          -38.9
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(64.25, 192.8, [-68.3, 52.9], [-43.3, 43.3])]",
+      "open/dangling layers=1"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H5a_fin_socket",
+    "height": 170.0,
+    "watertight": true,
+    "volume_cm3": 80.91,
+    "oh45": 682.4,
+    "flat": 226.5,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 1,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 102.18,
+        "area_mm2": 126.8,
+        "x": [
+          -55.1,
+          -50.4
+        ],
+        "y": [
+          -5.5,
+          2.7
+        ]
+      },
+      {
+        "z": 163.0,
+        "area_mm2": 70.6,
+        "x": [
+          -58.4,
+          32.5
+        ],
+        "y": [
+          -29.5,
+          29.5
+        ]
+      },
+      {
+        "z": 8.5,
+        "area_mm2": 19.2,
+        "x": [
+          -57.7,
+          38.3
+        ],
+        "y": [
+          10.7,
+          36.5
+        ]
+      },
+      {
+        "z": 6.5,
+        "area_mm2": 9.1,
+        "x": [
+          11.0,
+          14.4
+        ],
+        "y": [
+          -40.7,
+          -37.3
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(102.18, 126.8, [-55.1, -50.4], [-5.5, 2.7]), (163.0, 70.6, [-58.4, 32.5], [-29.5, 29.5])]",
+      "open/dangling layers=1",
+      "note height 170.0 >150"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "H5b_tailcone",
+    "height": 60.5,
+    "watertight": true,
+    "volume_cm3": 23.71,
+    "oh45": 378.2,
+    "flat": 59.6,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 0,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 53.5,
+        "area_mm2": 59.1,
+        "x": [
+          -41.1,
+          44.1
+        ],
+        "y": [
+          -27.8,
+          27.8
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(53.5, 59.1, [-41.1, 44.1], [-27.8, 27.8])]"
+    ],
+    "first_layer": 2026.57
+  },
+  {
+    "part": "LID_battery_hatch",
+    "height": 7.5,
+    "watertight": true,
+    "volume_cm3": 25.48,
+    "oh45": 9244.3,
+    "flat": 7018.3,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 0,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 5.43,
+        "area_mm2": 1437.2,
+        "x": [
+          -86.8,
+          -11.5
+        ],
+        "y": [
+          -21.0,
+          21.0
+        ]
+      },
+      {
+        "z": 4.77,
+        "area_mm2": 1029.6,
+        "x": [
+          4.3,
+          8.6
+        ],
+        "y": [
+          -16.3,
+          16.3
+        ]
+      },
+      {
+        "z": 3.04,
+        "area_mm2": 996.2,
+        "x": [
+          55.5,
+          89.9
+        ],
+        "y": [
+          -21.0,
+          21.0
+        ]
+      },
+      {
+        "z": 6.24,
+        "area_mm2": 754.2,
+        "x": [
+          -56.7,
+          -36.9
+        ],
+        "y": [
+          -19.7,
+          19.7
+        ]
+      },
+      {
+        "z": 3.55,
+        "area_mm2": 653.9,
+        "x": [
+          38.5,
+          46.0
+        ],
+        "y": [
+          -19.7,
+          19.7
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(5.43, 1437.2, [-86.8, -11.5], [-21.0, 21.0]), (4.77, 1029.6, [4.3, 8.6], [-16.3, 16.3]), (3.04, 996.2, [55.5, 89.9], [-21.0, 21.0]), (6.24, 754.2, [-56.7, -36.9], [-19.7, 19.7])]"
+    ],
+    "first_layer": 0
+  },
+  {
+    "part": "LID_servo_hatch",
+    "height": 5.0,
+    "watertight": true,
+    "volume_cm3": 5.45,
+    "oh45": 3754.9,
+    "flat": 3672.0,
+    "n_bridge": 0,
+    "n_mid_air": 0,
+    "dangling": 0,
+    "wall_p05": null,
+    "wall_median": null,
+    "wall_lt08": null,
+    "flat_ceilings": [
+      {
+        "z": 1.0,
+        "area_mm2": 1922.3,
+        "x": [
+          -28.6,
+          11.9
+        ],
+        "y": [
+          -17.5,
+          17.5
+        ]
+      },
+      {
+        "z": 3.8,
+        "area_mm2": 1582.0,
+        "x": [
+          -28.8,
+          22.8
+        ],
+        "y": [
+          -12.5,
+          12.5
+        ]
+      },
+      {
+        "z": 3.66,
+        "area_mm2": 167.7,
+        "x": [
+          -15.2,
+          9.2
+        ],
+        "y": [
+          -21.0,
+          21.0
+        ]
+      }
+    ],
+    "max_bridge": [],
+    "flags": [
+      "MUST/SHOULD flat ceilings [(1.0, 1922.3, [-28.6, 11.9], [-17.5, 17.5]), (3.8, 1582.0, [-28.8, 22.8], [-12.5, 12.5]), (3.66, 167.7, [-15.2, 9.2], [-21.0, 21.0])]"
+    ],
+    "first_layer": 112.0
+  }
+]

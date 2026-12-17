@@ -1,0 +1,15 @@
+{
+ "_doc": "Default control linkage arms [m] (servo arm / control-horn arm). Overridden by a 'linkage' block in the mass JSON (pipeline.json paths.mass_json_ref) and then by inputs/overrides.json {'linkage': {...}}. v6.6: elevator/rudder 12/13 mm, flap 13/13 (1:1). v6.7: elevator servo arm 7.5 mm, flap servo arm 8 mm (horn re-indexed -40 deg at flaps-up).",
+ "elevator": {
+  "arm_servo_m": 0.012,
+  "arm_horn_m": 0.013
+ },
+ "rudder": {
+  "arm_servo_m": 0.012,
+  "arm_horn_m": 0.013
+ },
+ "flap": {
+  "arm_servo_m": 0.013,
+  "arm_horn_m": 0.013
+ }
+}

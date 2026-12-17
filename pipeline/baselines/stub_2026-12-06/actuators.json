@@ -1,0 +1,123 @@
+{
+ "stage": "actuators",
+ "status": "ok",
+ "metrics": {
+  "actuator_source": "interim",
+  "servo_bw_hz": 3.98,
+  "servo_rate_dps": 500.0,
+  "servo_stall_Nm": 0.1569,
+  "servo_delay_ms": 10.0,
+  "servo_torque_margin_aileron": 2.2,
+  "servo_torque_margin_flap": 3.12,
+  "servo_torque_margin_elevator": 1.02,
+  "servo_torque_margin_rudder": 2.08,
+  "servo_torque_margin_min": 1.02,
+  "servo_full_travel_time_s_aileron": 0.08,
+  "thrust_max_12p5_N": 6.704,
+  "contra_lag_s": 0.15
+ },
+ "notes": [
+  "INTERIM actuator model (no Dyad sA_airframe_servos outputs found): servo lag/rate/torque from datasheet + assumptions; replace by the Dyad model of record"
+ ],
+ "actuators": {
+  "_doc": "INTERIM actuator + propulsion model, used until the owner's Dyad Prompt A run (outputs/sA_airframe_servos/) provides the model of record. Replace by dropping dyad outputs next to the project (see PIPELINE.md 'Dyad ingestion contract'); every number here carries a tag.",
+  "source": "interim",
+  "servo": {
+   "model": "EMAX ES08MA II",
+   "supply_v": 4.8,
+   "no_load_speed_s_per_60deg": 0.12,
+   "_t1": "[DATASHEET] 0.12 s/60 deg @4.8 V (0.10 @6 V)",
+   "stall_torque_kgfcm": 1.6,
+   "_t2": "[DATASHEET] @4.8 V (2.0 @6 V)",
+   "small_signal_lag_s": 0.04,
+   "_t3": "[ASSUMED, equals the first-order lag already in model/snoopy_physics.py: srv += (cmd-srv)*h/0.04] -> -3 dB at 4.0 Hz",
+   "update_hz": 50,
+   "_t4": "[ASSUMED] 50 Hz PWM frame, mean delay half a frame + 1 loop tick",
+   "deadband_deg": 0.5,
+   "_t5": "[ASSUMED] ~5 us class",
+   "linkage_efficiency": 0.6,
+   "_t6": "[ASSUMED] pushrod/torque-rod friction and slop",
+   "horn_over_hinge_arm": 1.0,
+   "_t7": "[ASSUMED] servo arm / control-horn arm ratio (Dyad snoopy_actuators.dyad has the real linkage)"
+  },
+  "surfaces": {
+   "aileron": {
+    "travel_deg": 20.0,
+    "surfaces_per_servo": 2,
+    "Ch_delta": 0.915,
+    "Ch_alpha": 0.47,
+    "_t": "[CAD] travel per prompt; Ch from thin-airfoil flap theory (flap_aileron_split wing.py)"
+   },
+   "flap": {
+    "travel_deg": 30,
+    "surfaces_per_servo": 2,
+    "Ch_delta": 0.904,
+    "Ch_alpha": 0.43
+   },
+   "elevator": {
+    "travel_deg": 25.0,
+    "surfaces_per_servo": 2,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "chord_frac": 0.3
+   },
+   "rudder": {
+    "travel_deg": 25.0,
+    "surfaces_per_servo": 1,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "chord_frac": 0.3
+   }
+  },
+  "hinge_load_case": {
+   "speed_mps": 16.0,
+   "alpha_deg": 8.0,
+   "_t": "[ASSUMED] worst credible: 14 m/s pop-up + 15 % margin, 8 deg local alpha"
+  },
+  "propulsion": {
+   "contra_lag_s": 0.15,
+   "_t1": "[ASSUMED] motor+ESC+prop spool-up time constant (Himax CR2805 + APC 7x5); Dyad snoopy_propulsion.dyad supersedes",
+   "edf_lag_s": 0.3,
+   "_t2": "[ASSUMED] AEO 30 mm EDF spool",
+   "throttle_slew_per_s": 4.0
+  }
+ },
+ "hinge": {
+  "aileron": {
+   "H_Nm_per_servo": 0.04277771643280302,
+   "avail_Nm": 0.09414383999999999,
+   "margin": 2.200768246895202,
+   "S_f_m2": 0.0093357,
+   "c_f_m": 0.037950000000000005
+  },
+  "flap": {
+   "H_Nm_per_servo": 0.030172275635343037,
+   "avail_Nm": 0.09414383999999999,
+   "margin": 3.12021012726406,
+   "S_f_m2": 0.0047532375,
+   "c_f_m": 0.037950000000000005
+  },
+  "elevator": {
+   "H_Nm_per_servo": 0.09213440875321428,
+   "avail_Nm": 0.09414383999999999,
+   "margin": 1.021809780666939,
+   "S_f_m2": 0.014768715318749995,
+   "c_f_m": 0.043670202439024385
+  },
+  "rudder": {
+   "H_Nm_per_servo": 0.04515973855175853,
+   "avail_Nm": 0.09414383999999999,
+   "margin": 2.0846852311179735,
+   "S_f_m2": 0.009689625,
+   "c_f_m": 0.06525
+  }
+ },
+ "source": "interim",
+ "servo_tf": {
+  "tau_s": 0.04,
+  "delay_s": 0.01,
+  "rate_dps": 500.0,
+  "stall_Nm": 0.1569064,
+  "deadband_deg": 0.5
+ }
+}

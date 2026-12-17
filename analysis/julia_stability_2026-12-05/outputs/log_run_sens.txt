@@ -1,0 +1,65 @@
+=== 1. mesh convergence (v4 CG) ===
+coarse 16x4/10x3     h/c=0.15  NP_cg=  95.8%  x_h=  46.9%  margin=+0.489  CLa=5.231  CLh/c=-1.176
+coarse 16x4/10x3     h/c=0.50  NP_cg=  83.8%  x_h=  67.2%  margin=+0.166  CLa=5.353  CLh/c=-0.308
+coarse 16x4/10x3     OGE        NP_cg=  71.5%  CLa=4.836
+baseline 24x6/16x4   h/c=0.15  NP_cg=  95.5%  x_h=  50.5%  margin=+0.450  CLa=5.200  CLh/c=-1.141
+baseline 24x6/16x4   h/c=0.50  NP_cg=  83.5%  x_h=  68.0%  margin=+0.154  CLa=5.282  CLh/c=-0.300
+baseline 24x6/16x4   OGE        NP_cg=  71.2%  CLa=4.773
+fine 40x8/24x6       h/c=0.15  NP_cg=  95.5%  x_h=  51.9%  margin=+0.436  CLa=5.167  CLh/c=-1.122
+fine 40x8/24x6       h/c=0.50  NP_cg=  83.4%  x_h=  68.5%  margin=+0.149  CLa=5.226  CLh/c=-0.294
+fine 40x8/24x6       OGE        NP_cg=  71.2%  CLa=4.724
+
+=== 2. assumption sensitivity: v4, V=10.5 m/s, h/c=0.20 (trim) and NP ===
+baseline                           alpha= 4.68 de= +3.25 T=1.09 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.025
+wing alpha_L0 = -3 deg             alpha= 5.80 de= +1.24 T=1.09 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 98.0/86.1/80.8/71.9%  Irodov(0.2)=+0.386  maxRe=-0.051
+wing alpha_L0 = -5 deg             alpha= 3.55 de= +5.28 T=1.10 CLt=+0.08 | NP_cg(h/c .1/.3/.7/OGE)= 110.8/88.9/81.0/70.5%  Irodov(0.2)=+0.396  maxRe=+0.103
+wing Cm0 = -0.04                   alpha= 4.54 de= +4.23 T=1.09 CLt=+0.11 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.038
+wing Cm0 = -0.10                   alpha= 4.82 de= +2.28 T=1.10 CLt=+0.06 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.011
+elevator effectiveness 0.4         alpha= 4.68 de= +4.07 T=1.09 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.025
+elevator effectiveness 0.6         alpha= 4.68 de= +2.71 T=1.09 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.025
+CD0 = 0.060                        alpha= 4.73 de= +2.82 T=1.35 CLt=+0.07 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.023
+CD0 = 0.035                        alpha= 4.64 de= +3.55 T=0.93 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 103.9/87.5/80.9/71.2%  Irodov(0.2)=+0.393  maxRe=+0.026
+no hull Munk moment                alpha= 4.75 de= +2.75 T=1.10 CLt=+0.07 | NP_cg(h/c .1/.3/.7/OGE)= 107.9/91.0/84.5/75.1%  Irodov(0.2)=+0.428  maxRe=+0.078
+hull Munk x2                       alpha= 4.61 de= +3.74 T=1.09 CLt=+0.10 | NP_cg(h/c .1/.3/.7/OGE)= 99.9/84.0/77.3/67.3%  Irodov(0.2)=+0.358  maxRe=-0.038
+tail area x0.85 (eff. loss)        alpha= 4.67 de= +3.68 T=1.09 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 93.2/79.1/73.2/64.7%  Irodov(0.2)=+0.336  maxRe=+0.050
+tail 100 mm lower (more downwash)  alpha= 4.67 de= +3.90 T=1.10 CLt=+0.09 | NP_cg(h/c .1/.3/.7/OGE)= 106.0/85.2/75.0/61.1%  Irodov(0.2)=+0.299  maxRe=-0.235
+PESSIMISTIC: tail x0.85, 100 mm low, hull x2 alpha= 4.59 de= +4.86 T=1.10 CLt=+0.10 | NP_cg(h/c .1/.3/.7/OGE)= 90.5/73.1/64.0/51.5%  Irodov(0.2)=+0.216  maxRe=-0.237
+
+=== 3. heave-oscillation sensitivity to the thrust model and unmodelled damping (v4, 10 m/s) ===
+h/c=0.15  thrust lapses to 0 at 22 m/s slow pair +0.023+5.31i  real [-0.226]  maxRe=+0.023
+h/c=0.15  at 15 m/s                    slow pair +0.028+5.32i  real [-0.307]  maxRe=+0.028
+h/c=0.15  at 40 m/s                    slow pair +0.021+5.31i  real [-0.191]  maxRe=+0.021
+h/c=0.15  constant thrust              slow pair +0.019+5.31i  real [-0.168]  maxRe=+0.019
+h/c=0.30  thrust lapses to 0 at 22 m/s slow pair -0.209+3.24i  real [-0.341]  maxRe=-0.209
+h/c=0.30  at 15 m/s                    slow pair -0.203+3.25i  real [-0.434]  maxRe=-0.203
+h/c=0.30  at 40 m/s                    slow pair -0.212+3.23i  real [-0.3]  maxRe=-0.212
+h/c=0.30  constant thrust              slow pair -0.215+3.23i  real [-0.273]  maxRe=-0.215
+
+=== 4. design knobs (what to change in the CAD), v4 mass & CG ===
+--- tail incidence sweep (CAD = -4 deg): elevator needed at V=10.5, h/c=0.20 and the incidence for zero elevator ---
+tail incidence -6.0 deg: de(10.5 m/s, h/c .2)= +7.20  de(9 m/s, h/c .3)= +0.87  de(12 m/s, h/c .2)=+10.23
+tail incidence -5.0 deg: de(10.5 m/s, h/c .2)= +5.23  de(9 m/s, h/c .3)= -1.08  de(12 m/s, h/c .2)= +8.24
+tail incidence -4.0 deg: de(10.5 m/s, h/c .2)= +3.25  de(9 m/s, h/c .3)= -3.02  de(12 m/s, h/c .2)= +6.26
+tail incidence -3.0 deg: de(10.5 m/s, h/c .2)= +1.28  de(9 m/s, h/c .3)= -4.97  de(12 m/s, h/c .2)= +4.28
+tail incidence -2.0 deg: de(10.5 m/s, h/c .2)= -0.69  de(9 m/s, h/c .3)= -6.92  de(12 m/s, h/c .2)= +2.30
+tail incidence -1.0 deg: de(10.5 m/s, h/c .2)= -2.67  de(9 m/s, h/c .3)= -8.86  de(12 m/s, h/c .2)= +0.32
+tail incidence +0.0 deg: de(10.5 m/s, h/c .2)= -4.64  de(9 m/s, h/c .3)=-10.81  de(12 m/s, h/c .2)= -1.66
+tail incidence +1.0 deg: de(10.5 m/s, h/c .2)= -6.61  de(9 m/s, h/c .3)=-12.76  de(12 m/s, h/c .2)= -3.64
+=> tail incidence for zero elevator at 10.5 m/s, h/c=0.20: -2.35 deg (CAD -4.0); at 9 m/s h/c=.3: -5.55; at 12 m/s h/c=.2: -0.84
+   LW design: tail incidence for zero elevator at 10.5 m/s, h/c=0.2 = -1.27 deg
+   v4+OptB: tail incidence for zero elevator at 10.5 m/s, h/c=0.2 = -2.17 deg
+--- wing incidence vs hull datum (CAD = 0): trim attitude and clearance at V=10 m/s ---
+wing incidence +0.0 deg  h/c=0.15: hull attitude= 5.15 deg  de= +2.70  clearance=+12.0 mm (keel@x=857)  L/D=14.9
+wing incidence +0.0 deg  h/c=0.30: hull attitude= 6.95 deg  de= +0.73  clearance=+45.6 mm (keel@x=857)  L/D=13.0
+wing incidence +1.0 deg  h/c=0.15: hull attitude= 4.22 deg  de= +4.33  clearance=+13.5 mm (keel@x=857)  L/D=14.9
+wing incidence +1.0 deg  h/c=0.30: hull attitude= 6.01 deg  de= +2.33  clearance=+47.1 mm (keel@x=857)  L/D=13.0
+wing incidence +2.0 deg  h/c=0.15: hull attitude= 3.28 deg  de= +5.96  clearance=+14.5 mm (float)  L/D=14.8
+wing incidence +2.0 deg  h/c=0.30: hull attitude= 5.07 deg  de= +3.93  clearance=+48.6 mm (keel@x=857)  L/D=13.0
+wing incidence +3.0 deg  h/c=0.15: hull attitude= 2.35 deg  de= +7.59  clearance=+14.6 mm (float)  L/D=14.8
+wing incidence +3.0 deg  h/c=0.30: hull attitude= 4.14 deg  de= +5.53  clearance=+50.1 mm (keel@x=857)  L/D=13.0
+--- tail size (area scale k on chords; CAD = 1.0): pitch NP, Irodov margin, elevator trim, eigen ---
+tail x0.70 (V_H=0.79): NP_cg h/c .15=75.5 OGE=57.6% | Irodov margin h/c .15=+0.321 .5=+0.089 .7=-0.017 | de(10.5, .2)=+4.28 | maxRe=+0.072
+tail x0.85 (V_H=0.96): NP_cg h/c .15=86.0 OGE=64.7% | Irodov margin h/c .15=+0.390 .5=+0.124 .7=+0.001 | de(10.5, .2)=+3.68 | maxRe=+0.050
+tail x1.00 (V_H=1.13): NP_cg h/c .15=95.5 OGE=71.2% | Irodov margin h/c .15=+0.450 .5=+0.154 .7=+0.016 | de(10.5, .2)=+3.25 | maxRe=+0.025
+tail x1.15 (V_H=1.30): NP_cg h/c .15=104.1 OGE=77.1% | Irodov margin h/c .15=+0.504 .5=+0.181 .7=+0.030 | de(10.5, .2)=+2.94 | maxRe=+0.002
+done sens

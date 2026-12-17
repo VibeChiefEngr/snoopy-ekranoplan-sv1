@@ -1,0 +1,6 @@
+scenario,run,replay_rmse_bank_deg,bank_peak_logged_deg,bank_peak_oldreplay_deg,bank_peak_newreplay_deg,peak_bankrate_logged_dps,peak_bankrate_old_dps,peak_bankrate_new_dps,onset_t_p10_old_s,onset_t_p10_new_s,bank_diff_peak_deg,float_gap_min_logged_mm,float_gap_min_new_open_loop_mm,float_gap_delta_mm
+lazy 2.6 deg,tsc1_lazy,0.02,2.6,2.6,2.4,5.0,4.9,4.3,nan,nan,0.57,29.5,26.9,-2.6
+5 deg,tsc2_g5,0.04,5.2,5.1,5.1,10.0,10.0,8.8,nan,nan,0.67,33.1,30.8,-2.3
+10 deg +rudder,tsc3_g10r,0.1,9.9,9.7,9.5,21.5,20.8,16.8,8.75,8.8,1.67,41.5,41.8,0.3
+20 deg @270 mm,tsc4_g20,0.29,20.2,19.7,23.4,43.0,42.7,36.2,8.82,8.84,7.83,42.4,42.4,0.0
+45 deg pop-up,tsc5_pop45,2.38,46.5,41.6,57.9,57.0,57.4,49.4,11.39,11.41,39.32,31.5,-57.0,-88.5

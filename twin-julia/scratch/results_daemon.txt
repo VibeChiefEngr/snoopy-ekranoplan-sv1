@@ -1,0 +1,67 @@
+unknowns after mtkcompile: 11 -> SymbolicUtils.BasicSymbolicImpl.var"typeof(BasicSymbolicImpl)"{SymReal}[aero₊de₊u(t), prop₊T(t), ctrl₊Iv(t), ctrl₊Ith(t), ctrl₊Ih(t), body₊w(t), body₊u(t), body₊q(t), aero₊port₊z(t), aero₊port₊x(t), aero₊port₊theta(t)]
+TRIM wing+T-tail (WT)           V=15.0 m/s h_TE=50 mm: theta=alpha=6.02 deg  elevator=-2.49 deg  X_cg=0.450 MAC  T=2.45 N (throttle 0.20)  CL=0.625  CD=0.0522  L/D=12.0  z_cg=69.7 mm  resid=3.6e-15
+TRIM wing+floats+T-tail (WEPT)  V=15.0 m/s h_TE=50 mm: theta=alpha=4.89 deg  elevator=-1.58 deg  X_cg=0.450 MAC  T=2.17 N (throttle 0.18)  CL=0.627  CD=0.0463  L/D=13.5  z_cg=66.0 mm  resid=3.6e-15
+TRIM wing alone (W)             V=15.0 m/s h_TE=50 mm: theta=alpha=6.62 deg  elevator=+0.00 deg  X_cg=0.262 MAC  T=2.42 N (throttle 0.20)  CL=0.625  CD=0.0516  L/D=12.1  z_cg=71.6 mm  resid=3.6e-15
+MTK RHS at trim, open loop (all but dx/dt = V should be ~0): max|du| = 2.37e-15  (dx/dt = 15.000 m/s)
+IRODOV from tables WT   h=0.153 MAC alpha=6.0 deg: X_theta=0.811 X_h=0.473 SSM=+0.338 MAC  CL_h=-1.11
+IRODOV from tables W    h=0.153 MAC alpha=6.6 deg: X_theta=0.242 X_h=0.348 SSM=-0.105 MAC  CL_h=-1.06
+IRODOV from tables WEPT h=0.153 MAC alpha=4.9 deg: X_theta=0.746 X_h=0.447 SSM=+0.299 MAC  CL_h=-0.99
+Python ge-vlm (h=0.15, theta=4): W SSM -0.079, W+T +0.332, W+EP0.025+T +0.309
+OPEN-LOOP eigenvalues, wing + T-tail (fixed elevator/throttle):
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     -0.012   +5.155i   wn=  5.15 rad/s (0.82 Hz)  zeta= 0.002
+     -0.104            tau=  9.630 s 
+     -6.196  +10.013i   wn= 11.77 rad/s (1.87 Hz)  zeta= 0.526
+     -6.667            tau=  0.150 s 
+    -25.000            tau=  0.040 s 
+OPEN-LOOP eigenvalues, wing alone (CG at its trim point 0.262 MAC):
+      3.090            tau= -0.324 s <-- UNSTABLE (divergent)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     -0.057            tau= 17.561 s 
+     -1.662   +7.597i   wn=  7.78 rad/s (1.24 Hz)  zeta= 0.214
+     -4.400            tau=  0.227 s 
+     -6.667            tau=  0.150 s 
+    -25.000            tau=  0.040 s 
+CLOSED-LOOP with the first-guess gains in HeightHold defaults:
+      2.264  +11.303i   wn= 11.53 rad/s (1.83 Hz)  zeta=-0.196
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     -0.355   +0.192i   wn=  0.40 rad/s (0.06 Hz)  zeta= 0.880
+     -0.550   +0.603i   wn=  0.82 rad/s (0.13 Hz)  zeta= 0.674
+     -5.599            tau=  0.179 s 
+     -6.320            tau=  0.158 s 
+    -17.492   +7.344i   wn= 18.97 rad/s (3.02 Hz)  zeta= 0.922
+GAIN GRID SEARCH: 72 sets tried; chosen min zeta 0.29, slowest pole 0.40 1/s:
+   ctrl₊Kp_h = 1.0
+   ctrl₊Kd_h = 0.1
+   ctrl₊Ki_h = 0.3
+   ctrl₊Kp_th = 0.2
+   ctrl₊Kd_th = 1.2
+   ctrl₊Ki_th = 0.3
+CLOSED-LOOP eigenvalues, wing + T-tail + height hold:
+     0.0000  +0.0000i   (neutral: track position x / unused integrator)
+     -0.398            tau=  2.513 s 
+     -0.461   +0.218i   wn=  0.51 rad/s (0.08 Hz)  zeta= 0.904
+     -0.606   +0.536i   wn=  0.81 rad/s (0.13 Hz)  zeta= 0.749
+     -1.995   +6.497i   wn=  6.80 rad/s (1.08 Hz)  zeta= 0.293
+     -5.593            tau=  0.179 s 
+    -16.036  +41.425i   wn= 44.42 rad/s (7.07 Hz)  zeta= 0.361
+Wing alone, CG sweep (max Re(eig), fixed controls, re-trimmed thrust):
+   X_cg=0.15  max Re = +2.827 1/s
+   X_cg=0.22  max Re = +2.984 1/s
+   X_cg=0.28  max Re = +3.139 1/s
+   X_cg=0.35  max Re = +3.350 1/s
+   X_cg=0.45  max Re = +3.722 1/s
+open loop, +5 mm upset: WT after 6 s h=53.5 mm theta=6.10 deg (trim 50 mm, 6.02 deg) | wing alone reaches the water (h<-5 mm) at t=4.86 s, theta there 212.3 deg
+HEIGHT STEP 50->70 mm: 90% rise 4.06 s, overshoot 7 %, 2% settling 7.00 s
+GUST 1-cos 1.0 m/s up, 0.4 s: max h 125.3 mm, min h 15.9 mm, peak pitch dev 0.75 deg, back within 2 mm by t=5.23 s
+WAVES +/-10 mm, 6 m (2.5 Hz encounter): sensor-only: true TE height 49.9..50.2 mm; aero also sees waves: local clearance 37.6..62.7 mm
+REPLAY nominal (kge=1, Cx0=0.037) on synthetic flight A (truth kge=0.80, Cx0=0.045, noise 2 mm/0.3 deg/0.2 m/s): RMS h 52.50 mm, pitch 0.33 deg, V 0.59 m/s, cost 420024 (noise floor ~1803)
+REFIT (Nelder-Mead, 600 iterations, 9.7 s): kge = 0.8007 (truth 0.80, err +0.08 %), Cx0 = 0.04501 (truth 0.045, err +0.02 %), cost 420024 -> 1777
+REPLAY refit, flight A: RMS h 2.05 mm, pitch 0.29 deg, V 0.19 m/s (= sensor noise 2 / 0.3 / 0.2)
+ANOMALY demo, flight B (unlogged 1 m/s gust at t=6.0 s): refit twin residual peaks 71.1 mm at t=6.36 s; RMS before gust 1.94 mm

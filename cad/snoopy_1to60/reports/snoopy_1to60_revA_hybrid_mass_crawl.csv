@@ -1,0 +1,81 @@
+item,group,mass_g,x_mm,y_mm,z_mm,grade,note
+W1_foam_wing_port,EPP foam surfaces,15.51,404.6,134.3,9.6,CAD,"EPP 30 g/L, 517.0 cm3"
+W1_foam_flap_port,EPP foam surfaces,0.18,485.6,110.1,2.4,CAD,"EPP 30 g/L, 5.9 cm3"
+W1_foam_aileron_port,EPP foam surfaces,0.30,486.1,203.7,2.4,CAD,"EPP 30 g/L, 9.9 cm3"
+W2_foam_wing_stbd,EPP foam surfaces,15.51,404.6,-134.3,9.6,CAD,"EPP 30 g/L, 517.0 cm3"
+W2_foam_flap_stbd,EPP foam surfaces,0.18,485.6,-110.1,2.4,CAD,"EPP 30 g/L, 5.9 cm3"
+W2_foam_aileron_stbd,EPP foam surfaces,0.30,486.1,-203.7,2.4,CAD,"EPP 30 g/L, 9.9 cm3"
+F1_foam_float_port,EPP foam surfaces,1.29,419.1,267.3,0.9,CAD,"EPP 30 g/L, 42.9 cm3"
+F2_foam_float_stbd,EPP foam surfaces,1.29,419.1,-267.3,0.9,CAD,"EPP 30 g/L, 42.9 cm3"
+T0_foam_rudder,EPP foam surfaces,0.59,765.4,-7.3,134.9,CAD,"EPP 30 g/L, 19.5 cm3"
+T1_foam_tailplane_port,EPP foam surfaces,2.19,836.1,80.9,182.3,CAD,"EPP 30 g/L, 73.0 cm3"
+T1_foam_elevator_port,EPP foam surfaces,0.35,875.9,80.8,185.1,CAD,"EPP 30 g/L, 11.7 cm3"
+T2_foam_tailplane_stbd,EPP foam surfaces,2.19,836.1,-80.9,182.3,CAD,"EPP 30 g/L, 73.0 cm3"
+T2_foam_elevator_stbd,EPP foam surfaces,0.35,875.9,-80.8,185.1,CAD,"EPP 30 g/L, 11.7 cm3"
+CNHL Black 3S 1500 mAh 100C (re-terminated XT90),battery,143.50,416.2,0.0,49.9,V,
+RunCam Thumb Pro 4K (cockpit),camera,16.00,200.0,0.0,80.0,B,
+microSD cards,camera,0.80,300.0,0.0,50.0,A,
+film: W1_foam_wing_port,covering film,4.60,404.6,134.3,9.6,A,7.3 dm2 x 58 g/m2 x 1.08
+film: W1_foam_flap_port,covering film,0.25,485.6,110.1,2.4,A,0.4 dm2 x 58 g/m2 x 1.08
+film: W1_foam_aileron_port,covering film,0.40,486.1,203.7,2.4,A,0.6 dm2 x 58 g/m2 x 1.08
+film: W2_foam_wing_stbd,covering film,4.60,404.6,-134.3,9.6,A,7.3 dm2 x 58 g/m2 x 1.08
+film: W2_foam_flap_stbd,covering film,0.25,485.6,-110.1,2.4,A,0.4 dm2 x 58 g/m2 x 1.08
+film: W2_foam_aileron_stbd,covering film,0.40,486.1,-203.7,2.4,A,0.6 dm2 x 58 g/m2 x 1.08
+film: F1_foam_float_port,covering film,0.82,419.1,267.3,0.9,A,1.3 dm2 x 58 g/m2 x 1.08
+film: F2_foam_float_stbd,covering film,0.82,419.1,-267.3,0.9,A,1.3 dm2 x 58 g/m2 x 1.08
+film: T0_foam_rudder,covering film,0.64,765.4,-7.3,134.9,A,1.0 dm2 x 58 g/m2 x 1.08
+film: T1_foam_tailplane_port,covering film,1.51,836.1,80.9,182.3,A,2.4 dm2 x 58 g/m2 x 1.08
+film: T1_foam_elevator_port,covering film,0.64,875.9,80.8,185.1,A,1.0 dm2 x 58 g/m2 x 1.08
+film: T2_foam_tailplane_stbd,covering film,1.51,836.1,-80.9,182.3,A,2.4 dm2 x 58 g/m2 x 1.08
+film: T2_foam_elevator_stbd,covering film,0.64,875.9,-80.8,185.1,A,1.0 dm2 x 58 g/m2 x 1.08
+sealer / paint on printed shell (2.5 %) + joint sealant 8 g,finish,15.67,413.4,0.0,56.8,A,
+foam adhesive (UHU Por / foam-safe CA / 3M 77 mist under film),finish,7.00,422.3,0.0,4.0,A,
+hinge tape (Blenderm-class) 6 hinges,finish,2.00,500.0,0.0,30.0,A,
+hatch gaskets (1 mm closed-cell tape) + vent baffle grease,finish,1.00,400.0,0.0,74.0,A,
+2 x carbon flap torque tube 3/2 mm x 108 mm (6.1 g/m),linkage hw,1.32,477.0,0.0,3.7,A,
+2 x steel aileron torque rod 1.5 mm x 226 mm (13.9 g/m),linkage hw,6.28,477.5,0.0,3.7,A,
+steel pushrods 1.2 mm: 4 lateral + 4 vertical + elevator + rudder (0.42 m),linkage hw,3.74,520.0,0.0,50.0,A,
+4 bellcranks + 6 horns + clevises/ball links,linkage hw,4.50,470.0,0.0,35.0,A,
+4 brass stuffing tubes 3/2 x 12 mm + grease; PTFE guide tube 0.12 m,linkage hw,3.20,475.0,0.0,44.0,A,
+"ARK 4IN1 ESC (4 x 50 A), M2 sled",power/avionics,14.50,226.0,0.0,39.0,B,
+ARK PAB power module (M2 rear sled),power/avionics,11.50,270.0,0.0,38.0,B,
+"5 V 5 A UBEC (servos + camera), M2 rear sled",power/avionics,15.00,284.0,0.0,38.0,A,class mass 12-18 g; verify
+"ARK FPV flight controller (stacked on ESC, M2)",power/avionics,7.50,226.0,0.0,46.0,B,
+ARK SAM GPS MINI (foam-taped under the M3 lid),power/avionics,8.00,410.0,0.0,76.0,B,
+ELRS receiver RP1 + T-antenna,power/avionics,2.00,440.0,0.0,70.0,A,
+"ARK CANnode (rudder + elevator PWM, M4)",power/avionics,5.00,540.0,0.0,65.0,A,
+T0_fin_nacelle_pylon,printed airframe,38.90,705.5,-3.4,155.9,CAD,"LW-PLA, 54.5 cm3 (features 8.2 cm3 @ PLA)"
+W0h_wing_stub_belly,printed airframe,24.30,399.3,-0.0,7.4,CAD,"LW-PLA, 34.1 cm3 (features 5.1 cm3 @ PLA)"
+W1_RF_root_fitting_tower_port,printed airframe,9.30,424.9,32.6,16.0,CAD,"PETG, 7.3 cm3 (features 0.0 cm3 @ PLA)"
+W2_RF_root_fitting_tower_stbd,printed airframe,9.30,424.9,-32.6,16.0,CAD,"PETG, 7.3 cm3 (features 0.0 cm3 @ PLA)"
+M1_outlet_port,printed airframe,1.05,173.0,34.0,46.0,CAD,"PLA, 0.8 cm3 (features 0.0 cm3 @ PLA)"
+M1_outlet_stbd,printed airframe,1.05,173.0,-34.0,46.0,CAD,"PLA, 0.8 cm3 (features 0.0 cm3 @ PLA)"
+M1_hull_bow_edf_swingnose,printed airframe,57.31,120.3,0.0,46.9,CAD,"LW-PLA, 65.2 cm3 (features 27.3 cm3 @ PLA)"
+M2_hatch_lid,printed airframe,2.51,246.8,0.0,82.4,CAD,"LW-PLA, 4.1 cm3 (features 0.0 cm3 @ PLA)"
+M2_hull_fwd_esc_power_bay,printed airframe,39.31,236.8,-0.1,43.1,CAD,"LW-PLA, 43.7 cm3 (features 19.7 cm3 @ PLA)"
+M3_hatch_lid,printed airframe,4.76,408.5,-0.0,80.8,CAD,"LW-PLA, 7.7 cm3 (features 0.0 cm3 @ PLA)"
+M3_hull_centre_battery_servo_bay,printed airframe,46.10,396.1,0.0,49.5,CAD,"LW-PLA, 49.8 cm3 (features 24.6 cm3 @ PLA)"
+M4_hull_aft_step,printed airframe,28.36,536.7,0.0,40.3,CAD,"LW-PLA, 34.2 cm3 (features 11.5 cm3 @ PLA)"
+M5_hull_tailcone_fin_socket,printed airframe,44.63,654.8,0.6,53.4,CAD,"LW-PLA, 54.4 cm3 (features 17.5 cm3 @ PLA)"
+"XFly Galaxy X4 40 mm EDF (1413-5000Kv), single bow fan",propulsion,40.00,114.0,0.0,45.0,B,
+Himax CR2805-1430 contra + 2x APC 6x4E/EP (assembly est.),propulsion,73.00,622.0,0.0,207.5,A,
+"EMAX ES08MA II aileron servo (M3 shelf, drives both ailerons)",servos,12.90,466.0,0.0,59.0,B,
+"EMAX ES08MA II flap servo (M3 shelf, drives both flaps)",servos,12.90,480.0,0.0,59.0,B,
+ES9051 elevator servo (printed fin),servos,4.60,666.3,0.0,96.0,V,
+ES9051 rudder servo (printed fin),servos,4.60,750.3,0.0,165.0,V,
+ES9051 outlet-swivel servo (M1 upper),servos,4.60,165.0,0.0,70.0,V,
+SLED_esc_fc_M2,sleds (PETG),7.54,225.7,0.0,34.3,CAD,"PETG, 5.9 cm3 (features 0.0 cm3 @ PLA)"
+SLED_pab_bec_M2,sleds (PETG),4.81,277.1,-0.0,34.6,CAD,"PETG, 3.8 cm3 (features 0.0 cm3 @ PLA)"
+SLED_battery_M3,sleds (PETG),8.87,406.2,0.0,33.9,CAD,"PETG, 7.0 cm3 (features 0.0 cm3 @ PLA)"
+SLED_aft_M4,sleds (PETG),11.91,538.5,-0.0,62.9,CAD,"PETG, 9.4 cm3 (features 0.0 cm3 @ PLA)"
+2 x carbon spar tube 6/4 mm x 194 mm (24 g/m),structure hw,9.31,378.2,0.0,10.0,A,
+2 x carbon strip 1x3 mm x 155 mm (bottom spar cap),structure hw,1.44,380.2,0.0,0.5,A,
+2 x carbon tail joiner 3 mm x 69 mm,structure hw,1.52,763.9,0.0,181.0,A,
+M2 heat-set inserts (18) + M2 screws (18) + pins,structure hw,7.56,430.0,0.0,30.0,A,
+2 x Ø2 carbon float pins,structure hw,0.60,437.8,0.0,4.5,A,
+battery lead 12 AWG 2x0.20 m (M3 pack -> M2 PAB) + XT90 pair,wiring,24.80,330.0,0.0,45.0,A,
+EDF phase leads 3x18 AWG 0.15 m + 3 pairs 3.5 mm gold bullets,wiring,7.05,200.0,0.0,50.0,A,
+tail phase leads 3x18 AWG 0.52 m (M2 ESC->fin->nacelle) + MR30 pair,wiring,16.54,520.0,0.0,90.0,A,
+servo / CAN / GPS / camera leads ~1.6 m + JST-GH (no wing leads),wiring,9.40,430.0,0.0,55.0,A,
+"wiring contingency (heat-shrink, ties, Velcro)",wiring,8.00,400.0,0.0,50.0,A,
+TOTAL,,904.7,413.4,-0.13,64.9,,CG 0.469 MAC

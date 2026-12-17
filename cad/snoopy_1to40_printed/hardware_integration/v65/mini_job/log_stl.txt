@@ -1,0 +1,6 @@
+H2_battery_avionics_bay_v65 [139.38, 89.25, 204.0] vol 100.406 watertight True valid True
+H4a_servo_bay_v65 [139.12, 99.25, 115.0] vol 88.438 watertight True valid True
+[  10.5s]   dropped 13496 sliver faces from snoopy_1to40_W1L_wing_inboard_PRINT_root-down_centered_v65.stl
+W1L_wing_inboard_v65 [289.87, 39.22, 226.12] vol 139.904 watertight True valid True
+[  11.7s]   dropped 13544 sliver faces from snoopy_1to40_W1R_wing_inboard_PRINT_root-down_centered_v65.stl
+W1R_wing_inboard_v65 [289.87, 39.22, 226.12] vol 139.904 watertight True valid True

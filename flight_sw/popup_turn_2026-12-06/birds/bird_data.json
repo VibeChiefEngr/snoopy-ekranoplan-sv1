@@ -1,0 +1,65 @@
+{
+ "_note": "Only numbers stated in the cited sources; derived ratios are computed in plot_birds.py. 'est' marks values not directly from the source.",
+ "black_skimmer": {
+  "span_m": 0.76,
+  "skim_h_m": [
+   0.01,
+   0.08
+  ],
+  "V_skim_ms": 10.3,
+  "src": "Withers & Timko 1977, J Exp Biol 70:13 (https://doi.org/10.1242/jeb.70.1.13); skim height 1-8 cm and span 0.76 m as cited by Hainsworth 1988"
+ },
+ "brown_pelican": {
+  "span_m": 2.1,
+  "glide_h_m": [
+   0.24,
+   0.33,
+   0.45
+  ],
+  "flap_h_m": [
+   0.42,
+   0.52,
+   0.62
+  ],
+  "mass_kg": 2.65,
+  "S_m2": 0.45,
+  "src": "Hainsworth 1988, J Exp Biol 135:431 (https://doi.org/10.1242/jeb.135.1.431): glide 33+-5 cm (range 24-45), flap 52+-10 cm (flap range shown here as +-1 SD); mass/area from Stokes & Lucas, Wave-slope soaring of the brown pelican, Movement Ecology 2021 (https://link.springer.com/article/10.1186/s40462-021-00247-9)"
+ },
+ "wandering_albatross": {
+  "span_m_est": 3.0,
+  "cycle_alt_m": [
+   9,
+   15
+  ],
+  "V_range_ms": [
+   10,
+   30
+  ],
+  "cycle_s": 10,
+  "turn_deg_median": 54,
+  "turn_deg_typ": [
+   50,
+   70
+  ],
+  "cycle_extent_m": [
+   50,
+   150
+  ],
+  "n_opt_model": [
+   2.8,
+   3.3
+  ],
+  "V_lower_turn_ms_Idrac": 28,
+  "V_upper_turn_ms_Idrac": 14,
+  "src": "Sachs et al. 2012 PLoS ONE 7:e41449 (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0041449): altitude 0-15 m, speed ~10 to nearly 30 m/s; Sachs et al. 2013 J Exp Biol 216:4222 (https://journals.biologists.com/jeb/article/216/22/4222/11811): cycles 0-9 m and 0-15 m, ~10 s; Bousquet, Triantafyllou & Slotine 2017 J R Soc Interface 14:20170496 (https://royalsocietypublishing.org/doi/10.1098/rsif.2017.0496): turns 50-70 deg (median 54), cycles 5-15 s over 50-150 m; Sachs 2005 Ibis 147:1 (https://doi.org/10.1111/j.1474-919x.2004.00295.x): optimal-cycle load factor max 2.8 (CL const) / 3.3 (CL free) [model, not measured], and Idrac (1932) speeds 28 m/s lower turn, 14 m/s upper turn; span 3.0 m is an estimate (typical published wandering albatross span), not from these papers"
+ },
+ "manx_shearwater": {
+  "U0_ms": 11.1,
+  "src": "Kempton et al. 2022 Sci Adv 8:eabo0200 (https://pmc.ncbi.nlm.nih.gov/articles/PMC9159700/): flap-gliding dynamic soaring, banked turns phased with pitch undulations, equilibrium airspeed 11.1 m/s; bank magnitudes only in figures (not extracted)"
+ },
+ "gulls": {
+  "lbb_span_m": 1.43,
+  "bhg_span_m": 0.967,
+  "src": "Shamoun-Baranes et al. 2006 J Exp Biol 209:3489 (https://doi.org/10.1242/jeb.02385): spans of lesser black-backed (1.43 m) and black-headed gull (0.967 m); Young 2023 PhD thesis, Univ. Bristol (https://research-information.bris.ac.uk/en/studentTheses/flight-control-and-performance-estimation-of-wild-free-flying-bir/): gliding gull turns follow fixed-wing turn mechanics (R = V^2/(g tan phi)); no numeric gull bank/radius values extracted."
+ }
+}

@@ -1,0 +1,47 @@
+# Project Snoopy running print config — single source of truth for every slice.
+# Printer: Creality Ender-3 V3 SE, 0.4 mm hotend, Cura 5.13 definitions (creality_ender3v3se).
+# Update this file whenever the owner confirms a setting; every slice reads it.
+# Units: mm, °C, mm/s, %.
+version: 1
+updated: 2026-12-05
+printer:
+  machine: creality_ender3v3se
+  outlet_mm: 0.4
+  bed_mm: [220, 220, 250]
+  confirmed:
+    - "215 °C works well for Creality Hyper PLA (Dec 4, clean spiral tests, slight stringing only)"
+materials:
+  hyper_pla:        # Creality Hyper PLA 1.75 mm, standard density — fit tests, jigs, hull fit prints
+    cura_base: generic_pla
+    print_temp: 215          # confirmed
+    bed_temp: 60
+    retraction_mm: 0.8       # direct drive
+    retraction_speed: 40
+    fan: 100
+    status: confirmed temp; retraction/speeds from his Cura changes, not yet tuned for stringing
+  lw_pla:           # foaming LW-PLA — flying structure (not yet bought/tuned)
+    cura_base: generic_pla
+    print_temp: 245
+    flow: 52
+    line_width: 0.5
+    retraction: false
+    status: starting values only, needs a temp/flow tower once he has the spool
+  petg:             # inserts (tray, shoe, cradle, horns)
+    status: no profile yet; sliced as PLA 20% infill for checks only
+his_cura_changes:   # what the owner changes on top of Cura "Standard Quality"
+  speed_print: 100
+  speed_wall_0: 80
+  speed_wall_x: 150
+  fill_outline_gaps: true
+  adhesion_type: brim
+presets:
+  fit:      {material: hyper_pla, walls_mm: 1.2, top_bottom_mm: 0.8, infill_pct: 0,  brim_mm: 8, note: "fast look/fit prints"}
+  hull:     {material: hyper_pla, walls_mm: 1.2, top_bottom_mm: 0.8, infill_pct: 15, brim_mm: 8, note: "real hull sections"}
+  flight:   {material: lw_pla,    walls_mm: 0.5, top_bottom_mm: 0.8, infill_pct: 0,  brim_mm: 8}
+checks:
+  bridge_warn_mm: {pla: 10, lwpla: 5}
+  bridge_fail_mm: {pla: 20, lwpla: 10}
+  end_gcode: heaters off, fan off, steppers off
+start_gcode:
+  heat_together: true   # M140 S{bed} + M104 S{outlet} first, then M190 + M109 (Dec 5: the owner saw outlet target 0 while the bed heated; Cura default heats in sequence)
+  machine_start_gcode_note: set machine_start_gcode in the slice so both heaters start at once

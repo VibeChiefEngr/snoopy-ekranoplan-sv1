@@ -1,0 +1,16 @@
+{
+ "printed_parts": 48,
+ "print_jobs": 50,
+ "pins": 40,
+ "print_hours": 82.20736138707552,
+ "lw_cm3": 1197.0370656882171,
+ "petg_cm3": 53.43814234092964,
+ "filament_kg_lw_062": 0.7941143893775633,
+ "filament_kg_lw_080": 1.024663728229114,
+ "filament_kg_petg": 0.07261709162708928,
+ "cost_lw_esun": null,
+ "cost_lw_creality": null,
+ "cost_petg": null,
+ "spools_esun": 1,
+ "spools_creality": 2
+}

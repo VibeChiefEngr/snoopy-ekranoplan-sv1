@@ -1,0 +1,9 @@
+{
+ "candidate": "C3x: tail motor single tail motor + APC prop, 3S, ESC current limit ~23 A (adopted by the owner 2026-12-07)",
+ "contra_scale": 1.0,
+ "prop_spin": 1.0,
+ "soc": "soc100 (thrust_vs_airspeed.csv); soc30 copy: thrust_vs_airspeed_soc30.csv (tail is current-limited so the tail columns are identical, EDF columns differ)",
+ "columns": "V,throttle,T_contra,I_contra,T_edf,I_edf,Q_contra (Q_contra = single-prop reaction torque, N m, model)",
+ "legacy": "legacy_himax_contra/thrust_vs_airspeed.csv = previous Himax CR2805 contra table (6x4 stage-1 x 1.23)",
+ "source": "analysis/propulsion_trade_2026-12-07 (motor+prop model, APC PER3 tables, anchored to the pipeline SOC100 baseline)"
+}

@@ -1,0 +1,33 @@
+{
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H2_battery_avionics_bay_PRINT_fwd-joint-down_centered_v5.stl",
+  "up": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "x0": 240.0,
+  "x1": 456.0,
+  "step_volume_mm3": 103572.55850537827,
+  "step_valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+    139.86468505859375,
+    89.25,
+    215.99999989999998
+  ],
+  "zmin": 1.0000002248489182e-07,
+  "center_xy": [
+    6.866455078125e-05,
+    0.0
+  ],
+  "volume_cm3": 103.62,
+  "hyper_g": 128.5,
+  "lw_g": 64.2,
+  "centroid_assy": [
+    347.9239240900172,
+    0.04515910051399169,
+    59.83738741316649
+  ],
+  "info": {}
+}

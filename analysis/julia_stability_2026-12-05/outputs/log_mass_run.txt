@@ -1,0 +1,9 @@
+lw_design  1362.8 g  CG x= 642.1 mm (49.9% MAC) z= 86.9 mm  Ixx=0.0530 Iyy=0.1538 Izz=0.1813 kgm2 ky/L=0.292 kx/b=0.190 | ballast->45%: +28.7 g or battery -138.4 mm
+v4         1534.3 g  CG x= 636.3 mm (47.6% MAC) z= 84.0 mm  Ixx=0.0535 Iyy=0.1670 Izz=0.1942 kgm2 ky/L=0.287 kx/b=0.180 | ballast->45%: +16.7 g or battery -80.8 mm
+optB       1586.8 g  CG x= 655.0 mm (55.2% MAC) z= 85.0 mm  Ixx=0.0681 Iyy=0.1781 Izz=0.2161 kgm2 ky/L=0.291 kx/b=0.199 | ballast->45%: +69.2 g or battery -334.3 mm
+v4_optB    1709.3 g  CG x= 651.6 mm (53.8% MAC) z= 83.4 mm  Ixx=0.0686 Iyy=0.1868 Izz=0.2248 kgm2 ky/L=0.287 kx/b=0.193 | ballast->45%: +64.3 g or battery -310.7 mm
+v4_wingB   1669.3 g  CG x= 635.7 mm (47.3% MAC) z= 78.3 mm  Ixx=0.0649 Iyy=0.1687 Izz=0.2060 kgm2 ky/L=0.276 kx/b=0.190 | ballast->45%: +16.4 g or battery -79.3 mm
+v4_hyper   1995.5 g  CG x= 622.1 mm (41.7% MAC) z= 78.9 mm  Ixx=0.0546 Iyy=0.2074 Izz=0.2341 kgm2 ky/L=0.280 kx/b=0.159 | ballast->45%: -27.9 g or battery +134.7 mm
+
+lw_design groups (g): [("printed hull", 292.4), ("printed wing", 252.8), ("printed tail", 153.1), ("battery", 125.5), ("propulsion", 124.6), ("wiring", 80.0), ("printed internal", 61.0), ("servos", 51.6), ("avionics", 50.5), ("printed float", 43.8), ("linkage hw", 42.3), ("structure hw", 34.6), ("camera", 16.8), ("fasteners", 15.0), ("ballast", 12.0), ("printed pins", 6.8)]
+v4 groups (g): [("printed hull", 461.6), ("printed wing", 252.8), ("printed tail", 153.1), ("battery", 125.5), ("propulsion", 124.6), ("wiring", 80.0), ("printed internal", 61.0), ("servos", 51.6), ("avionics", 50.5), ("printed float", 43.8), ("linkage hw", 42.3), ("structure hw", 34.6), ("camera", 16.8), ("fasteners", 15.0), ("ballast", 12.0), ("printed pins", 9.1)]

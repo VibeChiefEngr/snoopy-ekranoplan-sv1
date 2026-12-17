@@ -1,0 +1,17 @@
+route,samples,inside_parts
+P1,4,{}
+P2,6,{}
+P7,13,{}
+P3,11,{}
+P4,11,{}
+P5P6,256,"{""H5a_fin_socket"": [1, -7.8], ""H3b_wing_stub"": [1, -0.2], ""T0_fin_lower_v6"": [2, -0.5], ""T0b_stub_pylon_v6"": [1, -0.4]}"
+B1,95,{}
+S2,121,"{""H4a_servo_bay"": [1, -0.7]}"
+S3S4B2,131,"{""H5a_fin_socket"": [1, -6.7], ""T0_fin_lower_v6"": [1, -0.3]}"
+S5,36,"{""U7_splice_3v3"": [1, -1.5]}"
+S6,6,{}
+I1,91,{}
+I2,139,"{""J2_wingroot_JST_SH4"": [1, -2.0], ""W2L_wing_outboard"": [1, -0.4], ""H3b_wing_stub"": [1, -0.3]}"
+I3,4,"{""U7_splice_3v3"": [1, -0.8]}"
+C2,13,{}
+PITOT,73,{}

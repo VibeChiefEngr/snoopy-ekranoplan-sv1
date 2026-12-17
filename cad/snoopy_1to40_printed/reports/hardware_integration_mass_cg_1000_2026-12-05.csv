@@ -1,0 +1,84 @@
+item,group,mass_g,x_mm,y_mm,z_mm,source
+"glue for permanent joints (hull, fin, floats, stub): ~8 g medium CA / 5-min epoxy",fasteners,8.0,650.0,0.0,60.0,base CSV (unchanged)
+M3 nylon screws (2) + M3 heat-set inserts (2) + M2.5 motor screws (4) + servo screws,fasteners,4.0,600.0,0.0,40.0,base CSV (unchanged)
+"gasket tape (hatch), grease (bushings), sealant",fasteners,3.0,580.0,0.0,70.0,base CSV (unchanged)
+2 x steel aileron torque rod 2 mm x 506 mm (24.7 g/m),linkage hw,25.0,724.1,0.0,7.5,base CSV (unchanged)
+pushrods 1.2 mm steel ~0.55 m + 6 clevises / Z-bends,linkage hw,7.9,820.0,0.0,120.0,base CSV (unchanged)
+2 mm carbon elevator spine 2 x 374 mm + 3 mm carbon rudder rod 140 mm,linkage hw,5.0,1150.0,0.0,260.0,base CSV (unchanged)
+2 x carbon flap torque tube 4/3 x 260 mm (8.5 g/m),linkage hw,4.4,716.7,0.0,5.5,base CSV (unchanged)
+FLa_float_nose,printed float,15.1,589.7,525.9,4.1,base CSV (unchanged)
+FRa_float_nose,printed float,15.1,589.7,-525.9,4.1,base CSV (unchanged)
+FRb_float_tail,printed float,6.8,727.2,-525.4,3.4,base CSV (unchanged)
+FLb_float_tail,printed float,6.8,727.2,525.4,3.4,base CSV (unchanged)
+PETG_battery_cradle_avionics_deck,printed internal,30.4,352.0,0.0,26.9,base CSV (unchanged)
+PETG_battery_shoe,printed internal,12.0,361.1,0.3,30.6,base CSV (unchanged)
+PETG_wing_key_L,printed internal,4.8,643.3,49.4,14.8,base CSV (unchanged)
+PETG_wing_key_R,printed internal,4.8,643.3,-49.4,14.8,base CSV (unchanged)
+PETG_cam_bar_1,printed internal,1.3,290.8,-0.0,116.3,base CSV (unchanged)
+PETG_cam_bar_2,printed internal,1.3,407.2,-0.0,116.3,base CSV (unchanged)
+PETG_cam_bar_3,printed internal,1.0,708.0,-0.0,115.3,base CSV (unchanged)
+PETG_cam_knob_1,printed internal,0.8,290.8,-0.0,129.5,base CSV (unchanged)
+PETG_cam_knob_2,printed internal,0.8,407.2,-0.0,129.5,base CSV (unchanged)
+PETG_cam_knob_3,printed internal,0.8,708.0,-0.0,128.5,base CSV (unchanged)
+PETG_horn_aileron_L,printed internal,0.8,720.8,10.1,5.5,base CSV (unchanged)
+PETG_horn_aileron_R,printed internal,0.8,720.8,-10.1,5.5,base CSV (unchanged)
+PETG_horn_flap_R,printed internal,0.7,721.6,-24.1,5.5,base CSV (unchanged)
+PETG_horn_flap_L,printed internal,0.7,721.6,24.1,5.5,base CSV (unchanged)
+PIN_P4_D4x16,printed pins,5.0,632.5,0.0,0.1,base CSV (unchanged)
+PIN_P3_D3x12,printed pins,1.8,632.5,0.0,0.1,base CSV (unchanged)
+CAR_aileron,printed wing,6.9,752.5,-395.6,3.8,base CSV (unchanged)
+CAL_aileron,printed wing,6.9,752.5,395.6,3.8,base CSV (unchanged)
+CFR_flap,printed wing,4.6,735.0,-217.4,4.5,base CSV (unchanged)
+CFL_flap,printed wing,4.6,735.0,217.4,4.5,base CSV (unchanged)
+carbon spar tube 8/6 x 792 mm (34 g/m),structure hw,26.9,584.8,0.0,17.2,base CSV (unchanged)
+2 x carbon tail spar 4/2 x 262 mm (14.6 g/m),structure hw,7.7,1207.6,0.0,271.5,base CSV (unchanged)
+"wiring: 4 x 3 tail phase leads 20 AWG ~0.75 m, EDF leads 18 AWG, pack lead 14 AWG, servo/GPS/RX leads, bullets, shrink",wiring,80.0,600.0,0.0,80.0,base CSV (unchanged)
+H1a_bow (v4 1.2 mm),printed hull,11.1,51.7,-0.0,71.8,"hull_v4_parts.tsv, LW 0.62"
+H1b_edf_camera (v4 1.2 mm),printed hull,67.7,164.9,0.0,78.5,"hull_v4_parts.tsv, LW 0.62"
+H2_battery_avionics_bay (v4 1.2 mm),printed hull,64.7,348.1,0.0,59.5,"hull_v4_parts.tsv, LW 0.62"
+H3a_wing_stub (v4 1.2 mm),printed hull,65.2,518.2,0.1,45.8,"hull_v4_parts.tsv, LW 0.62"
+H3b_wing_stub (v4 1.2 mm),printed hull,65.7,631.0,0.1,44.3,"hull_v4_parts.tsv, LW 0.62"
+H4a_servo_bay (v4 1.2 mm),printed hull,61.6,739.9,0.0,46.7,"hull_v4_parts.tsv, LW 0.62"
+H4b_aft (v4 1.2 mm),printed hull,41.5,860.8,0.1,61.8,"hull_v4_parts.tsv, LW 0.62"
+H5a_fin_socket (v4 1.2 mm),printed hull,50.2,999.5,0.0,73.0,"hull_v4_parts.tsv, LW 0.62"
+H5b_tailcone (v4 1.2 mm),printed hull,14.7,1116.0,-0.0,84.7,"hull_v4_parts.tsv, LW 0.62"
+LID_battery_hatch (v4 1.2 mm),printed hull,15.8,347.9,0.0,122.7,"hull_v4_parts.tsv, LW 0.62"
+LID_servo_hatch (v4 1.2 mm),printed hull,3.4,729.9,-0.0,120.8,"hull_v4_parts.tsv, LW 0.62"
+"W1L_wing_inboard (B, 0.8 mm)",printed wing,85.23,614.1,149.4,14.2,"regen wing B, LW 0.62"
+"W2L_wing_outboard (B, 0.8 mm)",printed wing,65.28,648.5,384.4,12.4,"regen wing B, LW 0.62"
+"W1R_wing_inboard (B, 0.8 mm)",printed wing,85.23,614.1,-149.4,14.2,"regen wing B, LW 0.62"
+"W2R_wing_outboard (B, 0.8 mm)",printed wing,65.28,648.5,-384.4,12.4,"regen wing B, LW 0.62"
+T0_fin_lower (-2.5 deg),printed tail,17.43,985.1,-0.3,144.0,"regen tail, LW 0.62"
+T0_fin_upper (-2.5 deg),printed tail,16.03,1088.0,0.3,226.7,"regen tail, LW 0.62"
+CR_rudder (-2.5 deg),printed tail,7.58,1140.4,0.3,195.2,"regen tail, LW 0.62"
+T0b_stub_pylon (-2.5 deg),printed tail,14.77,1130.7,0.0,273.9,"regen tail, LW 0.62"
+T1L_tailplane_inboard (-2.5 deg),printed tail,15.34,1220.7,70.9,266.5,"regen tail, LW 0.62"
+T2L_tailplane_middle (-2.5 deg),printed tail,10.33,1322.8,189.3,273.3,"regen tail, LW 0.62"
+T3L_tailplane_outboard (-2.5 deg),printed tail,5.59,1421.0,304.9,279.7,"regen tail, LW 0.62"
+E1L_elevator_inboard (-2.5 deg),printed tail,4.29,1305.8,72.5,269.9,"regen tail, LW 0.62"
+E2L_elevator_outboard (-2.5 deg),printed tail,5.24,1418.4,242.4,278.8,"regen tail, LW 0.62"
+T1R_tailplane_inboard (-2.5 deg),printed tail,15.34,1220.7,-70.9,266.5,"regen tail, LW 0.62"
+T2R_tailplane_middle (-2.5 deg),printed tail,10.33,1322.8,-189.3,273.3,"regen tail, LW 0.62"
+T3R_tailplane_outboard (-2.5 deg),printed tail,5.59,1421.0,-304.9,279.7,"regen tail, LW 0.62"
+E1R_elevator_inboard (-2.5 deg),printed tail,4.29,1305.8,-72.5,269.9,"regen tail, LW 0.62"
+E2R_elevator_outboard (-2.5 deg),printed tail,5.24,1418.4,-242.4,278.8,"regen tail, LW 0.62"
+T0c_nacelle_cr2805,printed tail,14.89,1057.3,-0.0,311.5,"new_parts, LW 0.62"
+"BALLAST_POD_nose (empty, PETG)",ballast,5.42,60.0,0.0,68.8,"new_parts, PETG 1.27"
+"BALLAST_POD_cap (empty, PETG)",ballast,1.95,77.2,0.0,70.0,"new_parts, PETG 1.27"
+tail shim kit: M3x16 nylon + insert + 4 x 0.5 shims,fasteners,1.2,1166.7,0,262,est.
+"CNHL MiniStar 3S 1000 100C (real 98 g, 62x29x28)",battery,98.0,355,0,39.6,chinahobbyline listing; at the shoe front stop + 16 mm aft spacer
+XT60 mate + 2 velcro straps,battery,7.5,320,0,40,base CSV
+SpeedyBee F405 WING MINI,avionics,19.0,283,0,41.5,listing 19 g
+SpeedyBee BLS 35A Mini Ver.2 4-in-1 + 470 uF cap,avionics,9.2,281,0,28,listing 7.2 g + 2 g cap
+Hobbywing UBEC 5A (moved to battery-bay port wall),avionics,21.0,370,37.5,45,listing 21 g
+Matek M10Q-5883 GPS,avionics,9.0,420,0,113.6,Matek 9 g
+RadioMaster RP1 Ver.2,avionics,2.2,296,-24.5,25.5,listing 2.2 g
+RunCam Thumb Pro 4K + microSD,camera,16.8,205,0,136.7,listing 16 g + card
+2 x AEO Power-X 30 mm EDF,propulsion,51.6,162.3,0,75,listing 25.8 g each
+Himax CR2805-1430 contra (est. 62.8 g),propulsion,62.8,973.7,0,311.2,ESTIMATE - weigh it
+APC 6x4E + 6x4EP,propulsion,10.2,948.3,0,311.2,APC 5.1 g each
+EMAX ES08MA II aileron + horn,servos,13.4,718,0,57,listing 12.9 g + horn
+EMAX ES08MA II flap + horn,servos,13.4,746,0,57,listing 12.9 g + horn
+EMAX ES08MA II rudder + horn,servos,13.4,994.6,0,145,listing 12.9 g + horn
+EMAX ES08MA II elevator + horn,servos,13.4,1109.4,0,240,listing 12.9 g + horn
+TOTAL (no ballast),,1590.9,639.9,,81.3,49.0 % MAC

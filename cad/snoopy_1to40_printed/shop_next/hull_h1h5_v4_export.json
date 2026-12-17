@@ -1,0 +1,409 @@
+{
+  "H1a_bow": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1a_bow_PRINT_nose-up_centered_v4.stl",
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "x0": 0.0,
+    "x1": 80.0,
+    "step_volume_mm3": 17844.137136178437,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 17908,
+    "watertight": true,
+    "extents": [
+      63.96052551269531,
+      71.07894897460938,
+      79.99999989999995
+    ],
+    "valence": {
+      "2": 26862
+    },
+    "volume_cm3": 17.86,
+    "hyper_pla_g": 22.1,
+    "lwpla_g": 11.1,
+    "centroid_assy": [
+      51.71767559524201,
+      -0.019517808346512365,
+      71.79790475155143
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H1b_edf_camera": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1b_edf_camera_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 80.0,
+    "x1": 240.0,
+    "step_volume_mm3": 109073.5760941996,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 89780,
+    "watertight": true,
+    "extents": [
+      152.47103881835938,
+      106.37789916992188,
+      159.99999989999992
+    ],
+    "valence": {
+      "2": 134670
+    },
+    "volume_cm3": 109.12,
+    "hyper_pla_g": 135.3,
+    "lwpla_g": 67.7,
+    "centroid_assy": [
+      164.93822302897976,
+      0.03428763993015906,
+      78.47943127301635
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H2_battery_avionics_bay": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H2_battery_avionics_bay_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 240.0,
+    "x1": 456.0,
+    "step_volume_mm3": 104196.3567626315,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 21830,
+    "watertight": true,
+    "extents": [
+      139.86468505859375,
+      89.25,
+      215.99999989999995
+    ],
+    "valence": {
+      "2": 32745
+    },
+    "volume_cm3": 104.39,
+    "hyper_pla_g": 129.4,
+    "lwpla_g": 64.7,
+    "centroid_assy": [
+      348.09296490084876,
+      0.04291566882916672,
+      59.506705804985415
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H3a_wing_stub": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H3a_wing_stub_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 456.0,
+    "x1": 573.0,
+    "step_volume_mm3": 105049.66519616962,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 22622,
+    "watertight": true,
+    "extents": [
+      139.68846130371094,
+      99.25,
+      116.99999989999998
+    ],
+    "valence": {
+      "2": 33933
+    },
+    "volume_cm3": 105.13,
+    "hyper_pla_g": 130.4,
+    "lwpla_g": 65.2,
+    "centroid_assy": [
+      518.2423574797248,
+      0.05841816952559044,
+      45.82140781536615
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H3b_wing_stub": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H3b_wing_stub_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 573.0,
+    "x1": 690.0,
+    "step_volume_mm3": 105572.77819128538,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 19806,
+    "watertight": true,
+    "extents": [
+      139.125,
+      99.25,
+      116.9999998999998
+    ],
+    "valence": {
+      "2": 29709
+    },
+    "volume_cm3": 105.9,
+    "hyper_pla_g": 131.3,
+    "lwpla_g": 65.7,
+    "centroid_assy": [
+      631.0311274224387,
+      0.059740005004064595,
+      44.33116082248236
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H4a_servo_bay": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H4a_servo_bay_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 690.0,
+    "x1": 805.0,
+    "step_volume_mm3": 99317.66022804771,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 24432,
+    "watertight": true,
+    "extents": [
+      139.125,
+      99.25,
+      114.99999990000003
+    ],
+    "valence": {
+      "2": 36648
+    },
+    "volume_cm3": 99.32,
+    "hyper_pla_g": 123.2,
+    "lwpla_g": 61.6,
+    "centroid_assy": [
+      739.8903279236434,
+      0.04600293450454755,
+      46.65797170134216
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H4b_aft": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H4b_aft_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 805.0,
+    "x1": 920.0,
+    "step_volume_mm3": 66973.57314755817,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 19564,
+    "watertight": true,
+    "extents": [
+      139.125,
+      89.25,
+      114.99999990000003
+    ],
+    "valence": {
+      "2": 29346
+    },
+    "volume_cm3": 66.95,
+    "hyper_pla_g": 83.0,
+    "lwpla_g": 41.5,
+    "centroid_assy": [
+      860.839806079616,
+      0.08716588533661673,
+      61.7773990969987
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H5a_fin_socket": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H5a_fin_socket_PRINT_fwd-joint-down_centered_v4.stl",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "x0": 920.0,
+    "x1": 1090.0,
+    "step_volume_mm3": 80810.34773039036,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 21316,
+    "watertight": true,
+    "extents": [
+      119.46738052368164,
+      86.06400299072266,
+      169.9999998999997
+    ],
+    "valence": {
+      "2": 31974
+    },
+    "volume_cm3": 80.91,
+    "hyper_pla_g": 100.3,
+    "lwpla_g": 50.2,
+    "centroid_assy": [
+      999.5257361822156,
+      0.04045708138027044,
+      72.96903526144122
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "H5b_tailcone": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H5b_tailcone_PRINT_aft-cap-down_centered_v4.stl",
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "x0": 1090.0,
+    "x1": 1150.5,
+    "step_volume_mm3": 23766.335933299713,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 10862,
+    "watertight": true,
+    "extents": [
+      90.65999984741211,
+      59.52000045776367,
+      60.49999989999992
+    ],
+    "valence": {
+      "2": 16293
+    },
+    "volume_cm3": 23.71,
+    "hyper_pla_g": 29.4,
+    "lwpla_g": 14.7,
+    "centroid_assy": [
+      1115.9712752046053,
+      -0.017044168274959588,
+      84.71399175181146
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "LID_battery_hatch": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_LID_battery_hatch_PRINT_gasket-down_centered_v4.stl",
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "x0": null,
+    "x1": null,
+    "step_volume_mm3": 25501.84734410055,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 5174,
+    "watertight": true,
+    "extents": [
+      182.0,
+      66.0,
+      7.49737967981568
+    ],
+    "valence": {
+      "2": 7761
+    },
+    "volume_cm3": 25.48,
+    "hyper_pla_g": 31.6,
+    "lwpla_g": 15.8,
+    "centroid_assy": [
+      347.8871046794587,
+      4.01380458271967e-06,
+      122.67545469883727
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  },
+  "LID_servo_hatch": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_LID_servo_hatch_PRINT_gasket-down_centered_v4.stl",
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "x0": null,
+    "x1": null,
+    "step_volume_mm3": 5449.451806647514,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 2264,
+    "watertight": true,
+    "extents": [
+      70.0,
+      52.0,
+      5.0
+    ],
+    "valence": {
+      "2": 3396
+    },
+    "volume_cm3": 5.45,
+    "hyper_pla_g": 6.8,
+    "lwpla_g": 3.4,
+    "centroid_assy": [
+      729.8998834888814,
+      -2.3207281607520505e-08,
+      120.84933640910309
+    ],
+    "skin_mm": 1.2,
+    "sock_d": {
+      "P3": 3.4,
+      "P4": 4.4
+    },
+    "hyper": true
+  }
+}

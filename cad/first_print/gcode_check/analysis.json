@@ -1,0 +1,1062 @@
+{
+  "mesh_name": "hull_seg1_rear_down.stl",
+  "identity": {
+    "expected_oriented_extents_mm": [
+      126.56,
+      114.1,
+      160.0
+    ],
+    "stl_extents_mm": [
+      126.56,
+      114.1,
+      160.0
+    ],
+    "part_extrusion_bbox_xyxyzz": [
+      47.057,
+      173.044,
+      53.168,
+      166.828,
+      0.2,
+      160.0
+    ],
+    "part_span_mm": [
+      125.987,
+      113.66,
+      159.8
+    ],
+    "span_minus_expected_mm": [
+      -0.573,
+      -0.44,
+      0.0
+    ],
+    "cura_header_bounds_xyxyzz": [
+      35.797,
+      184.245,
+      41.97,
+      178.03,
+      0.2,
+      160
+    ],
+    "alignment": {
+      "err": "1.012989",
+      "mode": "rot180",
+      "tx": "197.03049",
+      "ty": "109.998",
+      "stl_in_gcode_bbox": [
+        "46.770493",
+        "173.33049",
+        "52.948",
+        "167.048"
+      ]
+    },
+    "is_hull_seg1_rear_down": true,
+    "notes": "Mesh comment is hull_seg1_rear_down.stl. XY spans match the oriented STL within a line-width; height tops out at 160 mm. Filament 89.6 g vs solid-mass estimate 94.06 g."
+  },
+  "types_seen": [
+    "FILL",
+    "SKIN",
+    "SKIRT",
+    "WALL-INNER",
+    "WALL-OUTER"
+  ],
+  "support_types_present": [],
+  "type_stats": {
+    "SKIRT": {
+      "moves": 650,
+      "dist_mm": 2259.33,
+      "filament_mm": 75.145,
+      "filament_g": 0.224,
+      "layers": [
+        0,
+        2
+      ],
+      "n_layers": 3,
+      "speed_median": 30.0,
+      "speed_p05": 30.0,
+      "speed_p95": 30.0,
+      "speed_max": 30.0,
+      "bbox": [
+        35.797,
+        184.245,
+        41.97,
+        178.03,
+        0.2,
+        0.6
+      ]
+    },
+    "WALL-INNER": {
+      "moves": 156853,
+      "dist_mm": 208502.91,
+      "filament_mm": 7632.296,
+      "filament_g": 22.764,
+      "layers": [
+        0,
+        799
+      ],
+      "n_layers": 710,
+      "speed_median": 118.34,
+      "speed_p05": 43.2,
+      "speed_p95": 166.2,
+      "speed_max": 247.93,
+      "bbox": [
+        47.618,
+        172.644,
+        53.568,
+        166.428,
+        0.2,
+        160.0
+      ]
+    },
+    "WALL-OUTER": {
+      "moves": 249911,
+      "dist_mm": 538797.19,
+      "filament_mm": 19910.506,
+      "filament_g": 59.384,
+      "layers": [
+        0,
+        799
+      ],
+      "n_layers": 800,
+      "speed_median": 80.0,
+      "speed_p05": 52.46,
+      "speed_p95": 80.0,
+      "speed_max": 141.59,
+      "bbox": [
+        47.057,
+        173.044,
+        53.168,
+        166.828,
+        0.2,
+        160.0
+      ]
+    },
+    "SKIN": {
+      "moves": 13628,
+      "dist_mm": 56258.96,
+      "filament_mm": 1883.576,
+      "filament_g": 5.618,
+      "layers": [
+        0,
+        799
+      ],
+      "n_layers": 125,
+      "speed_median": 90.0,
+      "speed_p05": 30.0,
+      "speed_p95": 90.0,
+      "speed_max": 110.43,
+      "bbox": [
+        48.121,
+        172.284,
+        53.928,
+        166.068,
+        0.2,
+        160.0
+      ]
+    },
+    "FILL": {
+      "moves": 2830,
+      "dist_mm": 18190.67,
+      "filament_mm": 528.614,
+      "filament_g": 1.577,
+      "layers": [
+        4,
+        795
+      ],
+      "n_layers": 50,
+      "speed_median": 180.0,
+      "speed_p05": 45.0,
+      "speed_p95": 180.0,
+      "speed_max": 180.0,
+      "bbox": [
+        49.31,
+        172.28,
+        53.808,
+        166.189,
+        1.0,
+        159.2
+      ]
+    }
+  },
+  "layer_height": {
+    "first_layer_z": 0.2,
+    "top_z": 160.0,
+    "n_layers": 800,
+    "dz_counts": {
+      "0.2": 799
+    }
+  },
+  "line_widths": {
+    "layer0": {
+      "layer_z": 0.2,
+      "layer_h": 0.2,
+      "SKIRT": {
+        "dist": 1358.6,
+        "dE": 45.1873,
+        "lw": 0.4,
+        "speed_med": 30.0
+      },
+      "WALL-OUTER": {
+        "dist": 1717.12,
+        "dE": 57.6198,
+        "lw": 0.404,
+        "speed_med": 30.0
+      },
+      "WALL-INNER": {
+        "dist": 1034.4,
+        "dE": 34.7038,
+        "lw": 0.403,
+        "speed_med": 30.0
+      },
+      "SKIN": {
+        "dist": 4185.95,
+        "dE": 139.2254,
+        "lw": 0.4,
+        "speed_med": 30.0
+      },
+      "FILL": {
+        "dist": 0,
+        "dE": 0,
+        "lw": null,
+        "speed_med": null
+      }
+    },
+    "mid_layer": {
+      "layer": 220,
+      "layer_z": 44.2,
+      "layer_h": 0.20000000000000284,
+      "SKIRT": {
+        "dist": 0,
+        "dE": 0,
+        "lw": null,
+        "speed_med": null
+      },
+      "WALL-OUTER": {
+        "dist": 1054.98,
+        "dE": 36.3267,
+        "lw": 0.414,
+        "speed_med": 80.0
+      },
+      "WALL-INNER": {
+        "dist": 528.38,
+        "dE": 19.6785,
+        "lw": 0.448,
+        "speed_med": 135.74666666666667
+      },
+      "SKIN": {
+        "dist": 27.18,
+        "dE": 0.999,
+        "lw": 0.442,
+        "speed_med": 78.43166666666666
+      },
+      "FILL": {
+        "dist": 10.33,
+        "dE": 0.3437,
+        "lw": 0.4,
+        "speed_med": 180.0
+      }
+    }
+  },
+  "walls": {
+    "layer0": {
+      "outer_segments": 701,
+      "inner_segments": 511,
+      "est_walls": 2,
+      "ray_y": 112.2825,
+      "n_clusters": 6,
+      "cluster_sizes": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "n_outer_cross": 10,
+      "n_inner_cross": 6
+    },
+    "mid": {
+      "layer": 220,
+      "outer_segments": 440,
+      "inner_segments": 391,
+      "est_walls": 3,
+      "ray_y": 109.80324999999999,
+      "n_clusters": 2,
+      "cluster_sizes": [
+        3,
+        3
+      ],
+      "n_outer_cross": 4,
+      "n_inner_cross": 2
+    },
+    "late": {
+      "layer": 700,
+      "outer_segments": 145,
+      "inner_segments": 0,
+      "est_walls": 2,
+      "ray_y": 110.5715,
+      "n_clusters": 2,
+      "cluster_sizes": [
+        2,
+        2
+      ],
+      "n_outer_cross": 4,
+      "n_inner_cross": 0
+    }
+  },
+  "infill": {
+    "first_fill_layer": 4,
+    "last_fill_layer": 795,
+    "bottom_solid_layers_before_fill": 4,
+    "top_solid_layers_after_last_fill": 4,
+    "spacing": {
+      "4": {
+        "n": 94,
+        "spacing_median_mm": 6.0,
+        "spacing_p10": 5.999,
+        "spacing_p90": 6.0,
+        "fill_line_width_mm": 0.4,
+        "est_density_pct": 6.7
+      },
+      "9": {
+        "n": 88,
+        "spacing_median_mm": 6.0,
+        "spacing_p10": 5.999,
+        "spacing_p90": 6.0,
+        "fill_line_width_mm": 0.4,
+        "est_density_pct": 6.7
+      }
+    }
+  },
+  "adhesion": {
+    "type_from_toolpath": "SKIRT (no BRIM type, no raft)",
+    "skirt_layers": [
+      0,
+      1,
+      2
+    ],
+    "skirt_rings_by_layer": {
+      "0": [
+        {
+          "n": 390,
+          "min": 10.371,
+          "max": 11.258,
+          "median": 10.794
+        }
+      ],
+      "1": [
+        {
+          "n": 130,
+          "min": 10.424,
+          "max": 10.566,
+          "median": 10.459
+        }
+      ],
+      "2": [
+        {
+          "n": 130,
+          "min": 10.469,
+          "max": 10.674,
+          "median": 10.528
+        }
+      ]
+    },
+    "layer0_skirt_to_outer_wall_gap": {
+      "min": 10.371,
+      "median": 10.794,
+      "p10": 10.391
+    },
+    "skirt_bbox_l0": [
+      35.797,
+      184.245,
+      41.97,
+      178.03
+    ],
+    "part_plus_skirt_bbox": [
+      35.797,
+      184.245,
+      41.97,
+      178.03
+    ],
+    "bed_margins_mm": {
+      "x_min": 35.8,
+      "x_max_to_220": 35.75,
+      "y_min": 41.97,
+      "y_max_to_220": 41.97,
+      "z_to_250": 90.0
+    }
+  },
+  "joint_cavities": [
+    {
+      "kind": "insert",
+      "stl": [
+        65.86,
+        35.45
+      ],
+      "gcode": [
+        "131.17",
+        "74.548"
+      ],
+      "r": 2.0,
+      "any_plastic_inside_0.85r_layers0_39": false,
+      "min_dist_to_plastic_mm": 10.95,
+      "expected_clear_radius": 2.0,
+      "layers_with_inside_hits": [],
+      "min_dist_by_layer_first_15": [
+        {
+          "layer": 0,
+          "z": 0.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.012
+        },
+        {
+          "layer": 1,
+          "z": 0.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.024
+        },
+        {
+          "layer": 2,
+          "z": 0.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.021
+        },
+        {
+          "layer": 3,
+          "z": 0.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.018
+        },
+        {
+          "layer": 4,
+          "z": 1.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.004
+        },
+        {
+          "layer": 5,
+          "z": 1.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.973
+        },
+        {
+          "layer": 6,
+          "z": 1.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.95
+        },
+        {
+          "layer": 7,
+          "z": 1.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.951
+        },
+        {
+          "layer": 8,
+          "z": 1.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.958
+        },
+        {
+          "layer": 9,
+          "z": 2.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.961
+        },
+        {
+          "layer": 10,
+          "z": 2.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.966
+        },
+        {
+          "layer": 11,
+          "z": 2.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.972
+        },
+        {
+          "layer": 12,
+          "z": 2.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.976
+        },
+        {
+          "layer": 13,
+          "z": 2.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.981
+        },
+        {
+          "layer": 14,
+          "z": 3.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 10.988
+        }
+      ]
+    },
+    {
+      "kind": "insert",
+      "stl": [
+        65.86,
+        -35.45
+      ],
+      "gcode": [
+        "131.17",
+        "145.448"
+      ],
+      "r": 2.0,
+      "any_plastic_inside_0.85r_layers0_39": false,
+      "min_dist_to_plastic_mm": 11.02,
+      "expected_clear_radius": 2.0,
+      "layers_with_inside_hits": [],
+      "min_dist_by_layer_first_15": [
+        {
+          "layer": 0,
+          "z": 0.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.02
+        },
+        {
+          "layer": 1,
+          "z": 0.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.028
+        },
+        {
+          "layer": 2,
+          "z": 0.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.037
+        },
+        {
+          "layer": 3,
+          "z": 0.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.042
+        },
+        {
+          "layer": 4,
+          "z": 1.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.051
+        },
+        {
+          "layer": 5,
+          "z": 1.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.052
+        },
+        {
+          "layer": 6,
+          "z": 1.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.039
+        },
+        {
+          "layer": 7,
+          "z": 1.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.031
+        },
+        {
+          "layer": 8,
+          "z": 1.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.041
+        },
+        {
+          "layer": 9,
+          "z": 2.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.058
+        },
+        {
+          "layer": 10,
+          "z": 2.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.069
+        },
+        {
+          "layer": 11,
+          "z": 2.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.083
+        },
+        {
+          "layer": 12,
+          "z": 2.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.085
+        },
+        {
+          "layer": 13,
+          "z": 2.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.086
+        },
+        {
+          "layer": 14,
+          "z": 3.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 11.09
+        }
+      ]
+    },
+    {
+      "kind": "insert",
+      "stl": [
+        123.6,
+        51.0
+      ],
+      "gcode": [
+        "73.43",
+        "58.998"
+      ],
+      "r": 2.0,
+      "any_plastic_inside_0.85r_layers0_39": false,
+      "min_dist_to_plastic_mm": 16.954,
+      "expected_clear_radius": 2.0,
+      "layers_with_inside_hits": [],
+      "min_dist_by_layer_first_15": [
+        {
+          "layer": 0,
+          "z": 0.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 16.954
+        },
+        {
+          "layer": 1,
+          "z": 0.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.011
+        },
+        {
+          "layer": 2,
+          "z": 0.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.066
+        },
+        {
+          "layer": 3,
+          "z": 0.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.123
+        },
+        {
+          "layer": 4,
+          "z": 1.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.181
+        },
+        {
+          "layer": 5,
+          "z": 1.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.24
+        },
+        {
+          "layer": 6,
+          "z": 1.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.296
+        },
+        {
+          "layer": 7,
+          "z": 1.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.353
+        },
+        {
+          "layer": 8,
+          "z": 1.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.409
+        },
+        {
+          "layer": 9,
+          "z": 2.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.464
+        },
+        {
+          "layer": 10,
+          "z": 2.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.52
+        },
+        {
+          "layer": 11,
+          "z": 2.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.575
+        },
+        {
+          "layer": 12,
+          "z": 2.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.631
+        },
+        {
+          "layer": 13,
+          "z": 2.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.686
+        },
+        {
+          "layer": 14,
+          "z": 3.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.743
+        }
+      ]
+    },
+    {
+      "kind": "insert",
+      "stl": [
+        123.6,
+        -51.0
+      ],
+      "gcode": [
+        "73.43",
+        "160.998"
+      ],
+      "r": 2.0,
+      "any_plastic_inside_0.85r_layers0_39": false,
+      "min_dist_to_plastic_mm": 16.954,
+      "expected_clear_radius": 2.0,
+      "layers_with_inside_hits": [],
+      "min_dist_by_layer_first_15": [
+        {
+          "layer": 0,
+          "z": 0.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 16.954
+        },
+        {
+          "layer": 1,
+          "z": 0.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.01
+        },
+        {
+          "layer": 2,
+          "z": 0.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.067
+        },
+        {
+          "layer": 3,
+          "z": 0.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.124
+        },
+        {
+          "layer": 4,
+          "z": 1.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.181
+        },
+        {
+          "layer": 5,
+          "z": 1.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.241
+        },
+        {
+          "layer": 6,
+          "z": 1.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.299
+        },
+        {
+          "layer": 7,
+          "z": 1.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.356
+        },
+        {
+          "layer": 8,
+          "z": 1.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.411
+        },
+        {
+          "layer": 9,
+          "z": 2.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.467
+        },
+        {
+          "layer": 10,
+          "z": 2.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.519
+        },
+        {
+          "layer": 11,
+          "z": 2.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.575
+        },
+        {
+          "layer": 12,
+          "z": 2.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.63
+        },
+        {
+          "layer": 13,
+          "z": 2.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.685
+        },
+        {
+          "layer": 14,
+          "z": 3.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 17.741
+        }
+      ]
+    },
+    {
+      "kind": "dowel",
+      "stl": [
+        146.76,
+        0.0
+      ],
+      "gcode": [
+        "50.27",
+        "109.998"
+      ],
+      "r": 2.2,
+      "any_plastic_inside_0.85r_layers0_39": true,
+      "min_dist_to_plastic_mm": 0.002,
+      "expected_clear_radius": 2.2,
+      "layers_with_inside_hits": [
+        15,
+        16,
+        17,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "min_dist_by_layer_first_15": [
+        {
+          "layer": 0,
+          "z": 0.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.165
+        },
+        {
+          "layer": 1,
+          "z": 0.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.127
+        },
+        {
+          "layer": 2,
+          "z": 0.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.166
+        },
+        {
+          "layer": 3,
+          "z": 0.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.127
+        },
+        {
+          "layer": 4,
+          "z": 1.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.94
+        },
+        {
+          "layer": 5,
+          "z": 1.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 1.082
+        },
+        {
+          "layer": 6,
+          "z": 1.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 1.223
+        },
+        {
+          "layer": 7,
+          "z": 1.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 1.355
+        },
+        {
+          "layer": 8,
+          "z": 1.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 1.267
+        },
+        {
+          "layer": 9,
+          "z": 2.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 1.126
+        },
+        {
+          "layer": 10,
+          "z": 2.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.985
+        },
+        {
+          "layer": 11,
+          "z": 2.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.843
+        },
+        {
+          "layer": 12,
+          "z": 2.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.702
+        },
+        {
+          "layer": 13,
+          "z": 2.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.56
+        },
+        {
+          "layer": 14,
+          "z": 3.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 0.419
+        }
+      ]
+    },
+    {
+      "kind": "dowel",
+      "stl": [
+        47.69,
+        19.4
+      ],
+      "gcode": [
+        "149.34",
+        "90.598"
+      ],
+      "r": 2.2,
+      "any_plastic_inside_0.85r_layers0_39": false,
+      "min_dist_to_plastic_mm": 5.57,
+      "expected_clear_radius": 2.2,
+      "layers_with_inside_hits": [],
+      "min_dist_by_layer_first_15": [
+        {
+          "layer": 0,
+          "z": 0.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.194
+        },
+        {
+          "layer": 1,
+          "z": 0.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.18
+        },
+        {
+          "layer": 2,
+          "z": 0.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.166
+        },
+        {
+          "layer": 3,
+          "z": 0.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.148
+        },
+        {
+          "layer": 4,
+          "z": 1.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.245
+        },
+        {
+          "layer": 5,
+          "z": 1.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.229
+        },
+        {
+          "layer": 6,
+          "z": 1.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.214
+        },
+        {
+          "layer": 7,
+          "z": 1.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.197
+        },
+        {
+          "layer": 8,
+          "z": 1.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.182
+        },
+        {
+          "layer": 9,
+          "z": 2.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.166
+        },
+        {
+          "layer": 10,
+          "z": 2.2,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.151
+        },
+        {
+          "layer": 11,
+          "z": 2.4,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.135
+        },
+        {
+          "layer": 12,
+          "z": 2.6,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.122
+        },
+        {
+          "layer": 13,
+          "z": 2.8,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.104
+        },
+        {
+          "layer": 14,
+          "z": 3.0,
+          "hits_inside_0.85r": 0,
+          "min_dist": 6.09
+        }
+      ]
+    }
+  ],
+  "filament_g_by_this_script": 89.566,
+  "filament_mm_by_this_script": 30030.14
+}

@@ -1,0 +1,68 @@
+{
+  "H3a_wing_stub": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H3a_wing_stub_PRINT_fwd-joint-down_centered_v5.stl",
+    "up": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "x0": 456.0,
+    "x1": 573.0,
+    "step_volume_mm3": 94700.88889326602,
+    "step_valid": true,
+    "n_solids": 1,
+    "watertight": true,
+    "extents": [
+      139.68846130371094,
+      99.25,
+      116.99999989999998
+    ],
+    "zmin": 1.0000002248489182e-07,
+    "center_xy": [
+      0.0,
+      0.0
+    ],
+    "volume_cm3": 94.74,
+    "hyper_g": 117.5,
+    "lw_g": 58.7,
+    "centroid_assy": [
+      516.9738087866685,
+      0.060306445683858734,
+      47.13837806529451
+    ],
+    "info": {}
+  },
+  "H4b_aft": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H4b_aft_PRINT_fwd-joint-down_centered_v5.stl",
+    "up": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "x0": 805.0,
+    "x1": 920.0,
+    "step_volume_mm3": 69431.9634202155,
+    "step_valid": true,
+    "n_solids": 1,
+    "watertight": true,
+    "extents": [
+      139.125,
+      89.25,
+      114.99999990000003
+    ],
+    "zmin": 9.999996564147295e-08,
+    "center_xy": [
+      0.0,
+      0.0
+    ],
+    "volume_cm3": 69.39,
+    "hyper_g": 86.0,
+    "lw_g": 43.0,
+    "centroid_assy": [
+      861.2954661508335,
+      0.08301041519484574,
+      60.41372101407002
+    ],
+    "info": {}
+  }
+}

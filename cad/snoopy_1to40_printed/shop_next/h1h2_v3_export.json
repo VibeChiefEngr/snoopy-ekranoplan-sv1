@@ -1,0 +1,198 @@
+{
+  "H1a_bow": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1a_bow_PRINT_nose-up_centered_v3.stl",
+    "title": "H1a bow  x0\u201380  nose up, joint at x=80 on the bed",
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "step_volume_mm3": 18049.406310798473,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 15716,
+    "verts": 7856,
+    "watertight": true,
+    "stl_volume_mm3": 18065.347924589005,
+    "extents": [
+      63.96052551269531,
+      71.07894897460938,
+      79.99999989999995
+    ],
+    "bbox": [
+      [
+        -31.980262756347656,
+        -35.53947448730469,
+        1.0000005090660125e-07
+      ],
+      [
+        31.980262756347656,
+        35.53947448730469,
+        80.0
+      ]
+    ],
+    "valence": {
+      "2": 23574
+    },
+    "volume_cm3": 18.07,
+    "hyper_pla_g": 22.4,
+    "lwpla_g": 11.2,
+    "centroid_print": [
+      5.382035754245187,
+      -0.016920463168329444,
+      27.49390181236548
+    ],
+    "centroid_assy": [
+      52.522314776154985,
+      -0.01587517065900399,
+      71.88830914335634
+    ]
+  },
+  "H1b_edf_camera": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1b_edf_PRINT_fwd-joint-down_centered_v3.stl",
+    "title": "H1b EDF/camera  x80\u2013240  fwd joint (H1a mate) on the bed",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "step_volume_mm3": 109967.4516965789,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 84988,
+    "verts": 42458,
+    "watertight": true,
+    "stl_volume_mm3": 110026.45158824018,
+    "extents": [
+      152.47103881835938,
+      106.37789916992188,
+      159.99999989999995
+    ],
+    "bbox": [
+      [
+        -76.23553466796875,
+        -53.18894958496094,
+        1.0000005090660125e-07
+      ],
+      [
+        76.23550415039062,
+        53.18894958496094,
+        160.0
+      ]
+    ],
+    "valence": {
+      "2": 127482
+    },
+    "volume_cm3": 110.03,
+    "hyper_pla_g": 136.4,
+    "lwpla_g": 68.2,
+    "centroid_print": [
+      -17.397477533843837,
+      0.03741063612023046,
+      84.97970789069345
+    ],
+    "centroid_assy": [
+      164.9741394039016,
+      0.02978267850161338,
+      78.4198962980332
+    ]
+  },
+  "H2_battery_avionics_bay": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H2_battery_PRINT_fwd-joint-down_centered_v3.stl",
+    "title": "H2 battery bay  x240\u2013456  fwd joint (H1 mate) on the bed, chevron hatch",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "step_volume_mm3": 105610.43559052375,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 17868,
+    "verts": 8928,
+    "watertight": true,
+    "stl_volume_mm3": 105802.39978595334,
+    "extents": [
+      139.86468505859375,
+      89.25,
+      215.99999989999995
+    ],
+    "bbox": [
+      [
+        -69.9322738647461,
+        -44.625,
+        1.0000005090660125e-07
+      ],
+      [
+        69.93241119384766,
+        44.625,
+        216.0
+      ]
+    ],
+    "valence": {
+      "2": 26802
+    },
+    "volume_cm3": 105.8,
+    "hyper_pla_g": 131.2,
+    "lwpla_g": 65.6,
+    "centroid_print": [
+      -2.165879658119473,
+      0.06107179008970777,
+      108.22499096477758
+    ],
+    "centroid_assy": [
+      348.1259772713782,
+      0.03981322806631063,
+      59.575439725714254
+    ]
+  },
+  "LID_battery_hatch": {
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_LID_battery_hatch_PRINT_outer-down_centered_ver2.stl",
+    "title": "H2 battery lid  chevron outline, outer skin on the bed",
+    "up": [
+      0,
+      0,
+      -1
+    ],
+    "step_volume_mm3": 12506.870795181028,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 2932,
+    "verts": 1464,
+    "watertight": true,
+    "stl_volume_mm3": 12518.253952625295,
+    "extents": [
+      181.5,
+      65.5,
+      7.4980027795318165
+    ],
+    "bbox": [
+      [
+        -90.75,
+        -32.75,
+        7.461304630851373e-05
+      ],
+      [
+        90.75,
+        32.75,
+        7.498077392578125
+      ]
+    ],
+    "valence": {
+      "2": 4398
+    },
+    "volume_cm3": 12.52,
+    "hyper_pla_g": 15.5,
+    "lwpla_g": 7.8,
+    "centroid_print": [
+      -1.642879799602871,
+      1.7822277380982113e-08,
+      2.8201227062657375
+    ],
+    "centroid_assy": [
+      347.3112348747089,
+      -7.083649951388465e-05,
+      124.68960856461942
+    ]
+  }
+}

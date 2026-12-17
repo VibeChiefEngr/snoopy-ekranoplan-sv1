@@ -1,0 +1,25 @@
+trim+eigen done for lw_design
+trim+eigen done for v4
+trim+eigen done for optB
+trim+eigen done for v4_optB
+v4 V= 9.0 h/c=0.10: alpha= 8.15 de= -1.13 T=0.89N CL=1.21 CLt=+0.18 L/D=17.0 clr= -4.9 mm (keel@x=857) hull_in_water | SP wn=8.6 z=0.52 slow=0.172+3.49i real=[-0.804] maxRe=+0.172
+v4 V= 9.0 h/c=0.15: alpha= 8.84 de= -1.92 T=0.98N CL=1.21 CLt=+0.18 L/D=15.4 clr= +6.2 mm (keel@x=857)  | SP wn=8.6 z=0.52 slow=-0.119+3.35i real=[-0.598] maxRe=-0.119
+v4 V= 9.0 h/c=0.20: alpha= 9.44 de= -2.47 T=1.05N CL=1.20 CLt=+0.18 L/D=14.4 clr=+17.4 mm (keel@x=857)  | SP wn=8.4 z=0.54 slow=-0.185+2.82i real=[-0.673] maxRe=-0.185
+v4 V= 9.0 h/c=0.30: alpha=10.29 de= -3.02 T=1.16N CL=1.20 CLt=+0.18 L/D=13.0 clr=+40.4 mm (keel@x=857)  | SP wn=7.9 z=0.57 slow=-0.025+1.75i real=[-1.297] maxRe=-0.025
+v4 V= 9.0 h/c=0.50: alpha=11.23 de= -3.15 T=1.31N CL=1.20 CLt=+0.18 L/D=11.5 clr=+85.4 mm (keel@x=1032)  | SP wn=7.0 z=0.63 slow=0.522+0.81i real=[-2.845] maxRe=+0.522
+v4 V=10.0 h/c=0.10: alpha= 4.08 de= +4.19 T=0.94N CL=0.98 CLt=+0.10 L/D=15.9 clr= +1.6 mm (keel@x=857)  | SP wn=10.6 z=0.56 slow=0.241+6.21i real=[-0.214] maxRe=+0.241
+v4 V=10.0 h/c=0.15: alpha= 5.15 de= +2.70 T=1.01N CL=0.98 CLt=+0.11 L/D=14.9 clr=+12.0 mm (keel@x=857)  | SP wn=10.2 z=0.57 slow=0.023+5.31i real=[-0.226] maxRe=+0.023
+v4 V=10.0 h/c=0.20: alpha= 5.93 de= +1.76 T=1.07N CL=0.98 CLt=+0.11 L/D=14.1 clr=+22.9 mm (keel@x=857)  | SP wn=9.7 z=0.59 slow=-0.080+4.51i real=[-0.253] maxRe=-0.080
+v4 V=10.0 h/c=0.30: alpha= 6.95 de= +0.73 T=1.16N CL=0.98 CLt=+0.12 L/D=13.0 clr=+45.6 mm (keel@x=857)  | SP wn=9.0 z=0.62 slow=-0.209+3.24i real=[-0.341] maxRe=-0.209
+v4 V=10.0 h/c=0.50: alpha= 8.01 de= +0.06 T=1.28N CL=0.98 CLt=+0.12 L/D=11.7 clr=+92.6 mm (keel@x=857)  | SP wn=8.1 z=0.67 slow=-0.077+1.42i real=[-1.024] maxRe=-0.077
+v4 V=11.0 h/c=0.10: alpha= 1.67 de= +7.32 T=1.03N CL=0.81 CLt=+0.05 L/D=14.6 clr= +2.4 mm (float)  | SP wn=12.7 z=0.58 slow=0.388+7.86i real=[-0.172] maxRe=+0.388
+v4 V=11.0 h/c=0.15: alpha= 2.86 de= +5.54 T=1.09N CL=0.81 CLt=+0.06 L/D=13.8 clr=+14.5 mm (float)  | SP wn=11.7 z=0.60 slow=0.229+6.50i real=[-0.187] maxRe=+0.229
+v4 V=11.0 h/c=0.20: alpha= 3.66 de= +4.46 T=1.13N CL=0.81 CLt=+0.07 L/D=13.2 clr=+26.6 mm (keel@x=857)  | SP wn=11.1 z=0.62 slow=0.122+5.50i real=[-0.203] maxRe=+0.122
+v4 V=11.0 h/c=0.30: alpha= 4.69 de= +3.26 T=1.21N CL=0.81 CLt=+0.07 L/D=12.4 clr=+49.2 mm (keel@x=857)  | SP wn=10.2 z=0.65 slow=-0.053+4.07i real=[-0.241] maxRe=-0.053
+v4 V=11.0 h/c=0.50: alpha= 5.76 de= +2.35 T=1.31N CL=0.81 CLt=+0.08 L/D=11.4 clr=+96.1 mm (keel@x=857)  | SP wn=9.2 z=0.69 slow=-0.201+2.23i real=[-0.398] maxRe=-0.201
+v4 V=12.0 h/c=0.10: alpha= 0.18 de= +9.20 T=1.15N CL=0.69 CLt=+0.02 L/D=13.1 clr= +2.5 mm (float)  | SP wn=14.8 z=0.60 slow=0.569+9.14i real=[-0.182] maxRe=+0.569
+v4 V=12.0 h/c=0.15: alpha= 1.34 de= +7.36 T=1.19N CL=0.68 CLt=+0.03 L/D=12.6 clr=+14.6 mm (float)  | SP wn=13.2 z=0.63 slow=0.416+7.40i real=[-0.194] maxRe=+0.416
+v4 V=12.0 h/c=0.20: alpha= 2.12 de= +6.26 T=1.24N CL=0.68 CLt=+0.03 L/D=12.1 clr=+26.7 mm (float)  | SP wn=12.3 z=0.65 slow=0.294+6.23i real=[-0.205] maxRe=+0.294
+v4 V=12.0 h/c=0.30: alpha= 3.10 de= +5.02 T=1.30N CL=0.68 CLt=+0.04 L/D=11.5 clr=+51.0 mm (float)  | SP wn=11.3 z=0.67 slow=0.083+4.64i real=[-0.228] maxRe=+0.083
+v4 V=12.0 h/c=0.50: alpha= 4.12 de= +4.03 T=1.39N CL=0.68 CLt=+0.05 L/D=10.8 clr=+98.8 mm (keel@x=857)  | SP wn=10.2 z=0.70 slow=-0.134+2.72i real=[-0.299] maxRe=-0.134
+done trim

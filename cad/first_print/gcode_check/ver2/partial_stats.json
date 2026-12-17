@@ -1,0 +1,41 @@
+{
+  "types_seen": [
+    "FILL",
+    "SKIN",
+    "SKIRT",
+    "WALL-INNER",
+    "WALL-OUTER"
+  ],
+  "part_bbox": [
+    47.057,
+    173.044,
+    53.168,
+    166.828,
+    0.2,
+    160.0
+  ],
+  "part_span": [
+    125.987,
+    113.66,
+    159.8
+  ],
+  "adhesion_gap_L0": {
+    "n": 694,
+    "min": 0.397,
+    "p10": 1.193,
+    "median": 4.388,
+    "p90": 7.528,
+    "max": 8.097
+  },
+  "brim_rings": [
+    {
+      "n": 694,
+      "min": 0.397,
+      "max": 8.097,
+      "median": 4.386
+    }
+  ],
+  "skirt_only_layer0": true,
+  "first_fill": 4,
+  "last_fill": 795
+}

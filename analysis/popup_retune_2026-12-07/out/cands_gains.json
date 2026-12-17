@@ -1,0 +1,118 @@
+{
+ "it7": {
+  "G": {
+   "K_TH": 3.0,
+   "K_H": 1.5,
+   "K_GAM": 4.0,
+   "K_GAM_GE": 1.5,
+   "I_GAM": 0.5,
+   "SINK": 0.6,
+   "K_V": 10.0,
+   "I_V": 4.0,
+   "PTCH_RATE_FF": 0.7,
+   "PTCH_RATE_P": 0.2,
+   "PTCH_RATE_I": 0.1,
+   "PTCH_RATE_D": 0.003
+  }
+ },
+ "A": {
+  "G": {
+   "K_TH": 4.869,
+   "K_H": 2.095,
+   "K_GAM": 1.655,
+   "K_GAM_GE": 2.94,
+   "I_GAM": 0.226,
+   "SINK": 0.422,
+   "K_V": 22.279,
+   "I_V": 1.265,
+   "PTCH_RATE_FF": 1.2,
+   "PTCH_RATE_P": 0.508,
+   "PTCH_RATE_I": 0.0281,
+   "PTCH_RATE_D": 0.0008
+  },
+  "src": "s2r7_42"
+ },
+ "B": {
+  "G": {
+   "K_TH": 5.063,
+   "K_H": 1.251,
+   "K_GAM": 1.088,
+   "K_GAM_GE": 3.503,
+   "I_GAM": 1.472,
+   "SINK": 0.782,
+   "K_V": 20.425,
+   "I_V": 2.28,
+   "PTCH_RATE_FF": 1.2,
+   "PTCH_RATE_P": 0.6,
+   "PTCH_RATE_I": 0.0564,
+   "PTCH_RATE_D": 0.0018
+  },
+  "src": "s2r7_41"
+ },
+ "C": {
+  "G": {
+   "K_TH": 5.041,
+   "K_H": 2.034,
+   "K_GAM": 1.124,
+   "K_GAM_GE": 4.0,
+   "I_GAM": 0.444,
+   "SINK": 0.97,
+   "K_V": 24.392,
+   "I_V": 2.147,
+   "PTCH_RATE_FF": 1.103,
+   "PTCH_RATE_P": 0.554,
+   "PTCH_RATE_I": 0.0347,
+   "PTCH_RATE_D": 0.0038
+  },
+  "src": "s2r7_6"
+ },
+ "it7_qfix": {
+  "G": {
+   "K_TH": 3.0,
+   "K_H": 1.5,
+   "K_GAM": 4.0,
+   "K_GAM_GE": 1.5,
+   "I_GAM": 0.5,
+   "SINK": 0.6,
+   "K_V": 10.0,
+   "I_V": 4.0,
+   "PTCH_RATE_FF": 0.7,
+   "PTCH_RATE_P": 0.2,
+   "PTCH_RATE_I": 0.1,
+   "PTCH_RATE_D": 0.003
+  },
+  "qfix": true
+ },
+ "dyad": {
+  "G": {
+   "K_TH": 1.358,
+   "K_H": 1.875,
+   "K_GAM": 4.0,
+   "K_GAM_GE": 2.0,
+   "I_GAM": 0.5,
+   "SINK": 0.6,
+   "K_V": 20,
+   "I_V": 20,
+   "PTCH_RATE_FF": 1.069,
+   "PTCH_RATE_P": 0.4967,
+   "PTCH_RATE_I": 1.595,
+   "PTCH_RATE_D": 0.0058
+  }
+ },
+ "julia": {
+  "G": {
+   "K_TH": 3.8806,
+   "K_H": 0.53032,
+   "K_GAM": 4.0,
+   "K_GAM_GE": 2.0,
+   "I_GAM": 0.5,
+   "SINK": 0.6,
+   "K_V": 20,
+   "I_V": 10,
+   "PTCH_RATE_FF": 0.45381,
+   "PTCH_RATE_P": 0.48875,
+   "PTCH_RATE_I": 1.9458,
+   "PTCH_RATE_D": 0.0046037
+  }
+ }
+}

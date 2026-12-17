@@ -1,0 +1,6 @@
+scenario,t63_s_old,overshoot_deg_old,peak_rate_dps_old,peak_cmd_pct_old,gap_at_peak_mm_old,final_err_deg_old,t63_s_new,overshoot_deg_new,peak_rate_dps_new,peak_cmd_pct_new,gap_at_peak_mm_new,final_err_deg_new
+lazy 2.6 deg @85 mm,6.79,-0.86,3.67,4.39,47.04,-0.86,6.46,-0.83,4.2,3.95,46.77,-0.83
+5 deg @140 mm,3.26,-1.0,7.79,5.74,81.02,-1.0,2.26,-0.8,9.45,5.63,79.11,-0.8
+10 deg @180 mm,2.24,-1.61,16.05,11.25,80.36,-1.61,0.54,-1.25,19.62,11.4,76.97,-1.25
+20 deg @270 mm,0.57,-1.69,34.56,22.5,80.47,-1.69,0.48,-1.1,42.39,22.88,75.3,-1.1
+45 deg pop-up @800 mm,0.72,-0.22,50.76,27.33,402.1,-0.22,0.68,0.98,59.11,27.7,394.23,0.23

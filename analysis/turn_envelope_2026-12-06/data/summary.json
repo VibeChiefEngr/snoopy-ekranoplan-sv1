@@ -1,0 +1,97 @@
+{
+ "level12_GE_hc0.2": {
+  "h_mm": 48.6,
+  "CL": 0.793,
+  "alpha_deg": 3.37,
+  "D_N": 1.325,
+  "LD": 13.1
+ },
+ "level12_GE_hc0.3": {
+  "h_mm": 72.9,
+  "CL": 0.793,
+  "alpha_deg": 3.89,
+  "D_N": 1.453,
+  "LD": 12.0
+ },
+ "level12_GE_hc0.5": {
+  "h_mm": 121.5,
+  "CL": 0.793,
+  "alpha_deg": 4.56,
+  "D_N": 1.586,
+  "LD": 11.0
+ },
+ "level12_free": {
+  "h_mm": null,
+  "CL": 0.793,
+  "alpha_deg": 6.2,
+  "D_N": 2.086,
+  "LD": 8.4
+ },
+ "stall": {
+  "Vs_free_CL1_2": 9.76,
+  "Vs_free_CL1_0": 10.69,
+  "Vs_GE_hc0_3_CL1_2": 8.55
+ },
+ "climb_free": {
+  "best_ROC_contra": 3.36,
+  "at_V": 13.1,
+  "best_ROC_all": 4.44,
+  "Vmax_level_contra": ">22",
+  "climb_angle_12ms_deg": 15.8
+ },
+ "pitch": {
+  "Cm_de_per_rad": -1.76,
+  "dCm_leaving_GE_fixed_alpha": 0.072,
+  "elev_deg_fixed_alpha": 2.4,
+  "dCm_leaving_GE_same_CL": 0.006,
+  "elev_deg_same_CL": 0.21,
+  "static_margin_free": 0.38,
+  "static_margin_GE03": 0.46,
+  "elev_deg_per_g_at_14ms": 7.2
+ },
+ "seagull_30": {
+  "peak_h_m": 0.55,
+  "min_V": 11.37,
+  "max_V": 14.31,
+  "peak_bank": 30.0,
+  "peak_n": 1.15,
+  "max_CLalpha_over_CLmax": 0.59,
+  "min_tip_clear_mm": 40.0,
+  "lateral_offset_m": 72.5,
+  "forward_reach_m": 60.4,
+  "t_rollout_start_s": 8.7,
+  "heading_final": 179.9,
+  "min_h_after_mm": 72,
+  "t_back_in_GE_s": 11.7
+ },
+ "seagull_45": {
+  "peak_h_m": 0.8,
+  "min_V": 11.59,
+  "max_V": 14.31,
+  "peak_bank": 45.0,
+  "peak_n": 1.41,
+  "max_CLalpha_over_CLmax": 0.65,
+  "min_tip_clear_mm": 40.0,
+  "lateral_offset_m": 43.1,
+  "forward_reach_m": 46.6,
+  "t_rollout_start_s": 5.4,
+  "heading_final": 179.0,
+  "min_h_after_mm": 71,
+  "t_back_in_GE_s": 8.6
+ },
+ "seagull_60": {
+  "peak_h_m": 0.83,
+  "min_V": 11.75,
+  "max_V": 14.31,
+  "peak_bank": 60.0,
+  "peak_n": 1.9,
+  "max_CLalpha_over_CLmax": 0.85,
+  "min_tip_clear_mm": 30.0,
+  "lateral_offset_m": 34.5,
+  "forward_reach_m": 40.0,
+  "t_rollout_start_s": 3.9,
+  "heading_final": 175.1,
+  "min_h_after_mm": 71,
+  "t_back_in_GE_s": 7.4
+ }
+}

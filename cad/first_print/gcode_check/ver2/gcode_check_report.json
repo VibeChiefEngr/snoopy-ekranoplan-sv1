@@ -1,0 +1,164 @@
+{
+ "file": "56d304c20a95f7f0bd2dace7fd0e379047c569104deb952a833c883e532e05fe.gcode",
+ "slicer": "Cura",
+ "flavor": "Marlin",
+ "lines": 527090,
+ "first_layer": {
+  "outlet_c": 220.0,
+  "bed_c": 60.0,
+  "fan_pct": 0,
+  "z": 0.28
+ },
+ "temp_commands": {
+  "outlet": [
+   [
+    "M104",
+    150.0,
+    15
+   ],
+   [
+    "M104",
+    220.0,
+    18
+   ],
+   [
+    "M109",
+    220.0,
+    19
+   ],
+   [
+    "M104",
+    220.0,
+    3874
+   ],
+   [
+    "M104",
+    0.0,
+    527075
+   ],
+   [
+    "M104",
+    0.0,
+    527080
+   ]
+  ],
+  "bed": [
+   [
+    "M140",
+    60.0,
+    14
+   ],
+   [
+    "M190",
+    60.0,
+    16
+   ],
+   [
+    "M140",
+    0.0,
+    527065
+   ],
+   [
+    "M140",
+    0.0,
+    527076
+   ]
+  ]
+ },
+ "per_layer_changes": [
+  {
+   "layer": 0,
+   "outlet": 220.0,
+   "bed": 60.0,
+   "fan_pct": 0.0
+  },
+  {
+   "layer": 1,
+   "outlet": 220.0,
+   "bed": 60.0,
+   "fan_pct": 33.0
+  },
+  {
+   "layer": 2,
+   "outlet": 220.0,
+   "bed": 60.0,
+   "fan_pct": 67.0
+  },
+  {
+   "layer": 3,
+   "outlet": 220.0,
+   "bed": 60.0,
+   "fan_pct": 100.0
+  }
+ ],
+ "layers": 800,
+ "max_fan_pct": 100.0,
+ "first_fan_layer": 1,
+ "retraction": {
+  "count": 9055,
+  "length_mm": 0.8,
+  "speed_mm_s": 40.0,
+  "firmware_retract_G10": 0
+ },
+ "z_hop": {
+  "count": 800,
+  "height_mm": 0.2,
+  "note": null
+ },
+ "speeds": {
+  "print_median_mm_s": 80.0,
+  "print_max_mm_s": 247.9,
+  "first_layer_median_mm_s": 30.0,
+  "travel_max_mm_s": 250.0
+ },
+ "shutdown": {
+  "outlet_off": true,
+  "bed_off": true,
+  "fan_off": true,
+  "motors_off": true,
+  "final": {
+   "outlet": 0.0,
+   "bed": 0.0,
+   "fan": 0.0
+  }
+ },
+ "bounds": {
+  "extrusion_xyxyzz": [
+   10.1,
+   181.0,
+   20.0,
+   200.0,
+   0.2,
+   160.0
+  ],
+  "all_moves_xyxyzz": [
+   0.0,
+   181.0,
+   0.0,
+   220.0,
+   0.2,
+   170.2
+  ]
+ },
+ "estimates": {
+  "slicer_time_s": 26091.0,
+  "own_kinematic_time_s": 13758,
+  "slicer_filament_mm": 30229.9,
+  "net_extruded_mm": 30255.1,
+  "filament_g": 90.24,
+  "print_path_m": 830.37,
+  "layers": 800
+ },
+ "ranges": {
+  "outlet": [
+   190,
+   230
+  ],
+  "bed": [
+   25,
+   70
+  ]
+ },
+ "findings": [],
+ "result": "PASS"
+}

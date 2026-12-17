@@ -1,0 +1,152 @@
+{
+ "name": "outlet_L",
+ "units": "mm",
+ "bed_mm": [
+  220.0,
+  220.0,
+  250.0
+ ],
+ "bbox_extents_mm": [
+  60.46,
+  61.0,
+  63.47
+ ],
+ "bed_fit_mode": "fits as modelled",
+ "checks": {
+  "step_valid": true,
+  "single_solid": true,
+  "stl_watertight": true,
+  "stl_winding_consistent": true,
+  "stl_matches_step_volume": true,
+  "bed_fit": true
+ },
+ "step_volume_mm3": 9784.1,
+ "stl_volume_mm3": 9783.3,
+ "volume_diff_pct": 0.008,
+ "triangles": 7024,
+ "mass_filament": {
+  "solid_mm3": 9783.3,
+  "solid_cm3": 9.783,
+  "solid_mass_g": 12.13,
+  "est_printed_mm3": 9783.3,
+  "est_printed_mass_g": 12.13,
+  "est_filament_length_m": 4.07,
+  "solid_filament_length_m": 4.07,
+  "assumptions": {
+   "density_g_cc": 1.24,
+   "filament_d_mm": 1.75,
+   "infill": 0.2,
+   "wall_mm": 1.2,
+   "note": "estimate: shell = surface*wall, remainder at infill; add 5-10 % for purge/supports"
+  }
+ },
+ "orientation_suggestions": [
+  {
+   "down_normal": [
+    0.94,
+    -0.0,
+    -0.342
+   ],
+   "rotation": [
+    [
+     0.34190359677664744,
+     0.0,
+     0.9397350320761654
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -0.9397350320761653,
+     0.0,
+     0.34190359677664744
+    ]
+   ],
+   "contact_area_mm2": 195.2,
+   "overhang_area_mm2": 39.1,
+   "overhang_pct": 0.3,
+   "height_mm": 56.0,
+   "footprint_mm": [
+    47.91,
+    61.0
+   ],
+   "z_rotation_deg": 0.0,
+   "fits": true
+  },
+  {
+   "down_normal": [
+    -0.94,
+    -0.0,
+    0.342
+   ],
+   "rotation": [
+    [
+     -0.34190359677664744,
+     0.0,
+     -0.9397350320761654
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.9397350320761653,
+     0.0,
+     -0.34190359677664744
+    ]
+   ],
+   "contact_area_mm2": 106.8,
+   "overhang_area_mm2": 158.3,
+   "overhang_pct": 1.1,
+   "height_mm": 56.0,
+   "footprint_mm": [
+    47.91,
+    61.0
+   ],
+   "z_rotation_deg": 0.0,
+   "fits": true
+  },
+  {
+   "down_normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "rotation": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "contact_area_mm2": 0.0,
+   "overhang_area_mm2": 232.4,
+   "overhang_pct": 1.6,
+   "height_mm": 60.46,
+   "footprint_mm": [
+    63.47,
+    61.0
+   ],
+   "z_rotation_deg": 0.0,
+   "fits": true
+  }
+ ],
+ "notes": [
+  "STL repair: repaired"
+ ],
+ "best_orientation_summary": "lay the face with outward normal [0.94, -0.0, -0.342] on the bed: height 56.0 mm, contact 195.2 mm2, overhangs>45deg 39.1 mm2 (0.3 % of surface), footprint 47.91x61.0 mm (turned 0.0 deg about Z), fits=True",
+ "render": "pyvista"
+}

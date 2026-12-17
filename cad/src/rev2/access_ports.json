@@ -1,0 +1,486 @@
+{
+ "1": {
+  "x": 160.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 178.5,
+    "dir": [
+     0.7093,
+     -0.7049
+    ],
+    "skin_dist": 8.48,
+    "hits": [],
+    "screw": [
+     35.45,
+     65.86
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 178.5,
+    "dir": [
+     -0.7093,
+     -0.7049
+    ],
+    "skin_dist": 8.48,
+    "hits": [],
+    "screw": [
+     -35.45,
+     65.86
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 178.5,
+    "dir": [
+     0.9969,
+     0.0785
+    ],
+    "skin_dist": 6.77,
+    "hits": [],
+    "screw": [
+     51.0,
+     123.6
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 178.5,
+    "dir": [
+     -0.9969,
+     0.0785
+    ],
+    "skin_dist": 6.77,
+    "hits": [],
+    "screw": [
+     -51.0,
+     123.6
+    ],
+    "mode": "port"
+   }
+  ],
+  "rev": true
+ },
+ "2": {
+  "x": 380.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 361.5,
+    "dir": [
+     0.6791,
+     -0.7341
+    ],
+    "skin_dist": 2.03,
+    "hits": [],
+    "screw": [
+     53.65,
+     43.67
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 361.5,
+    "dir": [
+     -0.6791,
+     -0.7341
+    ],
+    "skin_dist": 2.03,
+    "hits": [],
+    "screw": [
+     -53.65,
+     43.67
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 361.5,
+    "dir": [
+     0.2334,
+     0.9724
+    ],
+    "skin_dist": 3.21,
+    "hits": [],
+    "screw": [
+     33.05,
+     164.77
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 361.5,
+    "dir": [
+     -0.2334,
+     0.9724
+    ],
+    "skin_dist": 3.21,
+    "hits": [],
+    "screw": [
+     -33.05,
+     164.77
+    ],
+    "mode": "port"
+   }
+  ]
+ },
+ "3": {
+  "x": 600.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 581.5,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     56.0,
+     56.38
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 581.5,
+    "dir": [
+     -1.0,
+     -0.0
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     -56.0,
+     56.38
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 581.5,
+    "dir": [
+     0.2334,
+     0.9724
+    ],
+    "skin_dist": 3.71,
+    "hits": [],
+    "screw": [
+     33.05,
+     160.44
+    ],
+    "mode": "hatch"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 581.5,
+    "dir": [
+     -0.2334,
+     0.9724
+    ],
+    "skin_dist": 3.71,
+    "hits": [],
+    "screw": [
+     -33.05,
+     160.44
+    ],
+    "mode": "hatch"
+   }
+  ]
+ },
+ "4": {
+  "x": 814.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 795.5,
+    "dir": [
+     1.0,
+     -0.0
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     56.0,
+     52.29
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 795.5,
+    "dir": [
+     -1.0,
+     -0.0
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     -56.0,
+     52.29
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 795.5,
+    "dir": [
+     0.3827,
+     0.9239
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     35.86,
+     158.27
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 795.5,
+    "dir": [
+     -0.3827,
+     0.9239
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     -35.86,
+     158.27
+    ],
+    "mode": "port"
+   }
+  ]
+ },
+ "5": {
+  "x": 1000.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 981.5,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     56.0,
+     49.28
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 981.5,
+    "dir": [
+     -1.0,
+     -0.0
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     -56.0,
+     49.28
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 981.5,
+    "dir": [
+     0.3827,
+     0.9239
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     35.86,
+     158.27
+    ],
+    "mode": "hatch"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 981.5,
+    "dir": [
+     -0.3827,
+     0.9239
+    ],
+    "skin_dist": 3.5,
+    "hits": [],
+    "screw": [
+     -35.86,
+     158.27
+    ],
+    "mode": "hatch"
+   }
+  ]
+ },
+ "6": {
+  "x": 1159.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1140.5,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "skin_dist": 4.0,
+    "hits": [],
+    "screw": [
+     55.5,
+     60.84
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1140.5,
+    "dir": [
+     -1.0,
+     0.0
+    ],
+    "skin_dist": 4.0,
+    "hits": [],
+    "screw": [
+     -55.5,
+     60.84
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1140.5,
+    "dir": [
+     0.2334,
+     0.9724
+    ],
+    "skin_dist": 3.62,
+    "hits": [],
+    "screw": [
+     33.0,
+     159.12
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1140.5,
+    "dir": [
+     -0.2334,
+     0.9724
+    ],
+    "skin_dist": 3.62,
+    "hits": [],
+    "screw": [
+     -33.0,
+     159.12
+    ],
+    "mode": "port"
+   }
+  ]
+ },
+ "7": {
+  "x": 1350.0,
+  "ports": [
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1331.5,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "skin_dist": 5.23,
+    "hits": [],
+    "screw": [
+     46.34,
+     71.26
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1331.5,
+    "dir": [
+     -1.0,
+     0.0
+    ],
+    "skin_dist": 5.23,
+    "hits": [],
+    "screw": [
+     -46.34,
+     71.26
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1331.5,
+    "dir": [
+     0.3827,
+     0.9239
+    ],
+    "skin_dist": 4.01,
+    "hits": [],
+    "screw": [
+     29.64,
+     157.77
+    ],
+    "mode": "port"
+   },
+   {
+    "ok": true,
+    "key_back": 14.0,
+    "x_port": 1331.5,
+    "dir": [
+     -0.3827,
+     0.9239
+    ],
+    "skin_dist": 4.01,
+    "hits": [],
+    "screw": [
+     -29.64,
+     157.77
+    ],
+    "mode": "port"
+   }
+  ]
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "stage": "servo_gate",
+ "status": "ok",
+ "metrics": {
+  "servo_SF_aileron_13": 7.15,
+  "servo_reach_pct_aileron_13": 100.0,
+  "servo_rate_margin_aileron_13": 5.42,
+  "servo_SF_dyadCh_aileron_13": 11.83,
+  "servo_SF_flap_13": 6.21,
+  "servo_reach_pct_flap_13": 100.0,
+  "servo_rate_margin_flap_13": 41.95,
+  "servo_SF_dyadCh_flap_13": 10.38,
+  "servo_SF_elevator_13": 2.89,
+  "servo_reach_pct_elevator_13": 100.0,
+  "servo_rate_margin_elevator_13": 5.04,
+  "servo_SF_dyadCh_elevator_13": 5.4,
+  "servo_SF_rudder_13": 5.33,
+  "servo_reach_pct_rudder_13": 100.0,
+  "servo_rate_margin_rudder_13": 6.25,
+  "servo_SF_dyadCh_rudder_13": 9.95,
+  "servo_SF_aileron_16": 4.72,
+  "servo_reach_pct_aileron_16": 100.0,
+  "servo_rate_margin_aileron_16": 4.97,
+  "servo_SF_dyadCh_aileron_16": 7.81,
+  "servo_SF_flap_16": 4.1,
+  "servo_reach_pct_flap_16": 100.0,
+  "servo_rate_margin_flap_16": 37.81,
+  "servo_SF_dyadCh_flap_16": 6.85,
+  "servo_SF_elevator_16": 1.91,
+  "servo_reach_pct_elevator_16": 100.0,
+  "servo_rate_margin_elevator_16": 3.67,
+  "servo_SF_dyadCh_elevator_16": 3.57,
+  "servo_SF_rudder_16": 3.52,
+  "servo_reach_pct_rudder_16": 100.0,
+  "servo_rate_margin_rudder_16": 5.51,
+  "servo_SF_dyadCh_rudder_16": 6.57,
+  "servo_SF_min_16": 1.91,
+  "servo_SF_min_13": 2.89,
+  "servo_rate_margin_min_16": 3.67,
+  "servo_worst_channel_16": "elevator"
+ },
+ "notes": [
+  "servo = ES08MA II @ 4.8 V worst case, Ch from thin-airfoil Glauert (dyad Ch cross-check); demand rate [ASSUMED]"
+ ],
+ "rows": [
+  {
+   "V": 13.0,
+   "kind": "aileron",
+   "ch": "thin",
+   "SF": 7.152226880326876,
+   "torque_Nm": 0.021938118382624484,
+   "reach_pct": 100.0,
+   "rate_full_load": 325.1493275696066,
+   "rate_noload": 390.0
+  },
+  {
+   "V": 13.0,
+   "kind": "aileron",
+   "ch": "dyad",
+   "SF": 11.833762381401762,
+   "torque_Nm": 0.01325921502755523,
+   "reach_pct": 100.0,
+   "rate_full_load": 346.0574961861587,
+   "rate_noload": 390.0
+  },
+  {
+   "V": 13.0,
+   "kind": "flap",
+   "ch": "thin",
+   "SF": 6.213650828741178,
+   "torque_Nm": 0.02525188561839218,
+   "reach_pct": 133.33333333333334,
+   "rate_full_load": 419.53200883331664,
+   "rate_noload": 500.0
+  },
+  {
+   "V": 13.0,
+   "kind": "flap",
+   "ch": "dyad",
+   "SF": 10.376507813555294,
+   "torque_Nm": 0.01512131083205336,
+   "reach_pct": 133.33333333333334,
+   "rate_full_load": 451.8142318221138,
+   "rate_noload": 500.0
+  },
+  {
+   "V": 13.0,
+   "kind": "elevator",
+   "ch": "thin",
+   "SF": 2.8948860975084254,
+   "torque_Nm": 0.054201234423366926,
+   "reach_pct": 100.0,
+   "rate_full_load": 302.10612258194817,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 13.0,
+   "kind": "elevator",
+   "ch": "dyad",
+   "SF": 5.40276649450666,
+   "torque_Nm": 0.02904186219403278,
+   "reach_pct": 100.0,
+   "rate_full_load": 376.1121411509828,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 13.0,
+   "kind": "rudder",
+   "ch": "thin",
+   "SF": 5.333584789905678,
+   "torque_Nm": 0.02941856297043603,
+   "reach_pct": 100.0,
+   "rate_full_load": 375.00407993231033,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 13.0,
+   "kind": "rudder",
+   "ch": "dyad",
+   "SF": 9.95414404156151,
+   "torque_Nm": 0.015762922391404942,
+   "reach_pct": 100.0,
+   "rate_full_load": 415.17199751991797,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 16.0,
+   "kind": "aileron",
+   "ch": "thin",
+   "SF": 4.721587276465789,
+   "torque_Nm": 0.03323170595237791,
+   "reach_pct": 100.0,
+   "rate_full_load": 297.9421766734878,
+   "rate_noload": 390.0
+  },
+  {
+   "V": 16.0,
+   "kind": "aileron",
+   "ch": "dyad",
+   "SF": 7.812132197097257,
+   "torque_Nm": 0.020084964775468277,
+   "reach_pct": 100.0,
+   "rate_full_load": 329.61372203347196,
+   "rate_noload": 390.0
+  },
+  {
+   "V": 16.0,
+   "kind": "flap",
+   "ch": "thin",
+   "SF": 4.101980429911168,
+   "torque_Nm": 0.03825137703141064,
+   "reach_pct": 133.33333333333334,
+   "rate_full_load": 378.10765835105946,
+   "rate_noload": 500.0
+  },
+  {
+   "V": 16.0,
+   "kind": "flap",
+   "ch": "dyad",
+   "SF": 6.850116486292362,
+   "torque_Nm": 0.02290565427814,
+   "reach_pct": 133.33333333333334,
+   "rate_full_load": 427.00854051160434,
+   "rate_noload": 500.0
+  },
+  {
+   "V": 16.0,
+   "kind": "elevator",
+   "ch": "thin",
+   "SF": 1.9110771503082964,
+   "torque_Nm": 0.08210364504368008,
+   "reach_pct": 100.0,
+   "rate_full_load": 220.0314865510803,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 16.0,
+   "kind": "elevator",
+   "ch": "dyad",
+   "SF": 3.5666700686391617,
+   "torque_Nm": 0.043992406637114755,
+   "reach_pct": 100.0,
+   "rate_full_load": 332.13527799293155,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 16.0,
+   "kind": "rudder",
+   "ch": "thin",
+   "SF": 3.5209993339611696,
+   "torque_Nm": 0.04456303029841198,
+   "reach_pct": 100.0,
+   "rate_full_load": 330.45679472677693,
+   "rate_noload": 461.53846153846155
+  },
+  {
+   "V": 16.0,
+   "kind": "rudder",
+   "ch": "dyad",
+   "SF": 6.571290402437089,
+   "torque_Nm": 0.023877562912424058,
+   "reach_pct": 100.0,
+   "rate_full_load": 391.30287107250206,
+   "rate_noload": 461.53846153846155
+  }
+ ],
+ "surfaces": {
+  "aileron": 0.0093357,
+  "flap": 0.0047532375,
+  "elevator": 0.02953743063749999,
+  "rudder": 0.009689625
+ }
+}

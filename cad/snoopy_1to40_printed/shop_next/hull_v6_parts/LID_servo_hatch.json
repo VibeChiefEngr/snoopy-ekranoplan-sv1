@@ -1,0 +1,44 @@
+{
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_LID_servo_hatch_PRINT_outer-down_centered_v6.stl",
+  "up": [
+    -2.421541066203842e-16,
+    0.0,
+    -1.0
+  ],
+  "step_valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+    67.75,
+    51.5,
+    4.0
+  ],
+  "zmin": 0.0,
+  "center_xy": [
+    0.0,
+    0.0
+  ],
+  "volume_cm3": 2.82,
+  "hyper_g": 3.5,
+  "lw_g": 1.7,
+  "centroid_assy": [
+    729.4062883130205,
+    1.007393497545465e-13,
+    121.99842112336806
+  ],
+  "info": {
+    "plane_a": 123.0000000000002,
+    "plane_b": -2.421541066203842e-16,
+    "plane_resid_max": 2.842170943040401e-14,
+    "y_flat": 24.82036037645078,
+    "edge_drop_deck": 1.1079013611827122,
+    "edge_drop_lid": 1.107901361182713,
+    "chamfer_deg": 50,
+    "zc": 119.0,
+    "up": [
+      -2.421541066203842e-16,
+      0.0,
+      -1.0
+    ]
+  }
+}

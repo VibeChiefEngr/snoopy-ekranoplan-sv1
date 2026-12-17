@@ -1,0 +1,679 @@
+{
+ "stage": "controls_tuning",
+ "status": "ok",
+ "metrics": {
+  "tune_actuator_source": "dyad",
+  "tune_ok": true,
+  "tune_timedomain_stable": true,
+  "tune_pitch_att_pm_deg": 76.6,
+  "tune_pitch_att_gm_db": 9.2,
+  "tune_pitch_att_bw_ratio": 0.082,
+  "tune_roll_rate_pm_deg": 74.3,
+  "tune_roll_rate_gm_db": 9.4,
+  "tune_roll_rate_bw_ratio": 0.528,
+  "tune_roll_att_pm_deg": 89.5,
+  "tune_roll_att_gm_db": 10.5,
+  "tune_roll_att_bw_ratio": 0.076,
+  "tune_height_pm_deg": 81.7,
+  "tune_height_gm_db": 14.8,
+  "tune_height_bw_ratio": 0.002,
+  "tune_speed_pm_deg": 63.8,
+  "tune_speed_gm_db": 33.4,
+  "tune_speed_bw_ratio": 0.062,
+  "tune_pitch_rate_pm_deg": 60.5,
+  "tune_pitch_rate_gm_db": 6.8,
+  "tune_pitch_rate_bw_ratio": 0.331,
+  "tune_pm_min_deg": 57.3,
+  "tune_gm_min_db": 6.8,
+  "tune_bw_ratio_outer_max": 0.082,
+  "tune_bw_ratio_rate_max": 0.528,
+  "tune_rate_sat_frac_max": 0,
+  "tune_peak_deflection_max": 0.433,
+  "tune_rate_limit_usage_max": 0.852,
+  "tune_roll_settle_s": 1.67,
+  "tune_roll_settle_s_baseline": 13.5,
+  "tune_roll_baseline_tracks": false,
+  "tune_height_settle_s": 23.36,
+  "tune_height_settle_s_baseline": 24.0,
+  "tune_height_overshoot_pct": 20.3,
+  "tune_hp_zeta_min": 0.369,
+  "tune_hp_zeta_min_baseline": 0.201,
+  "tune_hp_zeta_v10": 0.212,
+  "tune_hp_zeta_v10_baseline": 0.087,
+  "tune_hp_pass": {
+   "kmul_Kth": 1,
+   "zeta_after": 0.205269,
+   "applied": true,
+   "att_gm_db": 9.12442,
+   "k_P": 1.3,
+   "rate_gm_db": 6.75421,
+   "rate_pm_deg": 60.24,
+   "zeta_before": 0.182375,
+   "att_pm_deg": 59.6818
+  },
+  "tune_hp_wn_open_v10_hc0p2": 4.84,
+  "tune_hp_zeta_open_v10_hc0p2": 0.024,
+  "tune_hp_zeta_cl_v10_hc0p2": 0.212,
+  "tune_hp_wn_open_hc0p3": 2.12,
+  "tune_hp_zeta_open_hc0p3": 0.032,
+  "tune_hp_zeta_cl_hc0p3": 0.495,
+  "tune_hp_wn_open_cruise85mm": 2.05,
+  "tune_hp_zeta_open_cruise85mm": 0.045,
+  "tune_hp_zeta_cl_cruise85mm": 0.499,
+  "tune_hp_wn_open_hc0p2": 4.35,
+  "tune_hp_zeta_open_hc0p2": -0.04,
+  "tune_hp_zeta_cl_hc0p2": 0.369,
+  "tune_hp_wn_open_hc0p5": 1.77,
+  "tune_hp_zeta_open_hc0p5": 0.06,
+  "tune_hp_zeta_cl_hc0p5": 0.509,
+  "servo_bw_over_sp_wn": 5.49,
+  "gain_SGT_K_GAM_GE": 2,
+  "gain_SGT_K_TH": 3.8805,
+  "gain_SGT_K_H": 0.5303,
+  "gain_SGT_I_V": 10,
+  "gain_SGT_K_V": 20,
+  "gain_SGT_I_GAM": 0.5,
+  "gain_SGT_K_PHI": 4.8481,
+  "gain_PTCH_RATE_D": 0.0046,
+  "gain_RLL_RATE_D": 0.0048,
+  "gain_PTCH2SRV_TCONST": 0.2577,
+  "gain_RLL_RATE_P": 0.4778,
+  "gain_RLL_RATE_FF": 0.174,
+  "gain_PTCH_RATE_FF": 0.4538,
+  "gain_PTCH_RATE_I": 1.9458,
+  "gain_RLL_RATE_I": 1.7709,
+  "gain_RLL2SRV_TCONST": 0.2063,
+  "gain_PTCH_RATE_P": 0.4887
+ },
+ "notes": [
+  "height-pitch damping pass: pitch-rate P x1.3, K_TH x1.00 -> closed-loop zeta 0.182 -> 0.205 (min over plants); margins spent: rate PM 60/GM 6.8 dB, attitude PM 60/GM 9.1 dB (design rule 55/9 relaxed to the 45/6.5 gate level; rate-loop bandwidth capped at 0.65 x servo bandwidth)",
+  "Dyad point (10 m/s, h/c 0.2): closed-loop height-pitch damping 0.212 (baseline gains 0.087) < 0.30: not reachable inside the gate margins (PM>=45, GM>=6.5 dB) and the rate-loop bandwidth cap with the current servo (dyad) and 20 ms controller frame; levers: faster control frame (100 Hz rate loop / Lua gave ~0.28 in a sensitivity run), more tail Mq (area/arm), or >= 12.5 m/s while in ground effect"
+ ],
+ "host": "the compute node",
+ "tuned": {
+  "all_stable_timedomain": true,
+  "servo_bw_rad_s": 61.9048,
+  "hp_zeta_min_tuned": 0.368868,
+  "notes": [
+   "height-pitch damping pass: pitch-rate P x1.3, K_TH x1.00 -> closed-loop zeta 0.182 -> 0.205 (min over plants); margins spent: rate PM 60/GM 6.8 dB, attitude PM 60/GM 9.1 dB (design rule 55/9 relaxed to the 45/6.5 gate level; rate-loop bandwidth capped at 0.65 x servo bandwidth)",
+   "Dyad point (10 m/s, h/c 0.2): closed-loop height-pitch damping 0.212 (baseline gains 0.087) < 0.30: not reachable inside the gate margins (PM>=45, GM>=6.5 dB) and the rate-loop bandwidth cap with the current servo (dyad) and 20 ms controller frame; levers: faster control frame (100 Hz rate loop / Lua gave ~0.28 in a sensitivity run), more tail Mq (area/arm), or >= 12.5 m/s while in ground effect"
+  ],
+  "loops": {
+   "pitch_att": {
+    "gm_min_all_hc_db": 9.12442,
+    "per_case": {
+     "v10_hc0p2": {
+      "gm_db": 9.83107,
+      "pm_deg": 59.6818
+     },
+     "hc0p3": {
+      "gm_db": 9.26744,
+      "pm_deg": 76.6682
+     },
+     "cruise85mm": {
+      "gm_db": 9.23149,
+      "pm_deg": 76.6437
+     },
+     "hc0p2": {
+      "gm_db": 9.41343,
+      "pm_deg": 71.5667
+     },
+     "hc0p5": {
+      "gm_db": 9.12442,
+      "pm_deg": 76.2717
+     }
+    },
+    "wc_rad_s": 4.18355,
+    "actuator_bw_rad_s": 61.9048,
+    "gm_db": 9.23149,
+    "closed_loop_bw_rad_s": 5.10231,
+    "pm_min_all_hc_deg": 59.6818,
+    "pm_deg": 76.6437,
+    "bw_over_actuator_bw": 0.0824219
+   },
+   "roll_rate": {
+    "gm_min_all_hc_db": 8.42338,
+    "per_case": {
+     "v10_hc0p2": {
+      "gm_db": 12.0041,
+      "pm_deg": 86.5195
+     },
+     "hc0p3": {
+      "gm_db": 9.15166,
+      "pm_deg": 73.9122
+     },
+     "cruise85mm": {
+      "gm_db": 9.36195,
+      "pm_deg": 74.3062
+     },
+     "hc0p2": {
+      "gm_db": 8.42338,
+      "pm_deg": 71.4468
+     },
+     "hc0p5": {
+      "gm_db": 9.4411,
+      "pm_deg": 73.0654
+     }
+    },
+    "wc_rad_s": 14.8433,
+    "actuator_bw_rad_s": 61.9048,
+    "gm_db": 9.36195,
+    "closed_loop_bw_rad_s": 32.6821,
+    "pm_min_all_hc_deg": 71.4468,
+    "pm_deg": 74.3062,
+    "bw_over_actuator_bw": 0.527942
+   },
+   "roll_att": {
+    "gm_min_all_hc_db": 10.1305,
+    "per_case": {
+     "v10_hc0p2": {
+      "gm_db": 11.5331,
+      "pm_deg": 130.464
+     },
+     "hc0p3": {
+      "gm_db": 10.6562,
+      "pm_deg": 95.834
+     },
+     "cruise85mm": {
+      "gm_db": 10.5124,
+      "pm_deg": 89.4706
+     },
+     "hc0p2": {
+      "gm_db": 11.0554,
+      "pm_deg": 113.47
+     },
+     "hc0p5": {
+      "gm_db": 10.1305,
+      "pm_deg": 77.4278
+     }
+    },
+    "wc_rad_s": 4.71189,
+    "actuator_bw_rad_s": 61.9048,
+    "gm_db": 10.5124,
+    "closed_loop_bw_rad_s": 4.71189,
+    "pm_min_all_hc_deg": 77.4278,
+    "pm_deg": 89.4706,
+    "bw_over_actuator_bw": 0.0761151
+   },
+   "height": {
+    "gm_min_all_hc_db": 9.7078,
+    "per_case": {
+     "v10_hc0p2": {
+      "gm_db": 9.7078,
+      "pm_deg": null
+     },
+     "hc0p3": {
+      "gm_db": 14.8748,
+      "pm_deg": 81.2241
+     },
+     "cruise85mm": {
+      "gm_db": 14.8353,
+      "pm_deg": 81.6682
+     },
+     "hc0p2": {
+      "gm_db": 12.7047,
+      "pm_deg": 57.3308
+     },
+     "hc0p5": {
+      "gm_db": 14.7101,
+      "pm_deg": 81.8102
+     }
+    },
+    "wc_rad_s": 0.101339,
+    "actuator_bw_rad_s": 61.9048,
+    "gm_db": 14.8353,
+    "closed_loop_bw_rad_s": 0.109454,
+    "pm_min_all_hc_deg": 57.3308,
+    "pm_deg": 81.6682,
+    "bw_over_actuator_bw": 0.0017681
+   },
+   "speed": {
+    "gm_min_all_hc_db": 33.4465,
+    "per_case": {
+     "cruise85mm": {
+      "gm_db": 33.4465,
+      "pm_deg": 63.8087
+     }
+    },
+    "wc_rad_s": 0.803643,
+    "actuator_bw_rad_s": 17.8571,
+    "gm_db": 33.4465,
+    "closed_loop_bw_rad_s": 1.10247,
+    "pm_min_all_hc_deg": 63.8087,
+    "pm_deg": 63.8087,
+    "bw_over_actuator_bw": 0.0617386
+   },
+   "pitch_rate": {
+    "gm_min_all_hc_db": 6.75421,
+    "per_case": {
+     "v10_hc0p2": {
+      "gm_db": 10.4814,
+      "pm_deg": 91.0139
+     },
+     "hc0p3": {
+      "gm_db": 6.75421,
+      "pm_deg": 60.6433
+     },
+     "cruise85mm": {
+      "gm_db": 6.76314,
+      "pm_deg": 60.5442
+     },
+     "hc0p2": {
+      "gm_db": 27.324,
+      "pm_deg": 422.739
+     },
+     "hc0p5": {
+      "gm_db": 6.78501,
+      "pm_deg": 60.24
+     }
+    },
+    "wc_rad_s": 20.4827,
+    "actuator_bw_rad_s": 61.9048,
+    "gm_db": 6.76314,
+    "closed_loop_bw_rad_s": 20.4827,
+    "pm_min_all_hc_deg": 60.24,
+    "pm_deg": 60.5442,
+    "bw_over_actuator_bw": 0.330874
+   }
+  },
+  "actuator_source": "dyad",
+  "hp_zeta_v10_tuned": 0.21193,
+  "motor_bw_rad_s": 17.8571,
+  "hp_mode": {
+   "v10_hc0p2": {
+    "zeta_open": 0.0240683,
+    "zeta_closed_tuned": 0.21193,
+    "zeta_closed_baseline": 0.0870218,
+    "wn_open_rad_s": 4.84498
+   },
+   "hc0p3": {
+    "zeta_open": 0.0321074,
+    "zeta_closed_tuned": 0.494939,
+    "zeta_closed_baseline": 0.33389,
+    "wn_open_rad_s": 2.1212
+   },
+   "cruise85mm": {
+    "zeta_open": 0.0446027,
+    "zeta_closed_tuned": 0.498775,
+    "zeta_closed_baseline": 0.339106,
+    "wn_open_rad_s": 2.04644
+   },
+   "hc0p2": {
+    "zeta_open": -0.0398072,
+    "zeta_closed_tuned": 0.368868,
+    "zeta_closed_baseline": 0.201489,
+    "wn_open_rad_s": 4.35099
+   },
+   "hc0p5": {
+    "zeta_open": 0.0598543,
+    "zeta_closed_tuned": 0.508745,
+    "zeta_closed_baseline": 0.352847,
+    "wn_open_rad_s": 1.77231
+   }
+  },
+  "baseline_loops": {
+   "pitch_att": {
+    "gm_db": 9.321,
+    "pm_deg": 70.5441
+   },
+   "roll_rate": {
+    "gm_db": 23.2587,
+    "closed_loop_bw_rad_s": 0.05,
+    "pm_deg": null
+   },
+   "roll_att": {
+    "gm_db": 16.7376,
+    "pm_deg": 142.948
+   },
+   "height": {
+    "gm_db": 11.7765,
+    "pm_deg": 113.607
+   },
+   "speed": {
+    "gm_db": 39.5239,
+    "closed_loop_bw_rad_s": 0.602896,
+    "pm_deg": 63.0659
+   },
+   "pitch_rate": {
+    "gm_db": 14.1869,
+    "closed_loop_bw_rad_s": 2.54058,
+    "pm_deg": 135.519
+   }
+  },
+  "hp_zeta_target": 0.3,
+  "timedomain": {
+   "baseline_cruise85mm": {
+    "height15mm": {
+     "peak_surface_rate_dps": 15.0343,
+     "max_theta_deg": 0.568076,
+     "rate_limit_usage": 0.0292418,
+     "overshoot_pct": 27.1626,
+     "peak_deflection_frac": 0.0207423,
+     "settle10_s": 24.0025,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.0101284
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 111.263,
+     "rate_limit_usage": 0.216406,
+     "overshoot_pct": -24.9096,
+     "peak_deflection_frac": 0.105258,
+     "settle5_s": 13.5025,
+     "rate_sat_frac": 0,
+     "stable": false,
+     "rise_s": null
+    }
+   },
+   "baseline_v10_hc0p2": {
+    "height15mm": {
+     "peak_surface_rate_dps": 18.7929,
+     "max_theta_deg": 1.63509,
+     "rate_limit_usage": 0.0365522,
+     "overshoot_pct": -15.8965,
+     "peak_deflection_frac": 0.0801235,
+     "settle10_s": 24.0025,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.394225
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 111.263,
+     "rate_limit_usage": 0.216406,
+     "overshoot_pct": -57.6834,
+     "peak_deflection_frac": 0.18302,
+     "settle5_s": 13.5025,
+     "rate_sat_frac": 0,
+     "stable": false,
+     "rise_s": null
+    }
+   },
+   "speed_step_baseline": {
+    "peak_surface_rate_dps": 6.8313,
+    "max_theta_deg": 1.82112,
+    "rate_limit_usage": 0.0132869,
+    "overshoot_pct": 22.3973,
+    "peak_deflection_frac": 0.0762527,
+    "settle5_s": 16.235,
+    "rate_sat_frac": 0,
+    "stable": true,
+    "max_height_dev_mm": 60.3915
+   },
+   "speed_step_tuned": {
+    "peak_surface_rate_dps": 7.09111,
+    "max_theta_deg": 1.80758,
+    "rate_limit_usage": 0.0137922,
+    "overshoot_pct": 17.2566,
+    "peak_deflection_frac": 0.0726268,
+    "settle5_s": 9.0675,
+    "rate_sat_frac": 0,
+    "stable": true,
+    "max_height_dev_mm": 76.8771
+   },
+   "tuned_hc0p5": {
+    "height15mm": {
+     "peak_surface_rate_dps": 8.56096,
+     "max_theta_deg": 0.595388,
+     "rate_limit_usage": 0.0166511,
+     "overshoot_pct": 13.9109,
+     "peak_deflection_frac": 0.0200494,
+     "settle10_s": 23.435,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.0511199
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 437.936,
+     "rate_limit_usage": 0.851786,
+     "overshoot_pct": 6.51793,
+     "peak_deflection_frac": 0.228292,
+     "settle5_s": 2.685,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "rise_s": 1.1875
+    }
+   },
+   "tuned_hc0p3": {
+    "height15mm": {
+     "peak_surface_rate_dps": 8.56096,
+     "max_theta_deg": 0.575047,
+     "rate_limit_usage": 0.0166511,
+     "overshoot_pct": 19.757,
+     "peak_deflection_frac": 0.0214041,
+     "settle10_s": 23.21,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.0843214
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 437.936,
+     "rate_limit_usage": 0.851786,
+     "overshoot_pct": 4.10899,
+     "peak_deflection_frac": 0.228011,
+     "settle5_s": 1.77,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "rise_s": 1.5075
+    }
+   },
+   "baseline_hc0p3": {
+    "height15mm": {
+     "peak_surface_rate_dps": 15.0343,
+     "max_theta_deg": 0.571976,
+     "rate_limit_usage": 0.0292418,
+     "overshoot_pct": 27.298,
+     "peak_deflection_frac": 0.0218711,
+     "settle10_s": 24.0025,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.00813776
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 111.263,
+     "rate_limit_usage": 0.216406,
+     "overshoot_pct": -30.4009,
+     "peak_deflection_frac": 0.119709,
+     "settle5_s": 13.5025,
+     "rate_sat_frac": 0,
+     "stable": false,
+     "rise_s": null
+    }
+   },
+   "baseline_hc0p2": {
+    "height15mm": {
+     "peak_surface_rate_dps": 15.0343,
+     "max_theta_deg": 0.806583,
+     "rate_limit_usage": 0.0292418,
+     "overshoot_pct": 24.2254,
+     "peak_deflection_frac": 0.0388403,
+     "settle10_s": 24.0025,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.0195346
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 111.263,
+     "rate_limit_usage": 0.216406,
+     "overshoot_pct": -44.469,
+     "peak_deflection_frac": 0.15358,
+     "settle5_s": 13.5025,
+     "rate_sat_frac": 0,
+     "stable": false,
+     "rise_s": null
+    }
+   },
+   "tuned_hc0p2": {
+    "height15mm": {
+     "peak_surface_rate_dps": 8.56096,
+     "max_theta_deg": 0.757381,
+     "rate_limit_usage": 0.0166511,
+     "overshoot_pct": 13.1846,
+     "peak_deflection_frac": 0.037491,
+     "settle10_s": 23.87,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.0349995
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 437.936,
+     "rate_limit_usage": 0.851786,
+     "overshoot_pct": 1.37126,
+     "peak_deflection_frac": 0.278856,
+     "settle5_s": 2.0875,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "rise_s": 1.8025
+    }
+   },
+   "baseline_hc0p5": {
+    "height15mm": {
+     "peak_surface_rate_dps": 15.0343,
+     "max_theta_deg": 0.65091,
+     "rate_limit_usage": 0.0292418,
+     "overshoot_pct": 22.3314,
+     "peak_deflection_frac": 0.0202884,
+     "settle10_s": 24.0025,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.000154839
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 111.263,
+     "rate_limit_usage": 0.216406,
+     "overshoot_pct": -12.7195,
+     "peak_deflection_frac": 0.0686474,
+     "settle5_s": 13.5025,
+     "rate_sat_frac": 0,
+     "stable": false,
+     "rise_s": null
+    }
+   },
+   "tuned_v10_hc0p2": {
+    "height15mm": {
+     "peak_surface_rate_dps": 10.7012,
+     "max_theta_deg": 1.48109,
+     "rate_limit_usage": 0.0208138,
+     "overshoot_pct": -33.6857,
+     "peak_deflection_frac": 0.0699018,
+     "settle10_s": 24.0025,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.421737
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 437.936,
+     "rate_limit_usage": 0.851786,
+     "overshoot_pct": 1.29657,
+     "peak_deflection_frac": 0.432575,
+     "settle5_s": 2.785,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "rise_s": 2.3775
+    }
+   },
+   "tuned_cruise85mm": {
+    "height15mm": {
+     "peak_surface_rate_dps": 8.56096,
+     "max_theta_deg": 0.559569,
+     "rate_limit_usage": 0.0166511,
+     "overshoot_pct": 20.291,
+     "peak_deflection_frac": 0.0203757,
+     "settle10_s": 23.3575,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "final_err_frac": 0.0723601
+    },
+    "roll_step": {
+     "peak_surface_rate_dps": 437.936,
+     "rate_limit_usage": 0.851786,
+     "overshoot_pct": 4.95951,
+     "peak_deflection_frac": 0.228221,
+     "settle5_s": 1.67,
+     "rate_sat_frac": 0,
+     "stable": true,
+     "rise_s": 1.41
+    }
+   }
+  },
+  "design_case": "cruise85mm",
+  "hp_zeta_min_baseline": 0.201489,
+  "servo_norm_to_ap": 0.785398,
+  "hp_zeta_v10_baseline": 0.0870218,
+  "loop_delay_s": 0.02,
+  "ardupilot_params": {
+   "PTCH_RATE_D": 0.00460365,
+   "RLL_RATE_D": 0.00483482,
+   "PTCH2SRV_TCONST": 0.257695,
+   "RLL_RATE_P": 0.477829,
+   "RLL_RATE_FF": 0.174048,
+   "PTCH_RATE_FF": 0.45381,
+   "PTCH_RATE_I": 1.9458,
+   "RLL_RATE_I": 1.77091,
+   "RLL2SRV_TCONST": 0.206267,
+   "PTCH_RATE_P": 0.488748
+  },
+  "hp_damping_pass": {
+   "kmul_Kth": 1,
+   "zeta_after": 0.205269,
+   "applied": true,
+   "att_gm_db": 9.12442,
+   "k_P": 1.3,
+   "rate_gm_db": 6.75421,
+   "rate_pm_deg": 60.24,
+   "zeta_before": 0.182375,
+   "att_pm_deg": 59.6818
+  },
+  "rate_limit_usage_max": 0.851786,
+  "tuning_ok": true,
+  "kd": {
+   "fltd_hz": 12
+  },
+  "rate_pid_split_normalised": {
+   "roll": {
+    "Td_s": 0.0101183,
+    "P": 0.608391,
+    "Ti_s": 0.269821
+   },
+   "pitch": {
+    "Td_s": 0.00941927,
+    "P": 0.622293,
+    "Ti_s": 0.251181
+   }
+  },
+  "lua_gains": {
+   "SGT_K_GAM_GE": 2,
+   "SGT_K_TH": 3.88055,
+   "SGT_K_H": 0.530323,
+   "SGT_I_V": 10,
+   "SGT_K_V": 20,
+   "SGT_I_GAM": 0.5,
+   "SGT_K_PHI": 4.84808
+  },
+  "julia": "1.13.4",
+  "pwm_delay_s": 0.0125392,
+  "baseline_gains": {
+   "SGT_SINK": 0.6,
+   "PTCH_RATE_FF": 0.7,
+   "SGT_K_V": 10,
+   "SGT_CLIMB": 0.8,
+   "RLL_RATE_I": 0.08,
+   "SGT_I_V": 4,
+   "RLL_RATE_P": 0.08,
+   "SGT_RRATE": 60,
+   "SGT_I_GAM": 0.5,
+   "RLL2SRV_TCONST": 0.4,
+   "RLL_RATE_D": 0.002,
+   "PTCH2SRV_TCONST": 0.4,
+   "PTCH_RATE_IMAX": 0.3,
+   "PTCH_RATE_P": 0.2,
+   "SGT_I_H": 0.1,
+   "SGT_K_GAM_GE": 1.5,
+   "PTCH_RATE_D": 0.003,
+   "SGT_K_H": 1.5,
+   "SGT_K_TH": 3,
+   "RLL_RATE_FF": 0.2,
+   "PTCH_RATE_I": 0.1,
+   "SGT_K_PHI": 3
+  }
+ }
+}

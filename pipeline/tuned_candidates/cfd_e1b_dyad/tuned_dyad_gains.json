@@ -1,0 +1,38 @@
+{
+ "source": "dyad",
+ "plant": "v6.7_S274_E1",
+ "gains": {
+  "RLL_RATE_FF": 0.190218,
+  "RLL_RATE_P": 0.501505,
+  "RLL_RATE_I": 0.889197,
+  "RLL_RATE_D": 0.0,
+  "PTCH_RATE_FF": 1.06921,
+  "PTCH_RATE_P": 0.496652,
+  "PTCH_RATE_I": 1.59513,
+  "PTCH_RATE_D": 0.005799,
+  "SGT_K_PHI": 4.58564,
+  "SGT_K_TH": 1.35819,
+  "SGT_K_H": 1.87495,
+  "SGT_K_GAM_GE": 2.0,
+  "SGT_I_GAM": 0.5,
+  "SGT_K_V": 20.0,
+  "SGT_I_V": 20.0
+ },
+ "margins": {
+  "height_pitch_zeta_open": 0.0149,
+  "height_pitch_zeta_closed": 0.2448,
+  "gm_db": 7.75,
+  "pm_deg": 55.1,
+  "max_delay_ms": 74.6
+ },
+ "notes": {
+  "how": "headless Julia on the Dyad v4 SnoopyLongitudinalHW model (generated MTK code, v6.7 mass/CG/Iyy, lattice GE, 12 m/s, h_w 85 mm) + pipeline-geometry lateral plant; tuned with a copy of pipeline/julia/controls_tuning.jl (+25 ms height-sensor latency); NOT produced by the Dyad AI",
+  "servo": "A2 ES08MA II law, elevator E1 7.5 mm, 4.8 V: tau 19.2 ms + delay 15.3 ms (incl. 4 ms gyro) + 20 ms controller frame",
+  "height_pitch_zeta_closed_min_all_24_plants": 0.1366,
+  "target_zeta_0p3_met": false,
+  "tuning_ok": false,
+  "status": "STABLE + MARGINS MET, height-pitch zeta target 0.3 NOT met (0.245 at cruise): SITL-test gains, not flight-cleared",
+  "PTCH2SRV_TCONST": 0.73627,
+  "RLL2SRV_TCONST": 0.21807
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "config": "crawl",
+ "mass_g": 861.4803327069448,
+ "cg_mm": [
+  413.7817321287484,
+  -0.1406482141211039,
+  65.5474271012089
+ ],
+ "water": "fresh 1000 kg/m3 (A)",
+ "total_sealed_volume_cm3": 4090.1704978428984,
+ "reserve_buoyancy_pct": 374.78396691782376,
+ "upright": {
+  "heave_d_mm": 7.916681964103934,
+  "trim_deg": 0.1706755814914922,
+  "displaced_cm3": 861.480332707072,
+  "CB_mm": [
+   413.96601813244723,
+   0.01320241849188885,
+   3.6828128915278566
+  ],
+  "ok": true
+ },
+ "upright_survey_mm": {
+  "deck centreline (min)": 48.93327720780998,
+  "H2 hatch seam (z 74)": 65.2191242458576,
+  "H3 hatch seam (z 74)": 64.73655112188322,
+  "H4 hatch seam (z 74)": 64.62633380344464,
+  "EDF intakes (deck)": 51.75044427216456,
+  "EDF outlets (centre)": 37.5677735094806,
+  "wing bottom LE (immersion -)": -9.03177340168668,
+  "wing bottom TE (immersion -)": -9.410020512479836,
+  "wing tip TE (port)": -9.410020512479836,
+  "wing tip TE (stbd)": -9.410020512479836,
+  "float top port": 6.8470257731506985,
+  "float top stbd": 6.8470257731506985,
+  "tail prop tip (lowest)": 121.61925839259533,
+  "keel at step (draft +)": 20.39287578325899,
+  "bow keel": 20.950877675351922,
+  "wing servos: lowest body corner (M3)": 37.63613484725718,
+  "wing servos: horn / rod (M3, z 44)": 34.65327652463056,
+  "rod exits / stuffing tubes (hull side, z 44)": 34.65327652463056,
+  "fin servos (elevator, lowest)": 73.17648805940121,
+  "outlet servo (M1, lowest)": 49.56176257531709,
+  "battery top (M3)": 54.75744741472234
+ },
+ "GZ_curve": [
+  {
+   "phi": 0,
+   "GZ_mm": -0.15385063261299597,
+   "trim": 0.17067558149156967,
+   "ok": true,
+   "low_tip_TE": -9.410020512478477,
+   "float_top_low": 6.847025773152173
+  },
+  {
+   "phi": 1,
+   "GZ_mm": 30.04902157011697,
+   "trim": 0.21131021846540934,
+   "ok": true,
+   "low_tip_TE": -14.157062543307651,
+   "float_top_low": 2.071462139715873
+  },
+  {
+   "phi": 2,
+   "GZ_mm": 55.91761072557416,
+   "trim": 0.34151712793484706,
+   "ok": true,
+   "low_tip_TE": -19.320141209058665,
+   "float_top_low": -2.9901841330667045
+  },
+  {
+   "phi": 3,
+   "GZ_mm": 71.92210780478155,
+   "trim": 0.4920825328600931,
+   "ok": true,
+   "low_tip_TE": -24.62618115391856,
+   "float_top_low": -8.169069517347825
+  },
+  {
+   "phi": 5,
+   "GZ_mm": 84.49067300451355,
+   "trim": 0.6561474778094307,
+   "ok": true,
+   "low_tip_TE": -34.60716613644066,
+   "float_top_low": -18.11640134835621
+  },
+  {
+   "phi": 7.5,
+   "GZ_mm": 86.88459880517411,
+   "trim": 0.7427985953162587,
+   "ok": true,
+   "low_tip_TE": -46.28734693348331,
+   "float_top_low": -29.959165825227675
+  },
+  {
+   "phi": 10,
+   "GZ_mm": 85.72686612101424,
+   "trim": 0.7756701577959838,
+   "ok": true,
+   "low_tip_TE": -57.566862054455754,
+   "float_top_low": -41.51105507432756
+  },
+  {
+   "phi": 12.5,
+   "GZ_mm": 83.47585569866433,
+   "trim": 0.7905039683869296,
+   "ok": true,
+   "low_tip_TE": -68.61936561125488,
+   "float_top_low": -52.891378498825866
+  },
+  {
+   "phi": 15,
+   "GZ_mm": 80.6758327748789,
+   "trim": 0.7960445228929369,
+   "ok": true,
+   "low_tip_TE": -79.47316351672828,
+   "float_top_low": -64.11463357306054
+  },
+  {
+   "phi": 20,
+   "GZ_mm": 74.16406687284496,
+   "trim": 0.7911204538555306,
+   "ok": true,
+   "low_tip_TE": -100.59530233252207,
+   "float_top_low": -86.07982989765172
+  },
+  {
+   "phi": 25,
+   "GZ_mm": 66.82471921120424,
+   "trim": 0.7730998946778216,
+   "ok": true,
+   "low_tip_TE": -120.80818641142434,
+   "float_top_low": -107.25686429640365
+  },
+  {
+   "phi": 30,
+   "GZ_mm": 58.869197301737714,
+   "trim": 0.7457535258181124,
+   "ok": true,
+   "low_tip_TE": -139.94609234280233,
+   "float_top_low": -127.46722418591541
+  }
+ ],
+ "GM_T_mm": 1661.8018309903546,
+ "GM_L_mm": 554.9453913059803,
+ "heel_case": {
+  "asym_moment_Nm": 0.037905839999999996,
+  "wind_moment_Nm": 0.018,
+  "heel_asym_deg": 0.15359973810341684,
+  "heel_asym_plus_wind_deg": 0.22411934546777268,
+  "note": "asymmetric: 68 g of internal kit 20 mm off-centre + 10 g water in one wing tip; wind: 0.15 N beam gust at 120 mm"
+ },
+ "flooded_one_compartment": {
+  "M1": {
+   "heave": 10.906361620723894,
+   "trim_deg": -0.230579214580064,
+   "heel_deg": 0.0,
+   "min_deck": 46.013421335333476,
+   "min_hatch": 63.918032047391144,
+   "intakes": 48.97064190919396,
+   "low_tip": -8.888894292484988,
+   "float_top_low": 6.763616396842972,
+   "servo_low": 34.96863179632451,
+   "rod_exit_low": 34.96863179632451,
+   "survives": true
+  },
+  "M2": {
+   "heave": 13.899184411906251,
+   "trim_deg": -0.607311266735023,
+   "heel_deg": 0.0,
+   "min_deck": 43.08361417922711,
+   "min_hatch": 62.26953209126947,
+   "intakes": 46.1721969882923,
+   "low_tip": -8.585561475206609,
+   "float_top_low": 6.498660612586175,
+   "servo_low": 35.0376562298723,
+   "rod_exit_low": 35.0376562298723,
+   "survives": true
+  },
+  "M3": {
+   "heave": 7.707473614671501,
+   "trim_deg": 0.2143554464458686,
+   "heel_deg": 0.0,
+   "min_deck": 49.13471632553525,
+   "min_hatch": 64.46256191433702,
+   "intakes": 51.93662895819813,
+   "low_tip": -9.582990751413284,
+   "float_top_low": 6.7398165855307175,
+   "servo_low": 34.49644265993053,
+   "rod_exit_low": 34.49644265993053,
+   "survives": true
+  },
+  "M4": {
+   "heave": 1.4052189203516452,
+   "trim_deg": 1.1930491895078885,
+   "heel_deg": 0.0,
+   "min_deck": 55.25423912961503,
+   "min_hatch": 62.397205664582344,
+   "intakes": 57.71394961751587,
+   "low_tip": -11.843151633512017,
+   "float_top_low": 5.950542847521275,
+   "servo_low": 32.59109934871652,
+   "rod_exit_low": 32.59109934871652,
+   "survives": true
+  },
+  "M5": {
+   "heave": 6.69351729732667,
+   "trim_deg": 0.3552840058235486,
+   "heel_deg": 0.0,
+   "min_deck": 50.123380804309164,
+   "min_hatch": 64.27285124921339,
+   "intakes": 52.8760655354945,
+   "low_tip": -9.802085502950579,
+   "float_top_low": 6.732828180354879,
+   "servo_low": 34.32923553374238,
+   "rod_exit_low": 34.32923553374238,
+   "survives": true
+  },
+  "W0h": {
+   "heave": 8.670404423427359,
+   "trim_deg": 0.1353601932043937,
+   "heel_deg": 0.0,
+   "min_deck": 48.18581205550025,
+   "min_hatch": 64.17413691033643,
+   "intakes": 51.01531120721693,
+   "low_tip": -9.854749035445217,
+   "float_top_low": 6.349122203340054,
+   "servo_low": 34.195482939697335,
+   "rod_exit_low": 34.195482939697335,
+   "survives": true
+  }
+ },
+ "heel10_survey_mm": {
+  "deck centreline (min)": 50.67354931630728,
+  "H2 hatch seam (z 74)": 59.60894144704625,
+  "H3 hatch seam (z 74)": 57.415852736669365,
+  "H4 hatch seam (z 74)": 56.91496210528699,
+  "EDF intakes (deck)": 51.499267717818576,
+  "EDF outlets (centre)": 32.06673985612934,
+  "wing bottom LE (immersion -)": -9.317232414335546,
+  "wing bottom TE (immersion -)": -11.961804021771062,
+  "wing tip TE (port)": 33.59007707957825,
+  "wing tip TE (stbd)": -57.56686205445583,
+  "float top port": 51.38220670987856,
+  "float top stbd": -41.5110550743276,
+  "tail prop tip (lowest)": 116.07735199776708,
+  "keel at step (draft +)": 23.632550190269146,
+  "bow keel": 22.80054084802941,
+  "wing servos: lowest body corner (M3)": 32.50726340199187,
+  "wing servos: horn / rod (M3, z 44)": 29.544135857443607,
+  "rod exits / stuffing tubes (hull side, z 44)": 26.453481540137307,
+  "fin servos (elevator, lowest)": 66.91071484669673,
+  "outlet servo (M1, lowest)": 48.81347594780032,
+  "battery top (M3)": 48.84414015229872
+ },
+ "worst_flooded": {
+  "compartment": "M2",
+  "survey_mm": {
+   "deck centreline (min)": 43.08361417922711,
+   "H2 hatch seam (z 74)": 62.26953209126947,
+   "H3 hatch seam (z 74)": 63.74284628809288,
+   "H4 hatch seam (z 74)": 64.92997715172038,
+   "EDF intakes (deck)": 46.1721969882923,
+   "EDF outlets (centre)": 33.93192474549157,
+   "wing bottom LE (immersion -)": -10.67697206777446,
+   "wing bottom TE (immersion -)": -8.606379171344532,
+   "wing tip TE (port)": -8.585561475206609,
+   "wing tip TE (stbd)": -8.585561475206609,
+   "float top port": 6.498660612586175,
+   "float top stbd": 6.498660612586175,
+   "tail prop tip (lowest)": 123.6682743709201,
+   "keel at step (draft +)": 18.50623824928153,
+   "bow keel": 15.510004664932918,
+   "wing servos: lowest body corner (M3)": 37.97654125418005,
+   "wing servos: horn / rod (M3, z 44)": 35.0376562298723,
+   "rod exits / stuffing tubes (hull side, z 44)": 35.0376562298723,
+   "fin servos (elevator, lowest)": 75.8797579952243,
+   "outlet servo (M1, lowest)": 45.74046175627737,
+   "battery top (M3)": 53.96599507537047
+  }
+ },
+ "worst_flooded_heel10_survey_mm": {
+  "deck centreline (min)": 43.12074625086176,
+  "H2 hatch seam (z 74)": 56.208949101062196,
+  "H3 hatch seam (z 74)": 56.4663789356976,
+  "H4 hatch seam (z 74)": 56.67380441396498,
+  "EDF intakes (deck)": 44.25435521515875,
+  "EDF outlets (centre)": 27.02096635943351,
+  "wing bottom LE (immersion -)": -12.350530794049417,
+  "wing bottom TE (immersion -)": -11.98873940693425,
+  "wing tip TE (port)": 33.597466500173425,
+  "wing tip TE (stbd)": -57.567670428500435,
+  "float top port": 50.06274756009536,
+  "float top stbd": -42.83886816721991,
+  "tail prop tip (lowest)": 117.48788522205079,
+  "keel at step (draft +)": 22.426966346728744,
+  "bow keel": 15.706955605506879,
+  "wing servos: lowest body corner (M3)": 32.22778066199503,
+  "wing servos: horn / rod (M3, z 44)": 29.19718760569016,
+  "rod exits / stuffing tubes (hull side, z 44)": 26.10625534410846,
+  "fin servos (elevator, lowest)": 69.05558562085884,
+  "outlet servo (M1, lowest)": 43.76294986103997,
+  "battery top (M3)": 47.83801615506228
+ }
+}

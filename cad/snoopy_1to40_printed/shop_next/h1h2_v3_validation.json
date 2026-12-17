@@ -1,0 +1,515 @@
+{
+  "H1a_bow": {
+    "preview": "<repo>/cad/snoopy_1to40_printed/shop_next/H1a_bow_v3_preview.png",
+    "overhang": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/H1a_bow_v3_overhang.png",
+      "overhang_mm2": 391.4,
+      "longish_overhang_mm2": 228.6,
+      "n_faces": 802,
+      "n_total": 15716
+    },
+    "deck": {
+      "part_print_x_max": 31.98,
+      "n_bad": 26,
+      "bad": [
+        {
+          "z": 28.5,
+          "px_max": 23.89,
+          "drop": 8.09,
+          "missing": true
+        },
+        {
+          "z": 30.5,
+          "px_max": 23.51,
+          "drop": 8.47,
+          "missing": true
+        },
+        {
+          "z": 32.5,
+          "px_max": 23.14,
+          "drop": 8.84,
+          "missing": true
+        },
+        {
+          "z": 34.5,
+          "px_max": 22.82,
+          "drop": 9.16,
+          "missing": true
+        },
+        {
+          "z": 36.5,
+          "px_max": 22.51,
+          "drop": 9.47,
+          "missing": true
+        },
+        {
+          "z": 38.5,
+          "px_max": 22.23,
+          "drop": 9.75,
+          "missing": true
+        },
+        {
+          "z": 40.5,
+          "px_max": 22.01,
+          "drop": 9.97,
+          "missing": true
+        },
+        {
+          "z": 42.5,
+          "px_max": 21.79,
+          "drop": 10.19,
+          "missing": true
+        },
+        {
+          "z": 44.5,
+          "px_max": 21.58,
+          "drop": 10.4,
+          "missing": true
+        },
+        {
+          "z": 46.5,
+          "px_max": 21.36,
+          "drop": 10.62,
+          "missing": true
+        },
+        {
+          "z": 48.5,
+          "px_max": 21.15,
+          "drop": 10.83,
+          "missing": true
+        },
+        {
+          "z": 50.5,
+          "px_max": 20.93,
+          "drop": 11.05,
+          "missing": true
+        }
+      ],
+      "n": 40,
+      "max_drop": 16.58
+    },
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1a_bow_PRINT_nose-up_centered_v3.stl",
+    "title": "H1a bow  x0\u201380  nose up, joint at x=80 on the bed",
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "step_volume_mm3": 18049.406310798473,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 15716,
+    "verts": 7856,
+    "watertight": true,
+    "stl_volume_mm3": 18065.347924589005,
+    "extents": [
+      63.96052551269531,
+      71.07894897460938,
+      79.99999989999995
+    ],
+    "bbox": [
+      [
+        -31.980262756347656,
+        -35.53947448730469,
+        1.0000005090660125e-07
+      ],
+      [
+        31.980262756347656,
+        35.53947448730469,
+        80.0
+      ]
+    ],
+    "valence": {
+      "2": 23574
+    },
+    "volume_cm3": 18.07,
+    "hyper_pla_g": 22.4,
+    "lwpla_g": 11.2,
+    "centroid_print": [
+      5.382035754245187,
+      -0.016920463168329444,
+      27.49390181236548
+    ],
+    "centroid_assy": [
+      52.522314776154985,
+      -0.01587517065900399,
+      71.88830914335634
+    ],
+    "sections": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/H1a_bow_v3_sections.png",
+      "n": 60,
+      "open_or_missing": [],
+      "min_robust": 0.8,
+      "min_raw": 0.32,
+      "median_robust": 1.12
+    },
+    "n_open_slices": 0,
+    "open_slices": []
+  },
+  "H1b_edf_camera": {
+    "preview": "<repo>/cad/snoopy_1to40_printed/shop_next/H1b_edf_camera_v3_preview.png",
+    "overhang": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/H1b_edf_camera_v3_overhang.png",
+      "overhang_mm2": 3410.8,
+      "longish_overhang_mm2": 2373.4,
+      "n_faces": 6099,
+      "n_total": 84988
+    },
+    "deck": {
+      "part_print_x_max": 76.24,
+      "n_bad": 70,
+      "bad": [
+        {
+          "z": 0.5,
+          "px_max": 26.69,
+          "drop": 49.55,
+          "missing": true
+        },
+        {
+          "z": 2.5,
+          "px_max": 27.55,
+          "drop": 48.68,
+          "missing": true
+        },
+        {
+          "z": 4.5,
+          "px_max": 28.36,
+          "drop": 47.88,
+          "missing": true
+        },
+        {
+          "z": 6.5,
+          "px_max": 29.15,
+          "drop": 47.08,
+          "missing": true
+        },
+        {
+          "z": 8.5,
+          "px_max": 29.95,
+          "drop": 46.29,
+          "missing": true
+        },
+        {
+          "z": 10.5,
+          "px_max": 30.74,
+          "drop": 45.5,
+          "missing": true
+        },
+        {
+          "z": 12.5,
+          "px_max": 31.57,
+          "drop": 44.67,
+          "missing": true
+        },
+        {
+          "z": 14.5,
+          "px_max": 32.43,
+          "drop": 43.81,
+          "missing": true
+        },
+        {
+          "z": 16.5,
+          "px_max": 33.29,
+          "drop": 42.94,
+          "missing": true
+        },
+        {
+          "z": 18.5,
+          "px_max": 34.19,
+          "drop": 42.04,
+          "missing": true
+        },
+        {
+          "z": 20.5,
+          "px_max": 35.09,
+          "drop": 41.14,
+          "missing": true
+        },
+        {
+          "z": 22.5,
+          "px_max": 35.99,
+          "drop": 40.24,
+          "missing": true
+        }
+      ],
+      "n": 80,
+      "max_drop": 49.55
+    },
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1b_edf_PRINT_fwd-joint-down_centered_v3.stl",
+    "title": "H1b EDF/camera  x80\u2013240  fwd joint (H1a mate) on the bed",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "step_volume_mm3": 109967.4516965789,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 84988,
+    "verts": 42458,
+    "watertight": true,
+    "stl_volume_mm3": 110026.45158824018,
+    "extents": [
+      152.47103881835938,
+      106.37789916992188,
+      159.99999989999995
+    ],
+    "bbox": [
+      [
+        -76.23553466796875,
+        -53.18894958496094,
+        1.0000005090660125e-07
+      ],
+      [
+        76.23550415039062,
+        53.18894958496094,
+        160.0
+      ]
+    ],
+    "valence": {
+      "2": 127482
+    },
+    "volume_cm3": 110.03,
+    "hyper_pla_g": 136.4,
+    "lwpla_g": 68.2,
+    "centroid_print": [
+      -17.397477533843837,
+      0.03741063612023046,
+      84.97970789069345
+    ],
+    "centroid_assy": [
+      164.9741394039016,
+      0.02978267850161338,
+      78.4198962980332
+    ],
+    "sections": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/H1b_edf_camera_v3_sections.png",
+      "n": 100,
+      "open_or_missing": [],
+      "min_robust": 0.32,
+      "min_raw": 0.32,
+      "median_robust": 1.22
+    },
+    "n_open_slices": 0,
+    "open_slices": []
+  },
+  "H2_battery_avionics_bay": {
+    "preview": "<repo>/cad/snoopy_1to40_printed/shop_next/H2_battery_avionics_bay_v3_preview.png",
+    "overhang": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/H2_battery_avionics_bay_v3_overhang.png",
+      "overhang_mm2": 770.8,
+      "longish_overhang_mm2": 558.0,
+      "n_faces": 1605,
+      "n_total": 17868
+    },
+    "deck": {
+      "part_print_x_max": 69.93,
+      "n_bad": 0,
+      "bad": [],
+      "n": 108,
+      "max_drop": 7.39
+    },
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H2_battery_PRINT_fwd-joint-down_centered_v3.stl",
+    "title": "H2 battery bay  x240\u2013456  fwd joint (H1 mate) on the bed, chevron hatch",
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "step_volume_mm3": 105610.43559052375,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 17868,
+    "verts": 8928,
+    "watertight": true,
+    "stl_volume_mm3": 105802.39978595334,
+    "extents": [
+      139.86468505859375,
+      89.25,
+      215.99999989999995
+    ],
+    "bbox": [
+      [
+        -69.9322738647461,
+        -44.625,
+        1.0000005090660125e-07
+      ],
+      [
+        69.93241119384766,
+        44.625,
+        216.0
+      ]
+    ],
+    "valence": {
+      "2": 26802
+    },
+    "volume_cm3": 105.8,
+    "hyper_pla_g": 131.2,
+    "lwpla_g": 65.6,
+    "centroid_print": [
+      -2.165879658119473,
+      0.06107179008970777,
+      108.22499096477758
+    ],
+    "centroid_assy": [
+      348.1259772713782,
+      0.03981322806631063,
+      59.575439725714254
+    ],
+    "sections": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/H2_battery_avionics_bay_v3_sections.png",
+      "n": 128,
+      "open_or_missing": [],
+      "min_robust": 1.12,
+      "min_raw": 0.58,
+      "median_robust": 1.22
+    },
+    "n_open_slices": 0,
+    "open_slices": []
+  },
+  "LID_battery_hatch": {
+    "preview": "<repo>/cad/snoopy_1to40_printed/shop_next/LID_battery_hatch_v3_preview.png",
+    "overhang": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/LID_battery_hatch_v3_overhang.png",
+      "overhang_mm2": 7902.8,
+      "longish_overhang_mm2": 7646.7,
+      "n_faces": 606,
+      "n_total": 2932
+    },
+    "deck": null,
+    "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_LID_battery_hatch_PRINT_outer-down_centered_ver2.stl",
+    "title": "H2 battery lid  chevron outline, outer skin on the bed",
+    "up": [
+      0,
+      0,
+      -1
+    ],
+    "step_volume_mm3": 12506.870795181028,
+    "step_valid": true,
+    "n_solids": 1,
+    "faces": 2932,
+    "verts": 1464,
+    "watertight": true,
+    "stl_volume_mm3": 12518.253952625295,
+    "extents": [
+      181.5,
+      65.5,
+      7.4980027795318165
+    ],
+    "bbox": [
+      [
+        -90.75,
+        -32.75,
+        7.461304630851373e-05
+      ],
+      [
+        90.75,
+        32.75,
+        7.498077392578125
+      ]
+    ],
+    "valence": {
+      "2": 4398
+    },
+    "volume_cm3": 12.52,
+    "hyper_pla_g": 15.5,
+    "lwpla_g": 7.8,
+    "centroid_print": [
+      -1.642879799602871,
+      1.7822277380982113e-08,
+      2.8201227062657375
+    ],
+    "centroid_assy": [
+      347.3112348747089,
+      -7.083649951388465e-05,
+      124.68960856461942
+    ],
+    "sections": {
+      "png": "<repo>/cad/snoopy_1to40_printed/shop_next/LID_battery_hatch_v3_sections.png",
+      "n": 7,
+      "open_or_missing": [],
+      "min_robust": 0.68,
+      "min_raw": 0.68,
+      "median_robust": 0.68
+    },
+    "n_open_slices": 0,
+    "open_slices": []
+  },
+  "mass_cg": {
+    "new_volumes_cm3": {
+      "H1": 128.1,
+      "H1a": 18.07,
+      "H1b": 110.03,
+      "H2": 105.8,
+      "LID": 12.52,
+      "pins": 0.449
+    },
+    "new_centroids_x": {
+      "H1": 149.1,
+      "H1a": 52.5,
+      "H1b": 165.0,
+      "H2": 348.1,
+      "LID": 347.3
+    },
+    "at_0p62": {
+      "rho": 0.62,
+      "new_g": {
+        "H1": 79.4,
+        "H2": 65.6,
+        "LID": 7.8,
+        "pins": 0.6,
+        "three": 152.8
+      },
+      "old_g_at_rho": {
+        "H1": 55.9,
+        "H2": 50.6,
+        "LID": 6.6,
+        "three": 113.0
+      },
+      "delta_same_rho_g": 40.4,
+      "delta_parts": {
+        "H1": 23.6,
+        "H2": 15.0,
+        "LID": 1.2,
+        "pins": 0.6
+      }
+    },
+    "at_1p24": {
+      "rho": 1.24,
+      "new_g": {
+        "H1": 158.8,
+        "H2": 131.2,
+        "LID": 15.5,
+        "pins": 0.6,
+        "three": 305.6
+      },
+      "old_g_at_rho": {
+        "H1": 111.7,
+        "H2": 101.1,
+        "LID": 13.1,
+        "three": 226.0
+      },
+      "delta_same_rho_g": 80.2,
+      "delta_parts": {
+        "H1": 47.1,
+        "H2": 30.1,
+        "LID": 2.4,
+        "pins": 0.6
+      }
+    },
+    "aircraft_lwpla062": {
+      "old_m": 1362.9,
+      "old_x": 642.3,
+      "old_mac": 0.5,
+      "new_m": 1403.3,
+      "new_x": 630.2,
+      "new_mac": 0.45,
+      "target_x": 632.5,
+      "target_mac": 0.46,
+      "d_mass": 40.4,
+      "d_x": -12.1,
+      "d_mac_pts": -5.0
+    },
+    "note": "New CAD is 1.2 mm skin. Flight mass uses 0.62 g/cm3 on the new volumes. Hyper PLA fit-print masses use 1.24 g/cm3. Extra pins: 2xP4 + 1xP3 at x=80."
+  }
+}

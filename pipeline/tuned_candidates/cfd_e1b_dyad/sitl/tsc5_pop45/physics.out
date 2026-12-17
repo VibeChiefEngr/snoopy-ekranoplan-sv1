@@ -1,0 +1,5 @@
+physics: waiting for SITL on UDP 9002
+launch at t=21.2
+release at t=21.9
+scenario end
+strikes {'float_R_fwd': 21955, 'float_R_aft': 2586, 'float_L_fwd': 21357, 'float_L_aft': 2361, 'keel_aft': 17556, 'keel_cg': 18} wall 63.7

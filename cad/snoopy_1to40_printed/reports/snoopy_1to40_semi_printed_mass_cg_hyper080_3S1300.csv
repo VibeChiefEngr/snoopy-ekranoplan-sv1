@@ -1,0 +1,77 @@
+item,group,qty,mass_g,x_mm,y_mm,z_mm,grade,note
+"wing FC (SpeedyBee F405 WING MINI class, PDB + BEC + current sensor)",avionics,1,22.0,283.0,0.0,48.0,A,class mass 18-25 g
+5 V 5 A UBEC (servos),avionics,1,10.0,690.0,0.0,40.0,A,class mass 7-12 g
+4-in-1 BLHeli_S 35 A ESC 20x20 (2 EDF + 2 contra rotors),avionics,1,9.0,283.0,0.0,42.0,A,class mass 7-10 g
+M10 GPS + compass (BN-180/M10Q class) under the hatch lid,avionics,1,8.0,420.0,0.0,100.0,A,
+ELRS receiver (RadioMaster RP1 class) + antenna,avionics,1,1.5,303.0,0.0,60.0,A,
+nose ballast (steel/lead in the bow tip pocket),ballast,1,42.7,60.0,0.0,25.0,calc,only if CG is aft of 51 % MAC with the pack at its front stop
+battery CNHL Black 3S 1300 mAh 100C (class),battery,1,118.0,358.0,0.0,38.0,A,(A) mass/dims ESTIMATE for the class (110-125 g); verify before buying
+XT60 pair + 2 velcro straps,battery,1,7.5,320.0,0.0,40.0,A,
+RunCam Thumb Pro 4K on the H1 deck saddle + microSD,camera,1,16.8,205.0,0.0,137.5,B,
+"glue for permanent joints (hull, fin, floats, stub): ~8 g medium CA / 5-min epoxy",fasteners,1,8.0,650.0,0.0,60.0,A,
+M3 nylon screws (2) + M3 heat-set inserts (2) + M2.5 motor screws (4) + servo screws,fasteners,1,4.0,600.0,0.0,40.0,A,
+"gasket tape (hatch), grease (bushings), sealant",fasteners,1,3.0,580.0,0.0,70.0,A,
+2 x steel aileron torque rod 2 mm x 506 mm (24.7 g/m),linkage hw,1,25.0,724.1,0.0,7.5,A,music wire; carbon is far too soft in torsion over this length
+pushrods 1.2 mm steel ~0.55 m + 6 clevises / Z-bends,linkage hw,1,7.9,820.0,0.0,120.0,A,
+2 mm carbon elevator spine 2 x 374 mm + 3 mm carbon rudder rod 140 mm,linkage hw,1,5.0,1150.0,0.0,260.0,A,
+2 x carbon flap torque tube 4/3 x 260 mm (8.5 g/m),linkage hw,1,4.4,716.7,0.0,5.5,A,
+FLa_float_nose,printed float,1,19.5,589.7,525.9,4.1,CAD,LW-PLA 24.3 cm3 x 1 @ 0.80 g/cm3
+FRa_float_nose,printed float,1,19.5,589.7,-525.9,4.1,CAD,LW-PLA 24.3 cm3 x 1 @ 0.80 g/cm3
+FRb_float_tail,printed float,1,8.8,727.2,-525.4,3.4,CAD,LW-PLA 11.0 cm3 x 1 @ 0.80 g/cm3
+FLb_float_tail,printed float,1,8.8,727.2,525.4,3.4,CAD,LW-PLA 11.0 cm3 x 1 @ 0.80 g/cm3
+H3_wing_stub_spar,printed hull,1,91.3,576.2,-0.0,48.3,CAD,LW-PLA 114.1 cm3 x 1 @ 0.80 g/cm3
+H4_wing_servo_bay,printed hull,1,79.3,797.4,0.1,53.0,CAD,LW-PLA 99.1 cm3 x 1 @ 0.80 g/cm3
+H1_bow_edf_camera,printed hull,1,72.1,155.5,0.0,72.6,CAD,LW-PLA 90.1 cm3 x 1 @ 0.80 g/cm3
+H2_battery_avionics_bay,printed hull,1,65.3,347.8,0.1,56.7,CAD,LW-PLA 81.6 cm3 x 1 @ 0.80 g/cm3
+H5_aft_fin_socket,printed hull,1,58.1,1015.8,0.0,73.7,CAD,LW-PLA 72.6 cm3 x 1 @ 0.80 g/cm3
+LID_battery_hatch,printed hull,1,8.5,345.3,-0.0,124.6,CAD,LW-PLA 10.6 cm3 x 1 @ 0.80 g/cm3
+LID_servo_hatch,printed hull,1,2.6,729.3,-0.0,122.0,CAD,LW-PLA 3.3 cm3 x 1 @ 0.80 g/cm3
+PETG_battery_cradle_avionics_deck,printed internal,1,30.4,352.0,0.0,26.9,CAD,PETG 28.2 cm3 x 1 @ 1.08 g/cm3
+PETG_battery_shoe,printed internal,1,12.0,361.1,0.3,30.6,CAD,PETG 11.1 cm3 x 1 @ 1.08 g/cm3
+PETG_wing_key_L,printed internal,1,4.8,643.3,49.4,14.8,CAD,PETG 4.5 cm3 x 1 @ 1.08 g/cm3
+PETG_wing_key_R,printed internal,1,4.8,643.3,-49.4,14.8,CAD,PETG 4.5 cm3 x 1 @ 1.08 g/cm3
+PETG_cam_bar_1,printed internal,1,1.3,290.8,-0.0,116.3,CAD,PETG 1.2 cm3 x 1 @ 1.08 g/cm3
+PETG_cam_bar_2,printed internal,1,1.3,407.2,-0.0,116.3,CAD,PETG 1.2 cm3 x 1 @ 1.08 g/cm3
+PETG_cam_bar_3,printed internal,1,1.0,708.0,-0.0,115.3,CAD,PETG 1.0 cm3 x 1 @ 1.08 g/cm3
+PETG_cam_knob_1,printed internal,1,0.8,290.8,-0.0,129.5,CAD,PETG 0.8 cm3 x 1 @ 1.08 g/cm3
+PETG_cam_knob_2,printed internal,1,0.8,407.2,-0.0,129.5,CAD,PETG 0.8 cm3 x 1 @ 1.08 g/cm3
+PETG_cam_knob_3,printed internal,1,0.8,708.0,-0.0,128.5,CAD,PETG 0.8 cm3 x 1 @ 1.08 g/cm3
+PETG_horn_aileron_L,printed internal,1,0.8,720.8,10.1,5.5,CAD,PETG 0.7 cm3 x 1 @ 1.08 g/cm3
+PETG_horn_aileron_R,printed internal,1,0.8,720.8,-10.1,5.5,CAD,PETG 0.7 cm3 x 1 @ 1.08 g/cm3
+PETG_horn_flap_R,printed internal,1,0.7,721.6,-24.1,5.5,CAD,PETG 0.6 cm3 x 1 @ 1.08 g/cm3
+PETG_horn_flap_L,printed internal,1,0.7,721.6,24.1,5.5,CAD,PETG 0.6 cm3 x 1 @ 1.08 g/cm3
+PIN_P4_D4x16,printed pins,21,5.0,632.5,0.0,0.1,CAD,PETG 0.2 cm3 x 21 @ 1.27 g/cm3
+PIN_P3_D3x12,printed pins,19,1.8,632.5,0.0,0.1,CAD,PETG 0.1 cm3 x 19 @ 1.27 g/cm3
+T0_fin_lower,printed tail,1,22.5,985.1,-0.3,144.0,CAD,LW-PLA 28.1 cm3 x 1 @ 0.80 g/cm3
+T0_fin_upper,printed tail,1,20.7,1088.0,0.3,226.7,CAD,LW-PLA 25.8 cm3 x 1 @ 0.80 g/cm3
+T0c_nacelle,printed tail,1,20.5,1052.2,0.0,311.5,CAD,LW-PLA 25.6 cm3 x 1 @ 0.80 g/cm3
+T1L_tailplane_inboard,printed tail,1,19.8,1220.7,70.9,268.7,CAD,LW-PLA 24.7 cm3 x 1 @ 0.80 g/cm3
+T1R_tailplane_inboard,printed tail,1,19.8,1220.7,-70.9,268.7,CAD,LW-PLA 24.7 cm3 x 1 @ 0.80 g/cm3
+T0b_stub_pylon,printed tail,1,19.4,1132.1,0.0,274.1,CAD,LW-PLA 24.2 cm3 x 1 @ 0.80 g/cm3
+T2L_tailplane_middle,printed tail,1,13.3,1322.6,189.3,278.2,CAD,LW-PLA 16.6 cm3 x 1 @ 0.80 g/cm3
+T2R_tailplane_middle,printed tail,1,13.3,1322.6,-189.3,278.2,CAD,LW-PLA 16.6 cm3 x 1 @ 0.80 g/cm3
+CR_rudder,printed tail,1,9.8,1140.4,0.3,195.2,CAD,LW-PLA 12.2 cm3 x 1 @ 0.80 g/cm3
+T3L_tailplane_outboard,printed tail,1,7.1,1420.2,304.4,287.1,CAD,LW-PLA 8.9 cm3 x 1 @ 0.80 g/cm3
+T3R_tailplane_outboard,printed tail,1,7.1,1420.2,-304.4,287.1,CAD,LW-PLA 8.9 cm3 x 1 @ 0.80 g/cm3
+E2R_elevator_outboard,printed tail,1,6.8,1418.1,-242.4,286.2,CAD,LW-PLA 8.5 cm3 x 1 @ 0.80 g/cm3
+E2L_elevator_outboard,printed tail,1,6.8,1418.1,242.4,286.2,CAD,LW-PLA 8.5 cm3 x 1 @ 0.80 g/cm3
+E1L_elevator_inboard,printed tail,1,5.5,1305.8,72.5,274.4,CAD,LW-PLA 6.9 cm3 x 1 @ 0.80 g/cm3
+E1R_elevator_inboard,printed tail,1,5.5,1305.8,-72.5,274.4,CAD,LW-PLA 6.9 cm3 x 1 @ 0.80 g/cm3
+W1L_wing_inboard,printed wing,1,84.4,613.4,148.0,14.4,CAD,LW-PLA 105.5 cm3 x 1 @ 0.80 g/cm3
+W1R_wing_inboard,printed wing,1,84.4,613.4,-148.0,14.4,CAD,LW-PLA 105.5 cm3 x 1 @ 0.80 g/cm3
+W2R_wing_outboard,printed wing,1,63.8,649.2,-382.2,12.4,CAD,LW-PLA 79.8 cm3 x 1 @ 0.80 g/cm3
+W2L_wing_outboard,printed wing,1,63.8,649.2,382.2,12.4,CAD,LW-PLA 79.8 cm3 x 1 @ 0.80 g/cm3
+CAR_aileron,printed wing,1,8.9,752.5,-395.6,3.8,CAD,LW-PLA 11.2 cm3 x 1 @ 0.80 g/cm3
+CAL_aileron,printed wing,1,8.9,752.5,395.6,3.8,CAD,LW-PLA 11.2 cm3 x 1 @ 0.80 g/cm3
+CFR_flap,printed wing,1,5.9,735.0,-217.4,4.5,CAD,LW-PLA 7.4 cm3 x 1 @ 0.80 g/cm3
+CFL_flap,printed wing,1,5.9,735.0,217.4,4.5,CAD,LW-PLA 7.4 cm3 x 1 @ 0.80 g/cm3
+Himax CR2805-1430 contra + APC 6x4E/6x4EP,propulsion,1,73.0,933.0,0.0,311.2,A,h3 position x1.5; contra assembly mass is an estimate
+2 x AEO RC Power-X 30 mm EDF 8000Kv (fixed outlets),propulsion,1,51.6,161.0,0.0,75.0,V,turbines-rc listing 25.8 g each
+"EMAX ES08MA II aileron (both, torque rod)",servos,1,12.9,718.0,0.0,72.0,V,
+"EMAX ES08MA II flap (both, torque tube)",servos,1,12.9,746.0,0.0,72.0,V,
+EMAX ES08MA II rudder (lower fin pocket),servos,1,12.9,994.6,0.0,145.0,V,
+EMAX ES08MA II elevator (upper fin pocket),servos,1,12.9,1109.4,0.0,240.0,V,
+carbon spar tube 8/6 x 792 mm (34 g/m),structure hw,1,26.9,584.8,0.0,17.2,A,
+2 x carbon tail spar 4/2 x 262 mm (14.6 g/m),structure hw,1,7.7,1207.6,0.0,271.5,A,
+"wiring: 4 x 3 tail phase leads 20 AWG ~0.75 m, EDF leads 18 AWG, pack lead 14 AWG, servo/GPS/RX leads, bullets, shrink",wiring,1,80.0,600.0,0.0,80.0,A,bottom-up estimate ~66 g + 20 % (the scale-study harness scaling gave 120 g: conservative case)
+TOTAL,,,1609.1,642.3,0.01,85.0,,CG 0.500 MAC; battery centre x 358

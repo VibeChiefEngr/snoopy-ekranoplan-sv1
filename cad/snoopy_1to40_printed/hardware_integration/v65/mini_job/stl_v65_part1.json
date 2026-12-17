@@ -1,0 +1,82 @@
+[
+ {
+  "name": "H2_battery_avionics_bay_v65",
+  "stl": "snoopy_1to40_H2_battery_avionics_bay_PRINT_fwd-joint-down_centered_v65.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   139.38,
+   89.25,
+   204.0
+  ],
+  "zmin": 1.0000050565395213e-07,
+  "vol_cm3": 100.406
+ },
+ {
+  "name": "H4a_servo_bay_v65",
+  "stl": "snoopy_1to40_H4a_servo_bay_PRINT_fwd-joint-down_centered_v65.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   139.12,
+   99.25,
+   115.0
+  ],
+  "zmin": 1.0000155725720106e-07,
+  "vol_cm3": 88.438
+ },
+ {
+  "name": "W1L_wing_inboard_v65",
+  "stl": "snoopy_1to40_W1L_wing_inboard_PRINT_root-down_centered_v65.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "zmin": 1.0000797345810497e-07,
+  "vol_cm3": 139.904
+ },
+ {
+  "name": "W1R_wing_inboard_v65",
+  "stl": "snoopy_1to40_W1R_wing_inboard_PRINT_root-down_centered_v65.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "zmin": 1.0001747341448208e-07,
+  "vol_cm3": 139.904
+ }
+]

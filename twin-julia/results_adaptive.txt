@@ -1,0 +1,4 @@
+calm pond  sched=false min clearance 15.1 mm, mean 50.0 mm, mean L/D 12.01, final h_cmd 50.0 mm, Hs_est 0.0 mm gust_est 0.00
+calm pond  sched=true  min clearance 15.1 mm, mean 54.2 mm, mean L/D 11.84, final h_cmd 56.2 mm, Hs_est 3.5 mm gust_est 0.10
+light chop + gusty sched=false min clearance 9.9 mm, mean 50.0 mm, mean L/D 12.02, final h_cmd 50.0 mm, Hs_est 0.0 mm gust_est 0.80
+light chop + gusty sched=true  min clearance 34.7 mm, mean 68.5 mm, mean L/D 11.39, final h_cmd 70.9 mm, Hs_est 16.5 mm gust_est 0.11

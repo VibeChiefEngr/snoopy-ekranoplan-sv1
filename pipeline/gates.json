@@ -1,0 +1,821 @@
+{
+ "_doc": "Pass/fail gates. op: >= <= == != between(lo,hi) ; severity: fail (blocks the next tier) | warn (reported). Edit thresholds here; baselines come from baselines/v6.6/metrics.json.",
+ "gates": [
+  {
+   "id": "mass_band",
+   "tier": "fast",
+   "metric": "mass_kg",
+   "op": "between",
+   "value": [
+    1.5,
+    2.0
+   ],
+   "severity": "fail",
+   "desc": "all-up mass sane (design 1.78 kg; v6.6 7x5)"
+  },
+  {
+   "id": "mass_target",
+   "tier": "fast",
+   "metric": "mass_kg",
+   "op": "<=",
+   "value": 1.85,
+   "severity": "warn",
+   "desc": "AUW <= 1.85 kg (heavier eats takeoff margin)"
+  },
+  {
+   "id": "cg_band",
+   "tier": "fast",
+   "metric": "cg_pct_mac",
+   "op": "between",
+   "value": [
+    43.0,
+    47.0
+   ],
+   "severity": "fail",
+   "desc": "CG within 43-47 % MAC (target 45)"
+  },
+  {
+   "id": "cg_lateral",
+   "tier": "fast",
+   "metric": "cg_y_mm",
+   "op": "abs<=",
+   "value": 3.0,
+   "severity": "fail",
+   "desc": "lateral CG offset <= 3 mm"
+  },
+  {
+   "id": "ballast_max",
+   "tier": "fast",
+   "metric": "ballast_g",
+   "op": "<=",
+   "value": 60.0,
+   "severity": "fail",
+   "desc": "nose ballast needed to reach target CG fits the 60 g pod"
+  },
+  {
+   "id": "ballast_warn",
+   "tier": "fast",
+   "metric": "ballast_g",
+   "op": "<=",
+   "value": 50.0,
+   "severity": "warn",
+   "desc": "ballast creeping up: dead weight"
+  },
+  {
+   "id": "mass_stale",
+   "tier": "fast",
+   "metric": "mass_csv_stale",
+   "op": "==",
+   "value": false,
+   "severity": "warn",
+   "desc": "CAD sources changed but the item-level mass CSV was not re-exported (CG/mass may be stale)"
+  },
+  {
+   "id": "sm_85",
+   "tier": "fast",
+   "metric": "static_margin_85mm",
+   "op": ">=",
+   "value": 0.08,
+   "severity": "fail",
+   "desc": "static margin (stick fixed, GE incl.) >= 8 % MAC at 85 mm"
+  },
+  {
+   "id": "sm_85_hi",
+   "tier": "fast",
+   "metric": "static_margin_85mm",
+   "op": "<=",
+   "value": 0.55,
+   "severity": "warn",
+   "desc": "static margin <= 55 % (over-stable = trim/maneuver authority loss)"
+  },
+  {
+   "id": "sm_hc02",
+   "tier": "fast",
+   "metric": "static_margin_hc0.2",
+   "op": ">=",
+   "value": 0.08,
+   "severity": "fail",
+   "desc": "static margin at h/c 0.2"
+  },
+  {
+   "id": "sm_hc03",
+   "tier": "fast",
+   "metric": "static_margin_hc0.3",
+   "op": ">=",
+   "value": 0.08,
+   "severity": "fail",
+   "desc": "static margin at h/c 0.3"
+  },
+  {
+   "id": "sm_hc05",
+   "tier": "fast",
+   "metric": "static_margin_hc0.5",
+   "op": ">=",
+   "value": 0.08,
+   "severity": "fail",
+   "desc": "static margin at h/c 0.5"
+  },
+  {
+   "id": "trim_de",
+   "tier": "fast",
+   "metric": "trim_de_frac_of_travel_85mm",
+   "op": "<=",
+   "value": 0.6,
+   "severity": "fail",
+   "desc": "trim elevator <= 60 % of travel at 85 mm / 12.5 m/s"
+  },
+  {
+   "id": "trim_de_warn",
+   "tier": "fast",
+   "metric": "trim_de_frac_of_travel_85mm",
+   "op": "<=",
+   "value": 0.4,
+   "severity": "warn",
+   "desc": "trim elevator <= 40 % of travel (keeps manoeuvre authority)"
+  },
+  {
+   "id": "trim_stall",
+   "tier": "fast",
+   "metric": "trim_alpha_to_stall_deg_85mm",
+   "op": ">=",
+   "value": 3.0,
+   "severity": "fail",
+   "desc": "trim alpha >= 3 deg below stall"
+  },
+  {
+   "id": "trim_thrust",
+   "tier": "fast",
+   "metric": "trim_thrust_margin_85mm",
+   "op": ">=",
+   "value": 1.5,
+   "severity": "fail",
+   "desc": "max thrust / cruise drag >= 1.5"
+  },
+  {
+   "id": "nose_up_auth",
+   "tier": "fast",
+   "metric": "nose_up_alpha_margin_vs_trim_deg",
+   "op": ">=",
+   "value": 2.0,
+   "severity": "warn",
+   "desc": "full-up elevator adds >= 2 deg alpha over trim"
+  },
+  {
+   "id": "ail_auth",
+   "tier": "fast",
+   "metric": "aileron_authority_ratio",
+   "op": ">=",
+   "value": 1.0,
+   "severity": "fail",
+   "desc": "roll power / roll power needed for the 45 deg pop-up at <= 50 % travel"
+  },
+  {
+   "id": "ail_auth_warn",
+   "tier": "fast",
+   "metric": "aileron_authority_ratio",
+   "op": ">=",
+   "value": 1.5,
+   "severity": "warn",
+   "desc": "aileron authority margin >= 1.5"
+  },
+  {
+   "id": "cn_beta_positive",
+   "tier": "fast",
+   "metric": "cn_beta_85mm",
+   "op": ">=",
+   "value": 0.02,
+   "severity": "fail",
+   "desc": "directional (weathercock) stability Cn_beta >= 0.02 at 85 mm (of-record: OpenFOAM sideslip 2026-12-06, inputs/laterals_cfd.json; VLM raw is cn_beta_vlm_85mm)",
+   "note": "OpenFOAM as-built tail 13 m/s h_w 85 mm alpha 3 one-sided +5 deg: Cn_b +0.104 (band 0.08-0.13). The VLM value remains ~ -0.007 because the lattice has no hull/pylon side area."
+  },
+  {
+   "id": "aero_what_if_off",
+   "tier": "fast",
+   "metric": "aero_what_if_active",
+   "op": "==",
+   "value": false,
+   "severity": "warn",
+   "desc": "no what-if derivative override active (results are CAD/VLM-derived only)"
+  },
+  {
+   "id": "cg_aft_limit",
+   "tier": "fast",
+   "metric": "cg_pct_mac",
+   "op": "<=",
+   "value": 54.0,
+   "severity": "fail",
+   "desc": "CG <= 54 % MAC (Dyad v4: height-pitch mode goes unstable at CG 54-55 % MAC and h/c <= 0.35)"
+  },
+  {
+   "id": "cg_aft_warn",
+   "tier": "fast",
+   "metric": "cg_pct_mac",
+   "op": "<=",
+   "value": 50.0,
+   "severity": "warn",
+   "desc": "CG <= 50 % MAC (keep margin to the Dyad v4 aft stability limit)"
+  },
+  {
+   "id": "takeoff_nose_down",
+   "tier": "fast",
+   "metric": "takeoff_moment_over_hullfit_limit",
+   "op": "<=",
+   "value": 1.0,
+   "severity": "fail",
+   "desc": "full-throttle static nose-down moment (T_static x thrust line above CG) <= the largest moment for which the Dyad v4 hydrostatics keep a floating equilibrium inside the hull-fit range",
+   "known_open": "Dyad v4: thrust line 0.224 m above the CG leaves no floating equilibrium above ~0.70 throttle (bow digs in at ~0.2 s). v6.6 has the same geometry (0.23 m). The Julia EDF-assist takeoff model (planing lift, water-drag moment, EDF jets) does NOT nose in; hardware confirmation or a lower thrust line / forward ballast would close it; gate NOT loosened"
+  },
+  {
+   "id": "rud_xwind",
+   "tier": "fast",
+   "metric": "rudder_crosswind_beta_deg",
+   "op": ">=",
+   "value": 5.0,
+   "severity": "warn",
+   "desc": "rudder can hold >= 5 deg sideslip"
+  },
+  {
+   "id": "deriv_sanity",
+   "tier": "fast",
+   "metric": "sanity_fails",
+   "op": "==",
+   "value": 0,
+   "severity": "fail",
+   "desc": "derivative signs / magnitudes / geometry cross-checks"
+  },
+  {
+   "id": "cl_da_strip",
+   "tier": "fast",
+   "metric": "cl_da_model_over_strip",
+   "op": "between",
+   "value": [
+    0.7,
+    1.4
+   ],
+   "severity": "warn",
+   "desc": "sim roll power vs strip theory from the CAD aileron geometry (flags a resize the stub ignores)"
+  },
+  {
+   "id": "float_gap_level",
+   "tier": "fast",
+   "metric": "float_gap_level_85mm_mm",
+   "op": ">=",
+   "value": 30.0,
+   "severity": "fail",
+   "desc": "float-to-water gap at level cruise (85 mm) >= 30 mm"
+  },
+  {
+   "id": "bank_limit_lazy",
+   "tier": "fast",
+   "metric": "max_bank_for_30mm_gap_85mm_deg",
+   "op": ">=",
+   "value": 2.6,
+   "severity": "warn",
+   "desc": "can bank >= 2.6 deg at 85 mm and keep 30 mm gap (lazy turn)"
+  },
+  {
+   "id": "sim_consts",
+   "tier": "fast",
+   "metric": "sim_const_mismatch",
+   "op": "==",
+   "value": 0,
+   "severity": "warn",
+   "desc": "sim model S/MAC/b still match the CAD wing"
+  },
+  {
+   "id": "openfoam_stale",
+   "tier": "fast",
+   "metric": "openfoam_rerun_needed",
+   "op": "==",
+   "value": false,
+   "severity": "warn",
+   "desc": "OpenFOAM tables are stale (aero geometry changed since they were run)"
+  },
+  {
+   "id": "dyad_stale",
+   "tier": "fast",
+   "metric": "dyad_prompts_stale",
+   "op": "==",
+   "value": 0,
+   "severity": "warn",
+   "desc": "Dyad prompts quote the current mass / Iyy"
+  },
+  {
+   "id": "sp_zeta",
+   "tier": "medium",
+   "metric": "worst_sp_zeta",
+   "op": ">=",
+   "value": 0.3,
+   "severity": "fail",
+   "desc": "short-period damping ratio >= 0.3 at all h/c"
+  },
+  {
+   "id": "dutch_zeta",
+   "tier": "medium",
+   "metric": "worst_dutch_zeta",
+   "op": ">=",
+   "value": 0.1,
+   "severity": "fail",
+   "desc": "Dutch-roll damping >= 0.1"
+  },
+  {
+   "id": "lat_stable",
+   "tier": "medium",
+   "metric": "n_unstable_lat_modes",
+   "op": "==",
+   "value": 0,
+   "severity": "fail",
+   "desc": "no unstable lateral mode (open loop)"
+  },
+  {
+   "id": "height_mode",
+   "tier": "medium",
+   "metric": "height_mode_zeta_min_hc>=0.3",
+   "op": ">=",
+   "value": 0.0,
+   "severity": "warn",
+   "desc": "open-loop GE height mode damped for h/c >= 0.3"
+  },
+  {
+   "id": "long_stable",
+   "tier": "medium",
+   "metric": "n_unstable_long_modes",
+   "op": "==",
+   "value": 0,
+   "severity": "warn",
+   "desc": "open-loop longitudinal modes stable at all h/c (h/c 0.2 height mode is expected to need the height hold)"
+  },
+  {
+   "id": "to_lift",
+   "tier": "medium",
+   "metric": "to_all_lift",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "all Julia takeoff cases lift off"
+  },
+  {
+   "id": "to_nose",
+   "tier": "medium",
+   "metric": "to_any_nose_in",
+   "op": "==",
+   "value": false,
+   "severity": "fail",
+   "desc": "no nose-in (porpoise) in any takeoff case"
+  },
+  {
+   "id": "to_vlift",
+   "tier": "medium",
+   "metric": "to_Vlift_max_mps",
+   "op": "<=",
+   "value": 13.5,
+   "severity": "fail",
+   "desc": "liftoff speed <= 13.5 m/s in every case (target; stall in GE ~ 12 m/s)"
+  },
+  {
+   "id": "to_dist",
+   "tier": "medium",
+   "metric": "to_dist_max_m",
+   "op": "<=",
+   "value": 35.0,
+   "severity": "fail",
+   "desc": "takeoff run <= 35 m"
+  },
+  {
+   "id": "qt_gap",
+   "tier": "medium",
+   "metric": "qt_min_gap_mm",
+   "op": ">=",
+   "value": 30.0,
+   "severity": "fail",
+   "desc": "quick-turn float gap >= 30 mm at the nominal bank/height"
+  },
+  {
+   "id": "qt_ail",
+   "tier": "medium",
+   "metric": "qt_max_ail_frac",
+   "op": "<=",
+   "value": 0.6,
+   "severity": "fail",
+   "desc": "aileron <= 60 % of travel in the turn roll-in"
+  },
+  {
+   "id": "qt_thrust",
+   "tier": "medium",
+   "metric": "qt_min_thrust_margin",
+   "op": ">=",
+   "value": 1.3,
+   "severity": "fail",
+   "desc": "thrust margin >= 1.3 in the loaded turns"
+  },
+  {
+   "id": "qt_cl",
+   "tier": "medium",
+   "metric": "qt_max_CL_over_CLmax",
+   "op": "<=",
+   "value": 0.9,
+   "severity": "fail",
+   "desc": "turn CL <= 90 % CLmax"
+  },
+  {
+   "id": "qt_w5",
+   "tier": "medium",
+   "metric": "qt_tsc4_width_over_ref",
+   "op": "between",
+   "value": [
+    0.65,
+    1.35
+   ],
+   "severity": "warn",
+   "desc": "quick 20 deg turn width within 35 % of the SITL reference (regression proxy)"
+  },
+  {
+   "id": "qt_w2",
+   "tier": "medium",
+   "metric": "qt_tsc2_width_over_ref",
+   "op": "between",
+   "value": [
+    0.65,
+    1.35
+   ],
+   "severity": "warn",
+   "desc": "quick 5 deg turn width within 35 % of the SITL reference"
+  },
+  {
+   "id": "sitl_done",
+   "tier": "heavy",
+   "metric": "sitl_all_completed",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "all 5 SITL turns complete the 180 deg"
+  },
+  {
+   "id": "sitl_gap_fail",
+   "tier": "heavy",
+   "metric": "sitl_min_float_gap_mm",
+   "op": ">=",
+   "value": 25.0,
+   "severity": "fail",
+   "desc": "SITL min float gap >= 25 mm (hard)"
+  },
+  {
+   "id": "sitl_gap",
+   "tier": "heavy",
+   "metric": "sitl_min_float_gap_mm",
+   "op": ">=",
+   "value": 30.0,
+   "severity": "warn",
+   "desc": "SITL min float gap >= 30 mm (design margin)"
+  },
+  {
+   "id": "sitl_w4",
+   "tier": "heavy",
+   "metric": "sitl_tsc4_width_over_ref",
+   "op": "between",
+   "value": [
+    0.8,
+    1.25
+   ],
+   "severity": "warn",
+   "desc": "20 deg turn width within 25 % of the 2026-12-06 SITL reference"
+  },
+  {
+   "id": "sitl_w5",
+   "tier": "heavy",
+   "metric": "sitl_tsc5_width_over_ref",
+   "op": "between",
+   "value": [
+    0.8,
+    1.25
+   ],
+   "severity": "warn",
+   "desc": "45 deg pop-up width within 25 % of the reference"
+  },
+  {
+   "id": "actuator_model_of_record",
+   "tier": "fast",
+   "metric": "actuator_source",
+   "op": "==",
+   "value": "dyad",
+   "severity": "warn",
+   "desc": "servo numbers come from the Dyad model of record (warn while the INTERIM servo model is used; propulsion is checked separately)"
+  },
+  {
+   "id": "propulsion_model_of_record",
+   "tier": "fast",
+   "metric": "propulsion_source",
+   "op": "==",
+   "value": "dyad",
+   "severity": "warn",
+   "desc": "motor / EDF lags come from the Dyad propulsion model (s1_electrical step response)"
+  },
+  {
+   "id": "servo_bw_min",
+   "tier": "fast",
+   "metric": "servo_bw_hz",
+   "op": ">=",
+   "value": 2.0,
+   "severity": "fail",
+   "desc": "servo small-signal bandwidth >= 2 Hz"
+  },
+  {
+   "id": "servo_rate_min",
+   "tier": "fast",
+   "metric": "servo_rate_dps",
+   "op": ">=",
+   "value": 300,
+   "severity": "fail",
+   "desc": "servo slew rate >= 300 deg/s of horn travel"
+  },
+  {
+   "id": "motor_lag_max",
+   "tier": "fast",
+   "metric": "contra_lag_s",
+   "op": "<=",
+   "value": 0.3,
+   "severity": "warn",
+   "desc": "contra-rotating motor + prop thrust lag <= 0.3 s"
+  },
+  {
+   "id": "tune_ok",
+   "tier": "medium",
+   "metric": "tune_ok",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "Julia tuner found loop gains meeting its design rules for every loop"
+  },
+  {
+   "id": "tune_pm_min",
+   "tier": "medium",
+   "metric": "tune_pm_min_deg",
+   "op": ">=",
+   "value": 45.0,
+   "severity": "fail",
+   "desc": "phase margin >= 45 deg on every loop (design 55), all four h/c plants"
+  },
+  {
+   "id": "tune_gm_min",
+   "tier": "medium",
+   "metric": "tune_gm_min_db",
+   "op": ">=",
+   "value": 6.0,
+   "severity": "fail",
+   "desc": "gain margin >= 6 dB on every loop (design 9), all four h/c plants"
+  },
+  {
+   "id": "tune_bw_outer",
+   "tier": "medium",
+   "metric": "tune_bw_ratio_outer_max",
+   "op": "<=",
+   "value": 0.5,
+   "severity": "fail",
+   "desc": "outer-loop (attitude/height/speed) closed-loop bandwidth <= 0.5 x actuator bandwidth (\"well under\" the servo/motor)"
+  },
+  {
+   "id": "tune_bw_rate_warn",
+   "tier": "medium",
+   "metric": "tune_bw_ratio_rate_max",
+   "op": "<=",
+   "value": 0.5,
+   "severity": "warn",
+   "desc": "innermost rate-loop crossover <= 0.5 x servo bandwidth (the short period sits at ~0.45 x servo bw with a 4 Hz servo)"
+  },
+  {
+   "id": "tune_bw_rate_fail",
+   "tier": "medium",
+   "metric": "tune_bw_ratio_rate_max",
+   "op": "<=",
+   "value": 0.7,
+   "severity": "fail",
+   "desc": "innermost rate-loop crossover <= 0.7 x servo bandwidth"
+  },
+  {
+   "id": "tune_timedomain",
+   "tier": "medium",
+   "metric": "tune_timedomain_stable",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "time-domain roll/height/speed step stable on all plants WITH servo rate limit, travel and 50 Hz sampling"
+  },
+  {
+   "id": "tune_rate_sat",
+   "tier": "medium",
+   "metric": "tune_rate_sat_frac_max",
+   "op": "<=",
+   "value": 0.02,
+   "severity": "warn",
+   "desc": "servo rate-limited < 2 % of the time in the step tests"
+  },
+  {
+   "id": "tune_deflection",
+   "tier": "medium",
+   "metric": "tune_peak_deflection_max",
+   "op": "<=",
+   "value": 0.8,
+   "severity": "warn",
+   "desc": "peak surface deflection <= 80 % of travel in the step tests"
+  },
+  {
+   "id": "servo_vs_sp",
+   "tier": "medium",
+   "metric": "servo_bw_over_sp_wn",
+   "op": ">=",
+   "value": 3.0,
+   "severity": "warn",
+   "desc": "servo bandwidth >= 3x short-period natural frequency (otherwise the servo, not the airframe, limits the pitch loop)"
+  },
+  {
+   "id": "servo_sf_16",
+   "tier": "fast",
+   "metric": "servo_SF_min_16",
+   "op": ">=",
+   "value": 3.0,
+   "severity": "fail",
+   "desc": "ES08MA II (4.8 V stall) torque SF >= 3 on every channel at 16 m/s, thin-airfoil Ch",
+   "known_open": "elevator servo ES08MA II SF 2.9 @13 m/s / 1.9 @16 m/s (split study 2026-12-06): needs a stronger servo or longer horn; gate NOT loosened"
+  },
+  {
+   "id": "servo_sf_13",
+   "tier": "fast",
+   "metric": "servo_SF_min_13",
+   "op": ">=",
+   "value": 3.0,
+   "severity": "fail",
+   "desc": "same at 13 m/s cruise",
+   "known_open": "elevator servo ES08MA II SF 2.9 @13 m/s / 1.9 @16 m/s (split study 2026-12-06): needs a stronger servo or longer horn; gate NOT loosened"
+  },
+  {
+   "id": "servo_sf_flap13",
+   "tier": "fast",
+   "metric": "servo_SF_flap_13",
+   "op": ">=",
+   "value": 3.0,
+   "severity": "fail",
+   "desc": "flap servo torque SF >= 3 at 13 m/s (flaps retracted above 13 m/s [ASSUMED])"
+  },
+  {
+   "id": "servo_rate",
+   "tier": "fast",
+   "metric": "servo_rate_margin_min_16",
+   "op": ">=",
+   "value": 1.5,
+   "severity": "warn",
+   "desc": "surface rate at full hinge load >= 1.5 x demanded rate at 16 m/s"
+  },
+  {
+   "id": "servo_reach_ail",
+   "tier": "fast",
+   "metric": "servo_reach_pct_aileron_16",
+   "op": ">=",
+   "value": 100.0,
+   "severity": "fail",
+   "desc": "aileron reaches full commanded throw at 16 m/s (servo does not stall first)"
+  },
+  {
+   "id": "servo_reach_elev",
+   "tier": "fast",
+   "metric": "servo_reach_pct_elevator_16",
+   "op": ">=",
+   "value": 100.0,
+   "severity": "warn",
+   "desc": "elevator reaches full throw at 16 m/s"
+  },
+  {
+   "id": "dyad_hp_wn_nominal",
+   "tier": "medium",
+   "metric": "dx_hp_wn_diff_pct",
+   "op": "abs<=",
+   "value": 25.0,
+   "severity": "warn",
+   "desc": "height-pitch mode frequency within 25 % of Dyad v4 at the v3 nominal point (10 m/s, h 0.05 m)"
+  },
+  {
+   "id": "dyad_hp_wn_all",
+   "tier": "medium",
+   "metric": "dx_hp_wn_absdiff_pct_max",
+   "op": "<=",
+   "value": 25.0,
+   "severity": "warn",
+   "desc": "height-pitch mode frequency within 25 % of Dyad v4 at all six v3 points (V 10/12, h 0.05/0.073/0.12)"
+  },
+  {
+   "id": "dyad_hp_stable",
+   "tier": "medium",
+   "metric": "dx_all_stable_ours",
+   "op": "==",
+   "value": true,
+   "severity": "warn",
+   "desc": "open-loop longitudinal modes stable at every Dyad v4 check point (Dyad: stable everywhere in E1)"
+  },
+  {
+   "id": "dyad_np_diff",
+   "tier": "medium",
+   "metric": "dx_np_diff_pct_mac",
+   "op": "abs<=",
+   "value": 10.0,
+   "severity": "warn",
+   "desc": "neutral point within 10 % MAC of Dyad v4 at the nominal point (x_NP 72 % MAC)"
+  },
+  {
+   "id": "dyad_cg_onset",
+   "tier": "medium",
+   "metric": "dx_cg_onset_margin_vs_limit",
+   "op": "<=",
+   "value": 2.0,
+   "severity": "warn",
+   "desc": "our height-pitch instability onset is not LATER than Dyad v4 (54 % MAC at h/c <= 0.35): the model must not be more optimistic about aft CG"
+  },
+  {
+   "id": "tune_hp_zeta",
+   "tier": "medium",
+   "metric": "tune_hp_zeta_min",
+   "op": ">=",
+   "value": 0.3,
+   "severity": "fail",
+   "desc": "closed-loop height-pitch mode damping >= 0.3 on every 12.5 m/s plant (h/c 0.2-0.5 and the 85 mm cruise); the tuner explicitly searches pitch-rate P / K_TH / height gains for it"
+  },
+  {
+   "id": "tune_hp_zeta_v10",
+   "tier": "medium",
+   "metric": "tune_hp_zeta_v10",
+   "op": ">=",
+   "value": 0.3,
+   "severity": "fail",
+   "desc": "closed-loop height-pitch damping >= 0.3 at the Dyad v4 point (10 m/s, h/c 0.2, h 0.05 m; open loop zeta 0.02-0.03 at ~4.8 rad/s)",
+   "known_open": "with the Dyad servo (-3 dB 9.4 Hz) the pitch-rate gain is limited by the 50 Hz controller frame + servo delay (GM 6.5 dB at P x1.3): best inside the gates zeta ~0.18-0.2 (baseline SITL gains 0.06-0.09). Levers: faster control frame (100 Hz rate loop/Lua gave ~0.28 in a sensitivity run), more tail Mq (area/arm), or keep >= 12.5 m/s in ground effect; gate NOT loosened"
+  },
+  {
+   "id": "gust_w1_gap_fail",
+   "tier": "heavy",
+   "metric": "gust_w1_min_float_gap_mm",
+   "op": ">=",
+   "value": 25.0,
+   "severity": "fail",
+   "desc": "SITL 1 m/s 1-cosine vertical gust (H 2 m, +/-) in the 85 mm hold: min float gap >= 25 mm (Dyad B2 headless gave ~22 mm: FAIL)"
+  },
+  {
+   "id": "gust_w1_gap",
+   "tier": "heavy",
+   "metric": "gust_w1_min_float_gap_mm",
+   "op": ">=",
+   "value": 30.0,
+   "severity": "warn",
+   "desc": "1 m/s vertical gust float gap >= 30 mm (design margin)"
+  },
+  {
+   "id": "gust_w2_no_touch",
+   "tier": "heavy",
+   "metric": "gust_w2_min_float_gap_mm",
+   "op": ">=",
+   "value": 0.0,
+   "severity": "warn",
+   "desc": "2 m/s vertical gust: no water contact (info; no design gate yet)"
+  },
+  {
+   "id": "gust_no_touch",
+   "tier": "heavy",
+   "metric": "gust_any_touch",
+   "op": "==",
+   "value": false,
+   "severity": "fail",
+   "desc": "no float/hull contact in any 1-2 m/s gust case (hold, 5 deg turn, pop-up) with the default gains"
+  },
+  {
+   "id": "gust_no_capsize",
+   "tier": "heavy",
+   "metric": "gust_any_capsize",
+   "op": "==",
+   "value": false,
+   "severity": "fail",
+   "desc": "no capsize in any gust case"
+  },
+  {
+   "id": "chop15_gap",
+   "tier": "heavy",
+   "metric": "chop15_min_float_gap_mm",
+   "op": ">=",
+   "value": 10.0,
+   "severity": "warn",
+   "desc": "15 mm water chop: hold float gap >= 10 mm",
+   "id": "static_tw_soc30",
+   "tier": "fast",
+   "metric": "static_tw_soc30",
+   "op": ">=",
+   "value": 0.7,
+   "severity": "warn",
+   "desc": "static thrust-to-weight at 30 % SOC (tail unit + 2 EDFs, from the thrust tables) >= 0.70 (project rule of thumb; Dyad sizing verdict flagged 0.64)"
+  },
+  {
+   "id": "hump_margin_soc30",
+   "tier": "fast",
+   "metric": "hump_margin_nofoil_soc30",
+   "op": ">=",
+   "value": 1.5,
+   "severity": "warn",
+   "desc": "thrust at the hump speed (4.4 m/s) / 5.3 N hump drag (no foil) at 30 % SOC >= 1.5"
+  }
+ ]
+}

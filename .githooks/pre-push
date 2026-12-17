@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# pre-push: block the push if the OPSEC scan finds anything in the pushed commits (contents, paths, messages, ref names).
+set -euo pipefail
+root=$(git rev-parse --show-toplevel)
+exec python3 "$root/scripts/opsec_scan.py" --pre-push

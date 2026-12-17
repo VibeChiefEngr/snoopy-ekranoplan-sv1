@@ -1,0 +1,13 @@
+--- free-air rectangular AR=6, b=1 m ---
+CL_alpha = 4.309 /rad  (lifting-line 4.53, Helmbold; VLM literature ~4.3)
+CL=0.301 CDi=0.00470  e=1.023 (near-field force)
+--- induced drag ratio at equal CL (ground / free), rect AR 6 ---
+h/b=0.09  lattice 0.473   (16h/b)^2 form 0.675   33(h/b)^1.5 form 0.471   (CL ground 0.377, free 0.301)
+h/b=0.18  lattice 0.677   (16h/b)^2 form 0.892   33(h/b)^1.5 form 0.716   (CL ground 0.332, free 0.301)
+h/b=0.34  lattice 0.838   (16h/b)^2 form 0.967   33(h/b)^1.5 form 0.867   (CL ground 0.313, free 0.301)
+--- Snoopy wing alone, free air: mesh convergence ---
+ns=12 nc=3  N=  36  CL_alpha=3.988 /rad  x_ac=0.5777 m (23.4% MAC)
+ns=20 nc=5  N= 100  CL_alpha=3.912 /rad  x_ac=0.5768 m (23.1% MAC)
+ns=28 nc=6  N= 168  CL_alpha=3.877 /rad  x_ac=0.5764 m (22.9% MAC)
+ns=40 nc=8  N= 320  CL_alpha=3.851 /rad  x_ac=0.5762 m (22.8% MAC)
+Helmbold wing-alone slope, AR 4.34, 15 deg LE sweep: 3.942 /rad

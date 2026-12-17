@@ -1,0 +1,77 @@
+{
+  "new_volumes_cm3": {
+    "H1": 128.1,
+    "H1a": 18.07,
+    "H1b": 110.03,
+    "H2": 105.8,
+    "LID": 12.52,
+    "pins": 0.449
+  },
+  "new_centroids_x": {
+    "H1": 149.1,
+    "H1a": 52.5,
+    "H1b": 165.0,
+    "H2": 348.1,
+    "LID": 347.3
+  },
+  "at_0p62": {
+    "rho": 0.62,
+    "new_g": {
+      "H1": 79.4,
+      "H2": 65.6,
+      "LID": 7.8,
+      "pins": 0.6,
+      "three": 152.8
+    },
+    "old_g_at_rho": {
+      "H1": 55.9,
+      "H2": 50.6,
+      "LID": 6.6,
+      "three": 113.0
+    },
+    "delta_same_rho_g": 40.4,
+    "delta_parts": {
+      "H1": 23.6,
+      "H2": 15.0,
+      "LID": 1.2,
+      "pins": 0.6
+    }
+  },
+  "at_1p24": {
+    "rho": 1.24,
+    "new_g": {
+      "H1": 158.8,
+      "H2": 131.2,
+      "LID": 15.5,
+      "pins": 0.6,
+      "three": 305.6
+    },
+    "old_g_at_rho": {
+      "H1": 111.7,
+      "H2": 101.1,
+      "LID": 13.1,
+      "three": 226.0
+    },
+    "delta_same_rho_g": 80.2,
+    "delta_parts": {
+      "H1": 47.1,
+      "H2": 30.1,
+      "LID": 2.4,
+      "pins": 0.6
+    }
+  },
+  "aircraft_lwpla062": {
+    "old_m": 1362.9,
+    "old_x": 642.3,
+    "old_mac": 0.5,
+    "new_m": 1403.3,
+    "new_x": 630.2,
+    "new_mac": 0.45,
+    "target_x": 632.5,
+    "target_mac": 0.46,
+    "d_mass": 40.4,
+    "d_x": -12.1,
+    "d_mac_pts": -5.0
+  },
+  "note": "New CAD is 1.2 mm skin. Flight mass uses 0.62 g/cm3 on the new volumes. Hyper PLA fit-print masses use 1.24 g/cm3. Extra pins: 2xP4 + 1xP3 at x=80."
+}

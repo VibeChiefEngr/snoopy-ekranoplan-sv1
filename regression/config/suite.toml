@@ -1,0 +1,19 @@
+# Snoopy flight-controls regression suite: shared inputs and constants
+suite_version = "1.0.0"
+# read at RUNTIME (relative to this suite folder): latest CAD mass/CG roll-up
+mass_cg_json = "plant/data/sv1_mass_cg.json"
+derivatives_json = "plant/data/derivatives_v67_pipeline.json"
+contra_table = "plant/data/thrust_vs_airspeed.csv"
+contra_scale = 1.23                  # 6x4 table -> 7x5 props
+# V1 OpenFOAM cruise ground-effect calibration (10 m/s, jet off), 2026-12-11/12 CFD queue
+cfd_ge_h_mm = [10.0, 60.0, 164.0]
+cfd_ge_CL = [0.341, 0.241, 0.200]
+cfd_ge_LD = [8.68, 5.75, 4.64]
+x_ge_mac = 0.32                      # GE lift increment location: from CFD dCm/dCL (h10 -> h60) = 0.13 about 45 % MAC [DERIVED]
+# nominal cruise (default; --cruise h,v overrides). Single source of truth: config/control_tuned.toml [cruise]; these are the fallback.
+cruise_V = 14.0
+cruise_h = 0.110
+# contact points, body x fwd / y right / z down rel. CG, defined for z_cg = 78.4 mm above wing bottom (SITL physics model)
+pts_zref = 0.0784
+pts = [[-0.138, 0.534, 0.1003], [0.151, 0.534, 0.093], [-0.138, -0.534, 0.1003], [0.151, -0.534, 0.093], [0.0, 0.0, 0.0945], [-0.35, 0.0, 0.083], [0.50, 0.0, 0.070]]
+edf_y = 0.070                        # bow EDF lateral offset (m) [EST from CAD, y = 69.5 mm]

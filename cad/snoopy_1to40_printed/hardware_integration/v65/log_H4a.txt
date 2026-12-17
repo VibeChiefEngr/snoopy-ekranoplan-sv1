@@ -1,0 +1,3 @@
+rib 38.5 x 690.5 - 742.0 bore area 24.4
+rib -38.5 x 690.5 - 742.0 bore area 24.4
+H4a_servo_bay_v65 {'material': 'LWPLA', 'rho': 0.62, 'up': [1, 0, 0], 'vol_cm3': 88.065, 'mass_g': 54.6, 'centroid': [741.4, 0.07, 51.3], 'bbox': [690.0, -49.63, -16.13, 805.0, 49.63, 123.0], 'n_solids': 1, 'valid': True, 'source': 'shop_next/hull_v6_parts/H4a_servo_bay.step', 'note': 'v6.5: one fore-aft rib 1.2 thick at y +-38.5 under each wing-root stub floor (floor -> shelf / root skin, x 690.5-742), torque-tube bore re-opened; dV +0.68 cm3'}

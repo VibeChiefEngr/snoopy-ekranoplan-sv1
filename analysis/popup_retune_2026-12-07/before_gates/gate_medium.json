@@ -1,0 +1,367 @@
+{
+ "tier": "medium",
+ "status": "FAIL",
+ "fails": 1,
+ "warns": 5,
+ "rows": [
+  {
+   "id": "sp_zeta",
+   "tier": "medium",
+   "metric": "worst_sp_zeta",
+   "op": ">=",
+   "value": 0.3,
+   "severity": "fail",
+   "desc": "short-period damping ratio >= 0.3 at all h/c",
+   "actual": 0.553,
+   "result": "PASS"
+  },
+  {
+   "id": "dutch_zeta",
+   "tier": "medium",
+   "metric": "worst_dutch_zeta",
+   "op": ">=",
+   "value": 0.1,
+   "severity": "fail",
+   "desc": "Dutch-roll damping >= 0.1",
+   "actual": 0.071,
+   "result": "FAIL"
+  },
+  {
+   "id": "lat_stable",
+   "tier": "medium",
+   "metric": "n_unstable_lat_modes",
+   "op": "==",
+   "value": 0,
+   "severity": "fail",
+   "desc": "no unstable lateral mode (open loop)",
+   "actual": 0,
+   "result": "PASS"
+  },
+  {
+   "id": "height_mode",
+   "tier": "medium",
+   "metric": "height_mode_zeta_min_hc>=0.3",
+   "op": ">=",
+   "value": 0.0,
+   "severity": "warn",
+   "desc": "open-loop GE height mode damped for h/c >= 0.3",
+   "actual": 0.032,
+   "result": "PASS"
+  },
+  {
+   "id": "long_stable",
+   "tier": "medium",
+   "metric": "n_unstable_long_modes",
+   "op": "==",
+   "value": 0,
+   "severity": "warn",
+   "desc": "open-loop longitudinal modes stable at all h/c (h/c 0.2 height mode is expected to need the height hold)",
+   "actual": 1,
+   "result": "WARN"
+  },
+  {
+   "id": "to_lift",
+   "tier": "medium",
+   "metric": "to_all_lift",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "all Julia takeoff cases lift off",
+   "actual": true,
+   "result": "PASS"
+  },
+  {
+   "id": "to_nose",
+   "tier": "medium",
+   "metric": "to_any_nose_in",
+   "op": "==",
+   "value": false,
+   "severity": "fail",
+   "desc": "no nose-in (porpoise) in any takeoff case",
+   "actual": false,
+   "result": "PASS"
+  },
+  {
+   "id": "to_vlift",
+   "tier": "medium",
+   "metric": "to_Vlift_max_mps",
+   "op": "<=",
+   "value": 13.5,
+   "severity": "fail",
+   "desc": "liftoff speed <= 13.5 m/s in every case (target; stall in GE ~ 12 m/s)",
+   "actual": 13.19,
+   "result": "PASS"
+  },
+  {
+   "id": "to_dist",
+   "tier": "medium",
+   "metric": "to_dist_max_m",
+   "op": "<=",
+   "value": 35.0,
+   "severity": "fail",
+   "desc": "takeoff run <= 35 m",
+   "actual": 27.6,
+   "result": "PASS"
+  },
+  {
+   "id": "qt_gap",
+   "tier": "medium",
+   "metric": "qt_min_gap_mm",
+   "op": ">=",
+   "value": 30.0,
+   "severity": "fail",
+   "desc": "quick-turn float gap >= 30 mm at the nominal bank/height",
+   "actual": 39.1,
+   "result": "PASS"
+  },
+  {
+   "id": "qt_ail",
+   "tier": "medium",
+   "metric": "qt_max_ail_frac",
+   "op": "<=",
+   "value": 0.6,
+   "severity": "fail",
+   "desc": "aileron <= 60 % of travel in the turn roll-in",
+   "actual": 0.484,
+   "result": "PASS"
+  },
+  {
+   "id": "qt_thrust",
+   "tier": "medium",
+   "metric": "qt_min_thrust_margin",
+   "op": ">=",
+   "value": 1.3,
+   "severity": "fail",
+   "desc": "thrust margin >= 1.3 in the loaded turns",
+   "actual": 3.05,
+   "result": "PASS"
+  },
+  {
+   "id": "qt_cl",
+   "tier": "medium",
+   "metric": "qt_max_CL_over_CLmax",
+   "op": "<=",
+   "value": 0.9,
+   "severity": "fail",
+   "desc": "turn CL <= 90 % CLmax",
+   "actual": 0.785,
+   "result": "PASS"
+  },
+  {
+   "id": "qt_w5",
+   "tier": "medium",
+   "metric": "qt_tsc4_width_over_ref",
+   "op": "between",
+   "value": [
+    0.65,
+    1.35
+   ],
+   "severity": "warn",
+   "desc": "quick 20 deg turn width within 35 % of the SITL reference (regression proxy)",
+   "actual": 1.061,
+   "result": "PASS"
+  },
+  {
+   "id": "qt_w2",
+   "tier": "medium",
+   "metric": "qt_tsc2_width_over_ref",
+   "op": "between",
+   "value": [
+    0.65,
+    1.35
+   ],
+   "severity": "warn",
+   "desc": "quick 5 deg turn width within 35 % of the SITL reference",
+   "actual": 0.951,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_ok",
+   "tier": "medium",
+   "metric": "tune_ok",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "Julia tuner found loop gains meeting its design rules for every loop",
+   "actual": true,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_pm_min",
+   "tier": "medium",
+   "metric": "tune_pm_min_deg",
+   "op": ">=",
+   "value": 45.0,
+   "severity": "fail",
+   "desc": "phase margin >= 45 deg on every loop (design 55), all four h/c plants",
+   "actual": 57.3,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_gm_min",
+   "tier": "medium",
+   "metric": "tune_gm_min_db",
+   "op": ">=",
+   "value": 6.0,
+   "severity": "fail",
+   "desc": "gain margin >= 6 dB on every loop (design 9), all four h/c plants",
+   "actual": 6.8,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_bw_outer",
+   "tier": "medium",
+   "metric": "tune_bw_ratio_outer_max",
+   "op": "<=",
+   "value": 0.5,
+   "severity": "fail",
+   "desc": "outer-loop (attitude/height/speed) closed-loop bandwidth <= 0.5 x actuator bandwidth (\"well under\" the servo/motor)",
+   "actual": 0.082,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_bw_rate_warn",
+   "tier": "medium",
+   "metric": "tune_bw_ratio_rate_max",
+   "op": "<=",
+   "value": 0.5,
+   "severity": "warn",
+   "desc": "innermost rate-loop crossover <= 0.5 x servo bandwidth (the short period sits at ~0.45 x servo bw with a 4 Hz servo)",
+   "actual": 0.528,
+   "result": "WARN"
+  },
+  {
+   "id": "tune_bw_rate_fail",
+   "tier": "medium",
+   "metric": "tune_bw_ratio_rate_max",
+   "op": "<=",
+   "value": 0.7,
+   "severity": "fail",
+   "desc": "innermost rate-loop crossover <= 0.7 x servo bandwidth",
+   "actual": 0.528,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_timedomain",
+   "tier": "medium",
+   "metric": "tune_timedomain_stable",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "time-domain roll/height/speed step stable on all plants WITH servo rate limit, travel and 50 Hz sampling",
+   "actual": true,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_rate_sat",
+   "tier": "medium",
+   "metric": "tune_rate_sat_frac_max",
+   "op": "<=",
+   "value": 0.02,
+   "severity": "warn",
+   "desc": "servo rate-limited < 2 % of the time in the step tests",
+   "actual": 0,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_deflection",
+   "tier": "medium",
+   "metric": "tune_peak_deflection_max",
+   "op": "<=",
+   "value": 0.8,
+   "severity": "warn",
+   "desc": "peak surface deflection <= 80 % of travel in the step tests",
+   "actual": 0.433,
+   "result": "PASS"
+  },
+  {
+   "id": "servo_vs_sp",
+   "tier": "medium",
+   "metric": "servo_bw_over_sp_wn",
+   "op": ">=",
+   "value": 3.0,
+   "severity": "warn",
+   "desc": "servo bandwidth >= 3x short-period natural frequency (otherwise the servo, not the airframe, limits the pitch loop)",
+   "actual": 5.49,
+   "result": "PASS"
+  },
+  {
+   "id": "dyad_hp_wn_nominal",
+   "tier": "medium",
+   "metric": "dx_hp_wn_diff_pct",
+   "op": "abs<=",
+   "value": 25.0,
+   "severity": "warn",
+   "desc": "height-pitch mode frequency within 25 % of Dyad v4 at the v3 nominal point (10 m/s, h 0.05 m)",
+   "actual": -4.1,
+   "result": "PASS"
+  },
+  {
+   "id": "dyad_hp_wn_all",
+   "tier": "medium",
+   "metric": "dx_hp_wn_absdiff_pct_max",
+   "op": "<=",
+   "value": 25.0,
+   "severity": "warn",
+   "desc": "height-pitch mode frequency within 25 % of Dyad v4 at all six v3 points (V 10/12, h 0.05/0.073/0.12)",
+   "actual": 69.4,
+   "result": "WARN"
+  },
+  {
+   "id": "dyad_hp_stable",
+   "tier": "medium",
+   "metric": "dx_all_stable_ours",
+   "op": "==",
+   "value": true,
+   "severity": "warn",
+   "desc": "open-loop longitudinal modes stable at every Dyad v4 check point (Dyad: stable everywhere in E1)",
+   "actual": false,
+   "result": "WARN"
+  },
+  {
+   "id": "dyad_np_diff",
+   "tier": "medium",
+   "metric": "dx_np_diff_pct_mac",
+   "op": "abs<=",
+   "value": 10.0,
+   "severity": "warn",
+   "desc": "neutral point within 10 % MAC of Dyad v4 at the nominal point (x_NP 72 % MAC)",
+   "actual": 11.5,
+   "result": "WARN"
+  },
+  {
+   "id": "dyad_cg_onset",
+   "tier": "medium",
+   "metric": "dx_cg_onset_margin_vs_limit",
+   "op": "<=",
+   "value": 2.0,
+   "severity": "warn",
+   "desc": "our height-pitch instability onset is not LATER than Dyad v4 (54 % MAC at h/c <= 0.35): the model must not be more optimistic about aft CG",
+   "actual": -14.0,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_hp_zeta",
+   "tier": "medium",
+   "metric": "tune_hp_zeta_min",
+   "op": ">=",
+   "value": 0.3,
+   "severity": "fail",
+   "desc": "closed-loop height-pitch mode damping >= 0.3 on every 12.5 m/s plant (h/c 0.2-0.5 and the 85 mm cruise); the tuner explicitly searches pitch-rate P / K_TH / height gains for it",
+   "actual": 0.369,
+   "result": "PASS"
+  },
+  {
+   "id": "tune_hp_zeta_v10",
+   "tier": "medium",
+   "metric": "tune_hp_zeta_v10",
+   "op": ">=",
+   "value": 0.3,
+   "severity": "fail",
+   "desc": "closed-loop height-pitch damping >= 0.3 at the Dyad v4 point (10 m/s, h/c 0.2, h 0.05 m; open loop zeta 0.02-0.03 at ~4.8 rad/s)",
+   "known_open": "with the Dyad servo (-3 dB 9.4 Hz) the pitch-rate gain is limited by the 50 Hz controller frame + servo delay (GM 6.5 dB at P x1.3): best inside the gates zeta ~0.18-0.2 (baseline SITL gains 0.06-0.09). Levers: faster control frame (100 Hz rate loop/Lua gave ~0.28 in a sensitivity run), more tail Mq (area/arm), or keep >= 12.5 m/s in ground effect; gate NOT loosened",
+   "actual": 0.212,
+   "result": "OPEN"
+  }
+ ]
+}

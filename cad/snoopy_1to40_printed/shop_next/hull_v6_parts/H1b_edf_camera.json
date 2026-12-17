@@ -1,0 +1,30 @@
+{
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H1b_edf_camera_PRINT_fwd-joint-down_centered_v6.stl",
+  "up": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "step_valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+    141.55532836914062,
+    89.80366516113281,
+    171.9999998999993
+  ],
+  "zmin": 1.0000069039506343e-07,
+  "center_xy": [
+    0.0,
+    2.288818359375e-05
+  ],
+  "volume_cm3": 114.02,
+  "hyper_g": 141.4,
+  "lw_g": 70.7,
+  "centroid_assy": [
+    167.88959543975497,
+    0.011608058104671961,
+    77.66334724694637
+  ],
+  "info": {}
+}

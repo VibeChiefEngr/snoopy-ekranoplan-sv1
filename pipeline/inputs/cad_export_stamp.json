@@ -1,0 +1,11 @@
+{
+ "note": "sha256[:16] of CAD sources at the time the item-level mass CSV was exported. Update (python pipeline/run.py stamp-cad) after re-exporting the mass CSV from CAD.",
+ "mass_csv": "cad/snoopy_1to40_printed/reports/v66_mass_cg_lw_7x5_v66_2026-12-06.csv",
+ "sources": {
+  "cad/snoopy_1to40_printed/src/geom40.py": "998a06b719604d99",
+  "cad/snoopy_1to40_printed/src/build40.py": "ea2153fc2ccb2a7a",
+  "cad/snoopy_1to40_printed/hardware_integration/v66/make_v66.py": "05a07b4fc6033cd8",
+  "cad/snoopy_1to60/src/revdash_copy/params2.py": "e2ebd3fcadf52cfb",
+  "cad/snoopy_1to60/src/revdash_copy/common.py": "7f98553337976650"
+ }
+}

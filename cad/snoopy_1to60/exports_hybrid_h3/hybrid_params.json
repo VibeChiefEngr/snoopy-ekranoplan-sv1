@@ -1,0 +1,87 @@
+{
+ "y_hull": 33.0,
+ "y_rf": 35.0,
+ "x_hinge": 476.6,
+ "z_rod": 3.7,
+ "tower_x": [
+  452.0,
+  486.0
+ ],
+ "tower_y": [
+  29.4,
+  41.0
+ ],
+ "tower_z": 50.0,
+ "z_exit": 44.0,
+ "x_exit_ail": 466.0,
+ "x_exit_flap": 480.0,
+ "shelf_z": 71.0,
+ "servo_x_ail": 466.0,
+ "servo_x_flap": 480.0,
+ "h3": [
+  344.0,
+  452.0
+ ],
+ "spar_y": [
+  6.0,
+  200.0
+ ],
+ "batt_sled_x0": 365.2,
+ "batt_sled_x1_max": 456.0,
+ "cradle_x0": 350.2,
+ "h4": [
+  456.0,
+  489.0
+ ],
+ "cam_x": [
+  369.8,
+  426.2
+ ],
+ "bail_dx": 48.0,
+ "T_upper": 0.8,
+ "z_thin": 40.0,
+ "coaming_band_mm": 8.0,
+ "thin_fin_cm3": 3.1784563448252885,
+ "cage_floor": 28.6,
+ "bat_audit": {
+  "shoe_x_cradle": 0.0,
+  "shoe_x_lid": 0.0,
+  "plug_x_cradle": 0.0,
+  "socket_x_cradle": 0.0,
+  "plug_x_shoe": 0.0,
+  "pack_x_shoe": 0.0,
+  "pack_x_cradle": 0.0,
+  "cams_x_shoe": 0.0,
+  "cams_x_lid": 0.0,
+  "shoe_x_hull": 0.0,
+  "cradle_x_hull": 7.616643498152925,
+  "cradle_x_hull_note": "rail dovetail blocks overlap the hull rails by design? (see cradle)",
+  "socket_inside_cage_clear": [
+   360.4,
+   373.0,
+   11.6
+  ],
+  "cradle_x_W0h_wing_stub_belly": 0.0,
+  "cradle_dn1mm_x_W0h_wing_stub_belly": 0.0
+ },
+ "bat": {
+  "zp": 35.6,
+  "zpk": 64.80000000000001,
+  "zs": 30.8,
+  "zplug0": 37.8,
+  "ztd": 53.8,
+  "xc": 366.7,
+  "pack_x": [
+   381.2,
+   443.2
+  ],
+  "pack_cx": 412.2,
+  "pack_cz": 50.800000000000004,
+  "shoe_x": [
+   354.2,
+   444.6
+  ],
+  "tab_top": 78.00000000000001,
+  "cage_floor": 28.6
+ }
+}

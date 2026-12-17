@@ -1,0 +1,1403 @@
+{
+ "stage": "params",
+ "status": "ok",
+ "metrics": {
+  "mass_kg": 1.7757,
+  "cg_x_mm": 630.11,
+  "cg_y_mm": 0.0,
+  "cg_z_mm": 78.73,
+  "cg_pct_mac": 45.0,
+  "ballast_g": 42.0,
+  "mass_no_ballast_g": 1733.7,
+  "cg_no_ballast_pct_mac": 50.69,
+  "Ixx": 0.0651,
+  "Iyy": 0.184,
+  "Izz": 0.221,
+  "Ixz": 0.0291,
+  "flap_span_mm": 188.5,
+  "aileron_span_mm": 182.8,
+  "wing_S_m2": 0.24896,
+  "MAC_mm": 243.05,
+  "tail_S_m2": 0.09846,
+  "fin_S_m2": 0.0323,
+  "aero_geometry_hash": "30cdcd7476ab",
+  "split": "S337",
+  "d_mass_vs_cad_json_g": -0.1,
+  "d_cg_x_vs_cad_json_mm": 0.01,
+  "d_Iyy_vs_cad_json_pct": 0.04,
+  "mass_csv_stale": false
+ },
+ "notes": [],
+ "mass_kg": 1.7757019433244037,
+ "cg": {
+  "x_m": 0.6301113319190943,
+  "y_m": 6.166575444231453e-07,
+  "z_m": 0.07872654767668953,
+  "pct_mac": 44.999999999999936
+ },
+ "inertia": {
+  "Ixx": 0.06509898472761229,
+  "Iyy": 0.1839805145762225,
+  "Izz": 0.22103113209985975,
+  "Ixz": 0.029138155793408206
+ },
+ "ballast": {
+  "mass_g": 42.041943324403434,
+  "x_mm": 60.0,
+  "target_pct_mac": 45.0
+ },
+ "geometry": {
+  "wing": {
+   "span_m": 1.0395,
+   "semi_m": 0.51975,
+   "c_root_m": 0.29,
+   "c_tip_m": 0.189,
+   "S_m2": 0.24896025000000002,
+   "MAC_m": 0.24304940848990952,
+   "AR": 4.340292275574114,
+   "x_mac_le_m": 0.5207390980986352,
+   "x_wle_root_m": 0.456,
+   "le_sweep_deg": 14.999999999999998,
+   "te_chord_m": 0.037950000000000005
+  },
+  "flap": {
+   "y_in_m": 0.1485,
+   "y_out_m": 0.337,
+   "span_m": 0.18850000000000003,
+   "chord_m": 0.037950000000000005,
+   "area_m2": 0.007153575000000002,
+   "qty": 2
+  },
+  "aileron": {
+   "y_in_m": 0.337,
+   "y_out_m": 0.51975,
+   "span_m": 0.18275000000000002,
+   "chord_m": 0.037950000000000005,
+   "area_m2": 0.006935362500000002,
+   "qty": 2
+  },
+  "tail": {
+   "b_m": 0.7489799999999999,
+   "c_root_m": 0.206055,
+   "c_tip_m": 0.05685749999999999,
+   "S_m2": 0.09845810212499997,
+   "MAC_m": 0.14556734146341463,
+   "AR": 5.697560975609756,
+   "x_ac_m": 1.2740300914634146,
+   "z_m": 0.2715,
+   "incidence_deg": -4.0,
+   "sweep_deg": 45.0
+  },
+  "fin": {
+   "S_m2": 0.03229875,
+   "h_m": 0.1485,
+   "x_ac_m": 1.0207379032258064,
+   "z_top_m": 0.2715
+  },
+  "floats": {
+   "x0_m": 0.47925,
+   "x1_m": 0.768,
+   "zb_m": -0.02175,
+   "zt_m": 0.02896,
+   "w_m": 0.0135,
+   "y_m": 0.534
+  },
+  "nacelle_axis_z_m": 0.31125,
+  "scale": 40.0,
+  "wing_variant": "semi",
+  "aero_geometry_hash": "30cdcd7476ab"
+ },
+ "target_cg_pct_mac": 45.0,
+ "overrides": {
+  "split": "S337"
+ },
+ "split": {
+  "name": "S337",
+  "boundary_mm": 337.0,
+  "as_built": false,
+  "note": "what-if: surface geometry and areas follow the split; mass/CG unchanged (CAD not modified)"
+ },
+ "n_items": 141,
+ "items": [
+  {
+   "item": "glue for permanent joints (hull, fin, floats, stub): ~8 g medium CA / 5-min epoxy",
+   "group": "fasteners",
+   "mass_g": 8.0,
+   "x_mm": 650.0,
+   "y_mm": 0.0,
+   "z_mm": 60.0,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "M3 nylon screws (2) + M3 heat-set inserts (2) + M2.5 motor screws (4) + servo screws",
+   "group": "fasteners",
+   "mass_g": 4.0,
+   "x_mm": 600.0,
+   "y_mm": 0.0,
+   "z_mm": 40.0,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "gasket tape (hatch), grease (bushings), sealant",
+   "group": "fasteners",
+   "mass_g": 3.0,
+   "x_mm": 580.0,
+   "y_mm": 0.0,
+   "z_mm": 70.0,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "2 x steel aileron torque rod 2 mm x 506 mm (24.7 g/m)",
+   "group": "linkage hw",
+   "mass_g": 25.0,
+   "x_mm": 724.1,
+   "y_mm": 0.0,
+   "z_mm": 7.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "2 mm carbon elevator spine 2 x 374 mm + 3 mm carbon rudder rod 140 mm",
+   "group": "linkage hw",
+   "mass_g": 5.0,
+   "x_mm": 1150.0,
+   "y_mm": 0.0,
+   "z_mm": 260.0,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "2 x carbon flap torque tube 4/3 x 260 mm (8.5 g/m)",
+   "group": "linkage hw",
+   "mass_g": 4.4,
+   "x_mm": 716.7,
+   "y_mm": 0.0,
+   "z_mm": 5.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "FLa_float_nose",
+   "group": "printed float",
+   "mass_g": 15.1,
+   "x_mm": 589.7,
+   "y_mm": 525.9,
+   "z_mm": 4.1,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "FRa_float_nose",
+   "group": "printed float",
+   "mass_g": 15.1,
+   "x_mm": 589.7,
+   "y_mm": -525.9,
+   "z_mm": 4.1,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "FRb_float_tail",
+   "group": "printed float",
+   "mass_g": 6.8,
+   "x_mm": 727.2,
+   "y_mm": -525.4,
+   "z_mm": 3.4,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "FLb_float_tail",
+   "group": "printed float",
+   "mass_g": 6.8,
+   "x_mm": 727.2,
+   "y_mm": 525.4,
+   "z_mm": 3.4,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_wing_key_L",
+   "group": "printed internal",
+   "mass_g": 4.8,
+   "x_mm": 643.3,
+   "y_mm": 49.4,
+   "z_mm": 14.8,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_wing_key_R",
+   "group": "printed internal",
+   "mass_g": 4.8,
+   "x_mm": 643.3,
+   "y_mm": -49.4,
+   "z_mm": 14.8,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_cam_bar_1",
+   "group": "printed internal",
+   "mass_g": 1.3,
+   "x_mm": 290.8,
+   "y_mm": -0.0,
+   "z_mm": 116.3,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_cam_bar_2",
+   "group": "printed internal",
+   "mass_g": 1.3,
+   "x_mm": 407.2,
+   "y_mm": -0.0,
+   "z_mm": 116.3,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_cam_bar_3",
+   "group": "printed internal",
+   "mass_g": 1.0,
+   "x_mm": 708.0,
+   "y_mm": -0.0,
+   "z_mm": 115.3,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_cam_knob_1",
+   "group": "printed internal",
+   "mass_g": 0.8,
+   "x_mm": 290.8,
+   "y_mm": -0.0,
+   "z_mm": 129.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_cam_knob_2",
+   "group": "printed internal",
+   "mass_g": 0.8,
+   "x_mm": 407.2,
+   "y_mm": -0.0,
+   "z_mm": 129.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_cam_knob_3",
+   "group": "printed internal",
+   "mass_g": 0.8,
+   "x_mm": 708.0,
+   "y_mm": -0.0,
+   "z_mm": 128.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_horn_aileron_L",
+   "group": "printed internal",
+   "mass_g": 0.8,
+   "x_mm": 720.8,
+   "y_mm": 10.1,
+   "z_mm": 5.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PETG_horn_aileron_R",
+   "group": "printed internal",
+   "mass_g": 0.8,
+   "x_mm": 720.8,
+   "y_mm": -10.1,
+   "z_mm": 5.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PIN_P4_D4x16",
+   "group": "printed pins",
+   "mass_g": 5.0,
+   "x_mm": 632.5,
+   "y_mm": 0.0,
+   "z_mm": 0.1,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "PIN_P3_D3x12",
+   "group": "printed pins",
+   "mass_g": 1.8,
+   "x_mm": 632.5,
+   "y_mm": 0.0,
+   "z_mm": 0.1,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "CAR_aileron",
+   "group": "printed wing",
+   "mass_g": 6.9,
+   "x_mm": 752.5,
+   "y_mm": -395.6,
+   "z_mm": 3.8,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "CAL_aileron",
+   "group": "printed wing",
+   "mass_g": 6.9,
+   "x_mm": 752.5,
+   "y_mm": 395.6,
+   "z_mm": 3.8,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "CFR_flap",
+   "group": "printed wing",
+   "mass_g": 4.6,
+   "x_mm": 735.0,
+   "y_mm": -217.4,
+   "z_mm": 4.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "CFL_flap",
+   "group": "printed wing",
+   "mass_g": 4.6,
+   "x_mm": 735.0,
+   "y_mm": 217.4,
+   "z_mm": 4.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "2 x carbon tail spar 4/2 x 262 mm (14.6 g/m)",
+   "group": "structure hw",
+   "mass_g": 7.7,
+   "x_mm": 1207.6,
+   "y_mm": 0.0,
+   "z_mm": 271.5,
+   "source": "base CSV (unchanged part)"
+  },
+  {
+   "item": "H1a_bow (v4, unchanged)",
+   "group": "printed hull",
+   "mass_g": 11.07,
+   "x_mm": 51.7,
+   "y_mm": -0.0,
+   "z_mm": 71.8,
+   "source": "hull_v4_parts.tsv vol x 0.62"
+  },
+  {
+   "item": "H5b_tailcone (v4, unchanged)",
+   "group": "printed hull",
+   "mass_g": 14.7,
+   "x_mm": 1116.0,
+   "y_mm": -0.0,
+   "z_mm": 84.7,
+   "source": "hull_v4_parts.tsv vol x 0.62"
+  },
+  {
+   "item": "H1b_edf_camera (v6)",
+   "group": "printed hull",
+   "mass_g": 70.69,
+   "x_mm": 167.9,
+   "y_mm": 0.0,
+   "z_mm": 77.7,
+   "source": "hull_v6 vol x 0.62"
+  },
+  {
+   "item": "H2_battery_avionics_bay (v6.5)",
+   "group": "printed hull",
+   "mass_g": 62.25,
+   "x_mm": 355.3,
+   "y_mm": 0.1,
+   "z_mm": 57.2,
+   "source": "v65 vol x 0.62: v6.5: keelson x 252.5-455.5: 2 mm wide x 4 mm tall keel stri"
+  },
+  {
+   "item": "H3a_wing_stub (v6.5)",
+   "group": "printed hull",
+   "mass_g": 55.39,
+   "x_mm": 515.2,
+   "y_mm": 0.1,
+   "z_mm": 48.8,
+   "source": "v65 vol x 0.62: v6.6 v6.6: lateral spar tunnel removed; pocket for the print"
+  },
+  {
+   "item": "H3b_wing_stub (v6.5)",
+   "group": "printed hull",
+   "mass_g": 55.92,
+   "x_mm": 631.1,
+   "y_mm": 0.2,
+   "z_mm": 47.6,
+   "source": "v65 vol x 0.62: v6.6 v6.6 wire holes (2, grommet/PTFE sleeve): H3b/H4a joint"
+  },
+  {
+   "item": "H4a_servo_bay (v6.5)",
+   "group": "printed hull",
+   "mass_g": 54.78,
+   "x_mm": 741.3,
+   "y_mm": 0.1,
+   "z_mm": 51.1,
+   "source": "v65 vol x 0.62: v6.6 v6.6 wire holes (1, grommet/PTFE sleeve): H3b/H4a joint"
+  },
+  {
+   "item": "H4b_aft (v6)",
+   "group": "printed hull",
+   "mass_g": 43.02,
+   "x_mm": 861.3,
+   "y_mm": 0.1,
+   "z_mm": 60.4,
+   "source": "hull_v6 vol x 0.62"
+  },
+  {
+   "item": "H5a_fin_socket (v6.5)",
+   "group": "printed hull",
+   "mass_g": 49.51,
+   "x_mm": 999.6,
+   "y_mm": 0.0,
+   "z_mm": 72.9,
+   "source": "v65 vol x 0.62: v6.6 v6.6 wire holes (2, grommet/PTFE sleeve): fin root (H5a"
+  },
+  {
+   "item": "LID_battery_hatch (v6)",
+   "group": "printed hull",
+   "mass_g": 8.1,
+   "x_mm": 347.2,
+   "y_mm": -0.0,
+   "z_mm": 124.8,
+   "source": "hull_v6 vol x 0.62"
+  },
+  {
+   "item": "LID_servo_hatch (v6)",
+   "group": "printed hull",
+   "mass_g": 1.75,
+   "x_mm": 729.4,
+   "y_mm": 0.0,
+   "z_mm": 122.0,
+   "source": "hull_v6 vol x 0.62"
+  },
+  {
+   "item": "W1L_wing_inboard (v6.6 v6.6: v6.5 + spar-bore boss r 7.5 ()",
+   "group": "printed wing",
+   "mass_g": 99.7,
+   "x_mm": 618.3,
+   "y_mm": 147.5,
+   "z_mm": 13.9,
+   "source": "v65 wing, LW 0.62"
+  },
+  {
+   "item": "W2L_wing_outboard (v6.6 v6.6 wire holes (1, grommet/PTFE sl)",
+   "group": "printed wing",
+   "mass_g": 65.28,
+   "x_mm": 648.5,
+   "y_mm": 384.4,
+   "z_mm": 12.4,
+   "source": "v65 wing, LW 0.62"
+  },
+  {
+   "item": "W1R_wing_inboard (v6.6 v6.6: v6.5 + spar-bore boss r 7.5 ()",
+   "group": "printed wing",
+   "mass_g": 99.91,
+   "x_mm": 618.4,
+   "y_mm": -147.3,
+   "z_mm": 13.9,
+   "source": "v65 wing, LW 0.62"
+  },
+  {
+   "item": "W2R_wing_outboard (0.8 mm, 3.4/4.4)",
+   "group": "printed wing",
+   "mass_g": 65.31,
+   "x_mm": 648.5,
+   "y_mm": -384.4,
+   "z_mm": 12.4,
+   "source": "regen_v6 wing, LW 0.62"
+  },
+  {
+   "item": "CR_rudder (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 7.58,
+   "x_mm": 1140.4,
+   "y_mm": 0.3,
+   "z_mm": 195.2,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T1L_tailplane_inboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 15.35,
+   "x_mm": 1220.7,
+   "y_mm": 70.9,
+   "z_mm": 266.5,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T2L_tailplane_middle (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 10.34,
+   "x_mm": 1322.8,
+   "y_mm": 189.3,
+   "z_mm": 273.3,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T3L_tailplane_outboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 5.6,
+   "x_mm": 1420.9,
+   "y_mm": 304.9,
+   "z_mm": 279.7,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "E1L_elevator_inboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 4.29,
+   "x_mm": 1305.8,
+   "y_mm": 72.5,
+   "z_mm": 269.9,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "E2L_elevator_outboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 5.24,
+   "x_mm": 1418.4,
+   "y_mm": 242.4,
+   "z_mm": 278.8,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T1R_tailplane_inboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 15.35,
+   "x_mm": 1220.7,
+   "y_mm": -70.9,
+   "z_mm": 266.5,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T2R_tailplane_middle (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 10.34,
+   "x_mm": 1322.8,
+   "y_mm": -189.3,
+   "z_mm": 273.3,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T3R_tailplane_outboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 5.6,
+   "x_mm": 1420.9,
+   "y_mm": -304.9,
+   "z_mm": 279.7,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "E1R_elevator_inboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 4.29,
+   "x_mm": 1305.8,
+   "y_mm": -72.5,
+   "z_mm": 269.9,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "E2R_elevator_outboard (-2.5 deg)",
+   "group": "printed tail",
+   "mass_g": 5.24,
+   "x_mm": 1418.4,
+   "y_mm": -242.4,
+   "z_mm": 278.8,
+   "source": "regen_v6 tail, LW 0.62"
+  },
+  {
+   "item": "T0_fin_lower_v65",
+   "group": "printed tail",
+   "mass_g": 22.88,
+   "x_mm": 987.3,
+   "y_mm": -0.3,
+   "z_mm": 143.2,
+   "source": "v65 part, LW 0.62"
+  },
+  {
+   "item": "T0_fin_upper_v6",
+   "group": "printed tail",
+   "mass_g": 23.69,
+   "x_mm": 1094.7,
+   "y_mm": 0.5,
+   "z_mm": 232.5,
+   "source": "v6_parts, LW 0.62"
+  },
+  {
+   "item": "T0b_stub_pylon_v65",
+   "group": "printed tail",
+   "mass_g": 16.21,
+   "x_mm": 1128.6,
+   "y_mm": 0.0,
+   "z_mm": 274.3,
+   "source": "v65 part, LW 0.62"
+  },
+  {
+   "item": "T0c_nacelle_cr2805_v65",
+   "group": "printed tail",
+   "mass_g": 17.36,
+   "x_mm": 1065.4,
+   "y_mm": 0.0,
+   "z_mm": 310.6,
+   "source": "v65 part, LW 0.62"
+  },
+  {
+   "item": "FAIRING_rudder_servo_v6",
+   "group": "printed tail",
+   "mass_g": 1.42,
+   "x_mm": 993.4,
+   "y_mm": 17.7,
+   "z_mm": 150.1,
+   "source": "v6_parts, LW 0.62"
+  },
+  {
+   "item": "FAIRING_elevator_servo_v6",
+   "group": "printed tail",
+   "mass_g": 1.46,
+   "x_mm": 1108.3,
+   "y_mm": -18.8,
+   "z_mm": 234.1,
+   "source": "v6_parts, LW 0.62"
+  },
+  {
+   "item": "carbon spar tube 8/6 x 375 mm, straight (L) (v6.6)",
+   "group": "structure hw",
+   "mass_g": 12.79,
+   "x_mm": 580.9,
+   "y_mm": 204.5,
+   "z_mm": 17.5,
+   "source": "v6.6, 34 g/m class pultruded (calc 1.55 g/cm3)"
+  },
+  {
+   "item": "carbon sleeve tube 6/4 x 132 mm bonded inside the L spar root (v6.6)",
+   "group": "structure hw",
+   "mass_g": 3.21,
+   "x_mm": 555.5,
+   "y_mm": 85.5,
+   "z_mm": 19.1,
+   "source": "v6.6, CF 1.55 g/cm3 (calc)"
+  },
+  {
+   "item": "carbon spar tube 8/6 x 375 mm, straight (R) (v6.6)",
+   "group": "structure hw",
+   "mass_g": 12.79,
+   "x_mm": 580.9,
+   "y_mm": -204.5,
+   "z_mm": 17.5,
+   "source": "v6.6, 34 g/m class pultruded (calc 1.55 g/cm3)"
+  },
+  {
+   "item": "carbon sleeve tube 6/4 x 132 mm bonded inside the R spar root (v6.6)",
+   "group": "structure hw",
+   "mass_g": 3.21,
+   "x_mm": 555.5,
+   "y_mm": -85.5,
+   "z_mm": 19.1,
+   "source": "v6.6, CF 1.55 g/cm3 (calc)"
+  },
+  {
+   "item": "printed 12 deg V spar joiner, Hyper PLA 100 %% infill (v6.6)",
+   "group": "structure hw",
+   "mass_g": 26.91,
+   "x_mm": 541.7,
+   "y_mm": 0.0,
+   "z_mm": 20.0,
+   "source": "v6.6 part, 1.24 g/cm3 solid"
+  },
+  {
+   "item": "epoxy for the joiner/tube/sleeve bonds (v6.6)",
+   "group": "structure hw",
+   "mass_g": 2.0,
+   "x_mm": 541.7,
+   "y_mm": 0.0,
+   "z_mm": 20.0,
+   "source": "ESTIMATE"
+  },
+  {
+   "item": "PETG_tray_xt60_v6",
+   "group": "printed internal",
+   "mass_g": 30.34,
+   "x_mm": 344.6,
+   "y_mm": -0.0,
+   "z_mm": 26.5,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "PETG_battery_shoe_v6",
+   "group": "printed internal",
+   "mass_g": 14.66,
+   "x_mm": 362.1,
+   "y_mm": 0.4,
+   "z_mm": 29.6,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "PETG_gps_shelf_v6",
+   "group": "printed internal",
+   "mass_g": 4.88,
+   "x_mm": 424.0,
+   "y_mm": -0.0,
+   "z_mm": 104.0,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "PETG_camera_cradle_thumb_v6",
+   "group": "printed internal",
+   "mass_g": 5.38,
+   "x_mm": 217.3,
+   "y_mm": 0.0,
+   "z_mm": 128.9,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "PETG_horn_flap_L_v6",
+   "group": "printed internal",
+   "mass_g": 0.64,
+   "x_mm": 721.6,
+   "y_mm": 19.5,
+   "z_mm": 5.5,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "PETG_horn_flap_R_v6",
+   "group": "printed internal",
+   "mass_g": 0.64,
+   "x_mm": 721.6,
+   "y_mm": -19.5,
+   "z_mm": 5.5,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "BALLAST_POD_nose (empty, PETG)",
+   "group": "ballast",
+   "mass_g": 5.42,
+   "x_mm": 60.0,
+   "y_mm": 0.0,
+   "z_mm": 68.8,
+   "source": "new_parts, PETG 1.27"
+  },
+  {
+   "item": "BALLAST_POD_cap (empty, PETG)",
+   "group": "ballast",
+   "mass_g": 1.95,
+   "x_mm": 77.2,
+   "y_mm": 0.0,
+   "z_mm": 70.0,
+   "source": "new_parts, PETG 1.27"
+  },
+  {
+   "item": "tail shim kit: 4 x 0.5 PETG washers + M3x25 nylon + M3 insert",
+   "group": "fasteners",
+   "mass_g": 1.56,
+   "x_mm": 1166.8,
+   "y_mm": 0.0,
+   "z_mm": 261.0,
+   "source": "est."
+  },
+  {
+   "item": "CNHL Black 3S 1300 Ver.2.0 130C (78x39x19, 113 g +-5)",
+   "group": "battery",
+   "mass_g": 113.0,
+   "x_mm": 363.0,
+   "y_mm": 0.0,
+   "z_mm": 35.1,
+   "source": "chinahobbyline listing 113 g (CONFIRMED listing; weigh on receipt)"
+  },
+  {
+   "item": "XT60 pair (lead <= 40 mm) + 2 velcro straps",
+   "group": "battery",
+   "mass_g": 7.5,
+   "x_mm": 305.0,
+   "y_mm": 0.0,
+   "z_mm": 32.0,
+   "source": "base CSV mass"
+  },
+  {
+   "item": "ARK FPV FC (ArduPilot) 36.5x36x8.3",
+   "group": "avionics",
+   "mass_g": 7.5,
+   "x_mm": 267.0,
+   "y_mm": 0.0,
+   "z_mm": 41.2,
+   "source": "arkelectron.com 7.5 g (CONFIRMED)"
+  },
+  {
+   "item": "ARK 4IN1 ESC (solder pads) 43x40.5x7.6",
+   "group": "avionics",
+   "mass_g": 14.5,
+   "x_mm": 267.0,
+   "y_mm": 0.0,
+   "z_mm": 28.3,
+   "source": "arkelectron.com 14.5 g (CONFIRMED)"
+  },
+  {
+   "item": "ARK 12S PAB power module 38.1x22x11.3 (on top of FC, 4 mm gap)",
+   "group": "avionics",
+   "mass_g": 11.5,
+   "x_mm": 267.0,
+   "y_mm": 0.0,
+   "z_mm": 55.0,
+   "source": "arkelectron.com 11.5 g (CONFIRMED)"
+  },
+  {
+   "item": "ARK SAM GPS MINI on the v6 shelf",
+   "group": "avionics",
+   "mass_g": 8.0,
+   "x_mm": 424.0,
+   "y_mm": 0.0,
+   "z_mm": 109.5,
+   "source": "arkelectron.com 8 g (CONFIRMED)"
+  },
+  {
+   "item": "Pololu D24V50F5 5 V 5 A servo BEC 17.8x20.3x8.8 on a PETG pad, +y wall of the H2 bay",
+   "group": "avionics",
+   "mass_g": 3.0,
+   "x_mm": 365.0,
+   "y_mm": 34.0,
+   "z_mm": 50.0,
+   "source": "pololu.com/product/2851 3.0 g (CONFIRMED)"
+  },
+  {
+   "item": "RadioMaster RP1 Ver.2 + 65 mm T antenna (antenna out of hull)",
+   "group": "avionics",
+   "mass_g": 2.2,
+   "x_mm": 300.0,
+   "y_mm": -36.0,
+   "z_mm": 42.0,
+   "source": "listings 2.2 g incl antenna (CONFIRMED)"
+  },
+  {
+   "item": "RunCam Thumb (52x19x13, 9.8 g) on the PETG cradle",
+   "group": "camera",
+   "mass_g": 9.8,
+   "x_mm": 220.0,
+   "y_mm": 0.0,
+   "z_mm": 134.7,
+   "source": "runcam.com 9.8 g"
+  },
+  {
+   "item": "2 x AEO Power-X 30 mm EDF (25.8 g each, UNCONFIRMED Kv/length)",
+   "group": "propulsion",
+   "mass_g": 51.6,
+   "x_mm": 162.3,
+   "y_mm": 0.0,
+   "z_mm": 75.0,
+   "source": "listing 25.8 g each"
+  },
+  {
+   "item": "Himax CR2805-1430 contra (est. 62.8 g, UNCONFIRMED)",
+   "group": "propulsion",
+   "mass_g": 62.8,
+   "x_mm": 973.7,
+   "y_mm": 0.0,
+   "z_mm": 311.2,
+   "source": "ESTIMATE - weigh it"
+  },
+  {
+   "item": "APC 7x5E + 7x5EP pair (APC 0.28 oz = 7.94 g each)",
+   "group": "propulsion",
+   "mass_g": 15.9,
+   "x_mm": 948.3,
+   "y_mm": 0.0,
+   "z_mm": 311.2,
+   "source": "ESTIMATE"
+  },
+  {
+   "item": "PETG_wand_pod_v6",
+   "group": "height wand",
+   "mass_g": 5.44,
+   "x_mm": 745.5,
+   "y_mm": 536.3,
+   "z_mm": 19.9,
+   "source": "v6_parts, PETG 1.27 solid (conservative)"
+  },
+  {
+   "item": "PETG_wand_hub_v6",
+   "group": "height wand",
+   "mass_g": 1.92,
+   "x_mm": 747.0,
+   "y_mm": 544.1,
+   "z_mm": 16.9,
+   "source": "v6_parts, PETG 1.27 solid (conservative)"
+  },
+  {
+   "item": "PETG_wand_cap_v6",
+   "group": "height wand",
+   "mass_g": 0.35,
+   "x_mm": 758.5,
+   "y_mm": 544.0,
+   "z_mm": 10.2,
+   "source": "v6_parts, PETG 1.27 solid (conservative)"
+  },
+  {
+   "item": "PETG_wand_skid_v6",
+   "group": "height wand",
+   "mass_g": 0.46,
+   "x_mm": 935.5,
+   "y_mm": 544.0,
+   "z_mm": -93.7,
+   "source": "v6_parts, PETG 1.27 solid (conservative)"
+  },
+  {
+   "item": "Wand rod: 3/32 in CF x 201 mm (BOM 1.25 row, 1:40)",
+   "group": "height wand",
+   "mass_g": 1.4,
+   "x_mm": 848.5,
+   "y_mm": 544.0,
+   "z_mm": -41.7,
+   "source": "density 1.6 g/cc x 4.45 mm2 x 201 mm"
+  },
+  {
+   "item": "3 mm stainless pin (BOM 1.12), 9 mm used",
+   "group": "height wand",
+   "mass_g": 0.5,
+   "x_mm": 745.0,
+   "y_mm": 547.2,
+   "z_mm": 18.0,
+   "source": "steel 7.9 g/cc"
+  },
+  {
+   "item": "Diametric magnet 6x2.5 (hub) + 6x3 fuse magnet + 6x1 steel disc + shim",
+   "group": "height wand",
+   "mass_g": 1.4,
+   "x_mm": 750.0,
+   "y_mm": 544.0,
+   "z_mm": 17.0,
+   "source": "ESTIMATE (N42 ~0.5/0.65/0.2)"
+  },
+  {
+   "item": "Torsion spring, music wire (BOM 1.11)",
+   "group": "height wand",
+   "mass_g": 0.3,
+   "x_mm": 745.0,
+   "y_mm": 544.0,
+   "z_mm": 18.0,
+   "source": "ESTIMATE"
+  },
+  {
+   "item": "AS5600 board (Adafruit 6357) in the pod + potting epoxy (832C)",
+   "group": "height wand",
+   "mass_g": 2.4,
+   "x_mm": 745.0,
+   "y_mm": 537.2,
+   "z_mm": 18.0,
+   "source": "ESTIMATE 1.5 g board + 0.9 g potting; weigh it"
+  },
+  {
+   "item": "ES08MA II aileron (side-mount, -y web) + 2-arm horn",
+   "group": "servos",
+   "mass_g": 13.5,
+   "x_mm": 734.9,
+   "y_mm": -19.0,
+   "z_mm": 55.0,
+   "source": "listing 12.9 + horn"
+  },
+  {
+   "item": "ES08MA II flap (side-mount, +y web) + 1-arm horn",
+   "group": "servos",
+   "mass_g": 13.5,
+   "x_mm": 710.2,
+   "y_mm": 19.0,
+   "z_mm": 55.0,
+   "source": "listing 12.9 + horn"
+  },
+  {
+   "item": "ES08MA II rudder (lower fin) + horn",
+   "group": "servos",
+   "mass_g": 13.4,
+   "x_mm": 994.6,
+   "y_mm": 3.1,
+   "z_mm": 145.0,
+   "source": "listing"
+  },
+  {
+   "item": "ES08MA II elevator (upper fin) + horn",
+   "group": "servos",
+   "mass_g": 13.4,
+   "x_mm": 1109.4,
+   "y_mm": -4.5,
+   "z_mm": 240.0,
+   "source": "listing"
+  },
+  {
+   "item": "PETG_tof_frame_v65 (bonded doubler)",
+   "group": "ToF",
+   "mass_g": 0.9,
+   "x_mm": 637.1,
+   "y_mm": -40.0,
+   "z_mm": 2.4,
+   "source": "v65 part, PETG 1.27"
+  },
+  {
+   "item": "PETG_tof_hood_v6",
+   "group": "ToF",
+   "mass_g": 0.1,
+   "x_mm": 632.3,
+   "y_mm": -40.0,
+   "z_mm": -0.9,
+   "source": "v6_parts, PETG 1.27"
+  },
+  {
+   "item": "ToF module VL53L1X (Pololu 3415 0.5 g w/o pins)",
+   "group": "ToF",
+   "mass_g": 0.5,
+   "x_mm": 636.0,
+   "y_mm": -40.0,
+   "z_mm": 3.0,
+   "source": "Pololu 0.5 g (CONFIRMED)"
+  },
+  {
+   "item": "ToF PMMA window 12x10x1.2",
+   "group": "ToF",
+   "mass_g": 0.2,
+   "x_mm": 640.0,
+   "y_mm": -40.0,
+   "z_mm": 0.6,
+   "source": "calc"
+  },
+  {
+   "item": "ToF black gasket 0.8 mm + septum",
+   "group": "ToF",
+   "mass_g": 0.05,
+   "x_mm": 640.0,
+   "y_mm": -40.0,
+   "z_mm": 1.6,
+   "source": "ESTIMATE"
+  },
+  {
+   "item": "wiring P1: Pack XT60 lead -> PAB battery pads (+/-)",
+   "group": "wiring",
+   "mass_g": 3.02,
+   "x_mm": 285.0,
+   "y_mm": 0.0,
+   "z_mm": 48.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring P2: PAB battery pass-through -> ESC power pads (+/-)",
+   "group": "wiring",
+   "mass_g": 3.35,
+   "x_mm": 267.0,
+   "y_mm": 0.0,
+   "z_mm": 40.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring P3: ESC M1 -> EDF-L phases (bow)",
+   "group": "wiring",
+   "mass_g": 4.49,
+   "x_mm": 215.0,
+   "y_mm": -10.0,
+   "z_mm": 52.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring P4: ESC M2 -> EDF-R phases (bow)",
+   "group": "wiring",
+   "mass_g": 4.63,
+   "x_mm": 215.0,
+   "y_mm": 10.0,
+   "z_mm": 52.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring P5: ESC M3 -> CR2805 front rotor phases (tail nacelle) (v6.6 x1.095)",
+   "group": "wiring",
+   "mass_g": 21.48,
+   "x_mm": 722.0,
+   "y_mm": 0.0,
+   "z_mm": 73.0,
+   "source": "wiring_v6.py (ESTIMATE) scaled v6.6"
+  },
+  {
+   "item": "wiring P6: ESC M4 -> CR2805 rear rotor phases (tail nacelle) (v6.6 x1.095)",
+   "group": "wiring",
+   "mass_g": 21.48,
+   "x_mm": 722.0,
+   "y_mm": 0.0,
+   "z_mm": 73.0,
+   "source": "wiring_v6.py (ESTIMATE) scaled v6.6"
+  },
+  {
+   "item": "wiring P7: Pack lead (at PAB input pads) -> servo BEC VIN (+/-), Pololu D24V50F5",
+   "group": "wiring",
+   "mass_g": 1.37,
+   "x_mm": 335.0,
+   "y_mm": 18.0,
+   "z_mm": 50.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring B1: 5 V servo BEC out -> servo bus tap at wing-root bay (V+/GND) (v6.6 x1.589)",
+   "group": "wiring",
+   "mass_g": 5.4,
+   "x_mm": 560.0,
+   "y_mm": 0.0,
+   "z_mm": 45.0,
+   "source": "wiring_v6.py (ESTIMATE) scaled v6.6"
+  },
+  {
+   "item": "wiring B2: 5 V servo bus -> rudder + elevator servos (V+/GND) (v6.6 x1.589)",
+   "group": "wiring",
+   "mass_g": 8.36,
+   "x_mm": 900.0,
+   "y_mm": 0.0,
+   "z_mm": 120.0,
+   "source": "wiring_v6.py (ESTIMATE) scaled v6.6"
+  },
+  {
+   "item": "wiring B3: 5.2 V PAB out -> RP1 (V+/GND, short; PAB rail no longer powers servos, FC regulator is the",
+   "group": "wiring",
+   "mass_g": 0.73,
+   "x_mm": 290.0,
+   "y_mm": -15.0,
+   "z_mm": 50.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring S1: ARK FPV <-> ARK 4IN1 8-pin cable (VBAT, CURR, telem RX, CH1-4, GND) - vendor cable",
+   "group": "wiring",
+   "mass_g": 0.62,
+   "x_mm": 267.0,
+   "y_mm": 0.0,
+   "z_mm": 36.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring S2: FC PWM-EXTRA -> aileron + flap servos signal+GND twisted pairs",
+   "group": "wiring",
+   "mass_g": 2.7,
+   "x_mm": 500.0,
+   "y_mm": 0.0,
+   "z_mm": 45.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring S3: FC PWM-EXTRA -> rudder servo signal+GND twisted pair",
+   "group": "wiring",
+   "mass_g": 2.23,
+   "x_mm": 722.0,
+   "y_mm": 0.0,
+   "z_mm": 73.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring S4: FC PWM-EXTRA -> elevator servo signal+GND twisted pair",
+   "group": "wiring",
+   "mass_g": 2.59,
+   "x_mm": 722.0,
+   "y_mm": 0.0,
+   "z_mm": 73.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring S5: FC GPS port -> ARK SAM GPS MINI (5 V, TX, RX, SCL, SDA, GND) custom length",
+   "group": "wiring",
+   "mass_g": 1.95,
+   "x_mm": 350.0,
+   "y_mm": 0.0,
+   "z_mm": 85.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring S6: FC RC port -> RP1 (5 V, TX, RX, GND), CRSF",
+   "group": "wiring",
+   "mass_g": 0.36,
+   "x_mm": 285.0,
+   "y_mm": -20.0,
+   "z_mm": 48.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring I1: I2C trunk: GPS-port splice -> ToF VL53L1X (SDA, SCL, 3V3, GND)",
+   "group": "wiring",
+   "mass_g": 1.56,
+   "x_mm": 450.0,
+   "y_mm": -25.0,
+   "z_mm": 40.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring I2: I2C branch: ToF -> wing-root connector -> AS5600 in port-float wand pod (SDA, SCL, 3V3, GN",
+   "group": "wiring",
+   "mass_g": 3.46,
+   "x_mm": 640.0,
+   "y_mm": 280.0,
+   "z_mm": 20.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring I3: PAB INA238 I2C (SDA, SCL) -> splice board",
+   "group": "wiring",
+   "mass_g": 0.23,
+   "x_mm": 290.0,
+   "y_mm": 0.0,
+   "z_mm": 48.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X1: 3.5 mm bullet connectors: 6 pairs (EDF leads)",
+   "group": "wiring",
+   "mass_g": 3.3,
+   "x_mm": 200.0,
+   "y_mm": 0.0,
+   "z_mm": 50.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X2: JST-GH/SH housings + crimps (8-pin x2, 6-pin x3, 4-pin x3, SH 6-pin, SH 4-pin x3)",
+   "group": "wiring",
+   "mass_g": 4.6,
+   "x_mm": 300.0,
+   "y_mm": 0.0,
+   "z_mm": 50.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X3: Solder (60/40 ~1.2 g/joint-cluster x 14), heat-shrink, 2 mm adhesive-lined shrink at pass-",
+   "group": "wiring",
+   "mass_g": 3.2,
+   "x_mm": 600.0,
+   "y_mm": 0.0,
+   "z_mm": 40.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X4: Hull pass-through glands / potting: wand pod + wing-root connector seal + fin conduit PTFE",
+   "group": "wiring",
+   "mass_g": 4.0,
+   "x_mm": 700.0,
+   "y_mm": 0.0,
+   "z_mm": 60.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X5: Wire ties / PETG clips / Kapton at stack",
+   "group": "wiring",
+   "mass_g": 0.8,
+   "x_mm": 300.0,
+   "y_mm": 0.0,
+   "z_mm": 40.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X6: Servo-bus reservoir cap 470 uF low-ESR 10 V at the servo bay (BEC output transients)",
+   "group": "wiring",
+   "mass_g": 1.0,
+   "x_mm": 700.0,
+   "y_mm": 0.0,
+   "z_mm": 45.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "wiring X7: BEC PETG pad + VHB/foam tape on the +y hull wall",
+   "group": "wiring",
+   "mass_g": 1.0,
+   "x_mm": 365.0,
+   "y_mm": 34.0,
+   "z_mm": 50.0,
+   "source": "wiring_v6.py (ESTIMATE)"
+  },
+  {
+   "item": "C2 camera 5 V lead, 26 AWG 150 mm, PAB 5.2 V -> RunCam (v6.6)",
+   "group": "wiring",
+   "mass_g": 0.6,
+   "x_mm": 240.0,
+   "y_mm": 0.0,
+   "z_mm": 110.0,
+   "source": "electrical README v6.4 (ESTIMATE)"
+  },
+  {
+   "item": "U7 I2C splice board + 3V3 LDO (v6.6)",
+   "group": "avionics",
+   "mass_g": 1.0,
+   "x_mm": 296.0,
+   "y_mm": 26.0,
+   "z_mm": 62.0,
+   "source": "electrical README v6.4 (ESTIMATE)"
+  },
+  {
+   "item": "D1 Schottky diode-OR (SS14) in the B3 RP1 backup lead, heat-shrunk (v6.6)",
+   "group": "avionics",
+   "mass_g": 0.1,
+   "x_mm": 312.0,
+   "y_mm": 14.0,
+   "z_mm": 70.0,
+   "source": "electrical README v6.4"
+  },
+  {
+   "item": "C3 330 uF 25 V low-ESR bus cap at the ESC battery pads + leads (v6.6)",
+   "group": "avionics",
+   "mass_g": 4.0,
+   "x_mm": 238.0,
+   "y_mm": 22.0,
+   "z_mm": 44.0,
+   "source": "bspice README (~4 g, ESTIMATE)"
+  },
+  {
+   "item": "grommets / PTFE sleeve at the v6.6 wire pass-throughs",
+   "group": "wiring",
+   "mass_g": 0.8,
+   "x_mm": 900.0,
+   "y_mm": 0.0,
+   "z_mm": 120.0,
+   "source": "ESTIMATE"
+  },
+  {
+   "item": "stainless spring-wire hinge-pin allowance 1.5 mm (wing hinge lines; where no torque rod/spine)",
+   "group": "linkage hw",
+   "mass_g": 8.0,
+   "x_mm": 740.0,
+   "y_mm": 0.0,
+   "z_mm": 5.0,
+   "source": "ASSUMED pending hinge-line audit (14 g/m)"
+  },
+  {
+   "item": "stainless spring-wire hinge-pin allowance 1.5 mm (tail hinge lines)",
+   "group": "linkage hw",
+   "mass_g": 5.0,
+   "x_mm": 1150.0,
+   "y_mm": 0.0,
+   "z_mm": 260.0,
+   "source": "ASSUMED pending hinge-line audit"
+  },
+  {
+   "item": "SS spring-wire pushrods 1.0-1.2 mm ~0.55 m + 6 metal clevises/EZ-connectors (replaces plain-steel row)",
+   "group": "linkage hw",
+   "mass_g": 7.9,
+   "x_mm": 820.0,
+   "y_mm": 0.0,
+   "z_mm": 120.0,
+   "source": "carried from base CSV mass"
+  },
+  {
+   "item": "brass sleeves (flap torque horn x2, wand hub) + dry PTFE lube",
+   "group": "linkage hw",
+   "mass_g": 0.9,
+   "x_mm": 725.0,
+   "y_mm": 0.0,
+   "z_mm": 8.0,
+   "source": "ESTIMATE"
+  },
+  {
+   "item": "TRIM ballast: lead/steel in starboard float nose cancels the port-wand roll moment (CG y -> 0)",
+   "group": "ballast",
+   "mass_g": 16.53,
+   "x_mm": 589.7,
+   "y_mm": -525.9,
+   "z_mm": 4.1,
+   "source": "computed: sum(m*y)/525.9; replace by a twin wand if a 2nd AS5600 channel is wanted"
+  },
+  {
+   "item": "NOSE BALLAST (pipeline sized to target %MAC)",
+   "group": "ballast",
+   "mass_g": 42.041943324403434,
+   "x_mm": 60.0,
+   "y_mm": 0.0,
+   "z_mm": 68.8,
+   "source": "pipeline rollup"
+  }
+ ],
+ "inputs": {
+  "mass_csv_sha": "120c6f0f788b8c8a",
+  "overrides_sha": "e3ae0dd509416e85",
+  "cad_sources": {
+   "cad/snoopy_1to40_printed/src/geom40.py": "998a06b719604d99",
+   "cad/snoopy_1to40_printed/src/build40.py": "ea2153fc2ccb2a7a",
+   "cad/snoopy_1to40_printed/hardware_integration/v66/make_v66.py": "05a07b4fc6033cd8",
+   "cad/snoopy_1to60/src/revdash_copy/params2.py": "e2ebd3fcadf52cfb",
+   "cad/snoopy_1to60/src/revdash_copy/common.py": "7f98553337976650"
+  }
+ }
+}

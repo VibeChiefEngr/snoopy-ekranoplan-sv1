@@ -1,0 +1,231 @@
+{
+ "PACK_P": [
+  "BT1.BAT+",
+  "J1.PACK+"
+ ],
+ "PACK_N": [
+  "BT1.BAT-",
+  "J1.PACK-"
+ ],
+ "VBAT_RAW": [
+  "J1.VBAT_RAW",
+  "U1.BAT_IN+"
+ ],
+ "GND": [
+  "J1.GND",
+  "U1.BAT_IN-",
+  "U1.BAT_OUT-",
+  "U1.GND(p5+6)",
+  "U2.GND",
+  "U2.GND",
+  "C1.-",
+  "U3.GND",
+  "U3.GND",
+  "U4.GND",
+  "U4.GND",
+  "U4.GND",
+  "U4.GND",
+  "U5.GND",
+  "U6.GND",
+  "U7.GND",
+  "U7.GND",
+  "U8.GND",
+  "J2.GND",
+  "U9.GND",
+  "U10.GND",
+  "U11.GND",
+  "SRV1.GND",
+  "SRV2.GND",
+  "SRV3.GND",
+  "SRV4.GND"
+ ],
+ "VBAT_SW": [
+  "U1.BAT_OUT+(via shunt)",
+  "U2.VIN 6-38V",
+  "U3.VBAT+"
+ ],
+ "5V2_PAB": [
+  "U1.VBRICK 5.2V(p1+2)",
+  "D1.A(5V2_PAB)",
+  "U11.5V(280 mA)"
+ ],
+ "I2C1_SCL": [
+  "U1.SCL(p3)",
+  "U4.SCL",
+  "U6.SCL",
+  "U7.SCL",
+  "U7.SCL",
+  "U8.SCL",
+  "J2.SCL",
+  "U9.SCL",
+  "U10.SCL"
+ ],
+ "I2C1_SDA": [
+  "U1.SDA(p4)",
+  "U4.SDA",
+  "U6.SDA",
+  "U7.SDA",
+  "U7.SDA",
+  "U8.SDA",
+  "J2.SDA",
+  "U9.SDA",
+  "U10.SDA"
+ ],
+ "5V_SERVO": [
+  "U2.VOUT 5V",
+  "C1.+",
+  "SRV1.V+ 5V",
+  "SRV2.V+ 5V",
+  "SRV3.V+ 5V",
+  "SRV4.V+ 5V"
+ ],
+ "5V_RX": [
+  "D1.K(5V_RX)",
+  "U4.5.0V",
+  "U5.5V"
+ ],
+ "VBAT_FC": [
+  "U3.VBAT",
+  "U4.VBAT IN"
+ ],
+ "ESC_CURR": [
+  "U3.CURR",
+  "U4.CURR_IN"
+ ],
+ "ESC_TELEM": [
+  "U3.TELEM",
+  "U4.UART4_RX"
+ ],
+ "DSHOT1": [
+  "U3.MOTOR1",
+  "U4.CH1 DShot"
+ ],
+ "DSHOT2": [
+  "U3.MOTOR2",
+  "U4.CH2 DShot"
+ ],
+ "DSHOT3": [
+  "U3.MOTOR3",
+  "U4.CH3 DShot"
+ ],
+ "DSHOT4": [
+  "U3.MOTOR4",
+  "U4.CH4 DShot"
+ ],
+ "M1_A": [
+  "U3.M1 A",
+  "J3.ESC_A"
+ ],
+ "M1_B": [
+  "U3.M1 B",
+  "J3.ESC_B"
+ ],
+ "M1_C": [
+  "U3.M1 C",
+  "J3.ESC_C"
+ ],
+ "M2_A": [
+  "U3.M2 A",
+  "J4.ESC_A"
+ ],
+ "M2_B": [
+  "U3.M2 B",
+  "J4.ESC_B"
+ ],
+ "M2_C": [
+  "U3.M2 C",
+  "J4.ESC_C"
+ ],
+ "M3_A": [
+  "U3.M3 A",
+  "M3.A"
+ ],
+ "M3_B": [
+  "U3.M3 B",
+  "M3.B"
+ ],
+ "M3_C": [
+  "U3.M3 C",
+  "M3.C"
+ ],
+ "M4_A": [
+  "U3.M4 A",
+  "M4.A"
+ ],
+ "M4_B": [
+  "U3.M4 B",
+  "M4.B"
+ ],
+ "M4_C": [
+  "U3.M4 C",
+  "M4.C"
+ ],
+ "PWM5": [
+  "U4.CH5 aileron",
+  "SRV1.SIG"
+ ],
+ "PWM6": [
+  "U4.CH6 flap",
+  "SRV2.SIG"
+ ],
+ "PWM7": [
+  "U4.CH7 rudder",
+  "SRV3.SIG"
+ ],
+ "PWM8": [
+  "U4.CH8 elevator",
+  "SRV4.SIG"
+ ],
+ "CRSF_RX2FC": [
+  "U4.RX(from RP1 TX)",
+  "U5.TX"
+ ],
+ "CRSF_FC2RX": [
+  "U4.TX(to RP1 RX)",
+  "U5.RX"
+ ],
+ "5V_FC": [
+  "U4.5.0V",
+  "U6.5V",
+  "U7.5V in"
+ ],
+ "GPS_FC2GPS": [
+  "U4.TX",
+  "U6.RX"
+ ],
+ "GPS_GPS2FC": [
+  "U4.RX",
+  "U6.TX"
+ ],
+ "3V3_SENS": [
+  "U7.3V3 out(LDO)",
+  "U8.VIN",
+  "J2.3V3",
+  "U9.VIN",
+  "U10.VDD"
+ ],
+ "M1_A_EDF": [
+  "J3.MOT_A",
+  "M1.A"
+ ],
+ "M1_B_EDF": [
+  "J3.MOT_B",
+  "M1.B"
+ ],
+ "M1_C_EDF": [
+  "J3.MOT_C",
+  "M1.C"
+ ],
+ "M2_A_EDF": [
+  "J4.MOT_A",
+  "M2.A"
+ ],
+ "M2_B_EDF": [
+  "J4.MOT_B",
+  "M2.B"
+ ],
+ "M2_C_EDF": [
+  "J4.MOT_C",
+  "M2.C"
+ ]
+}

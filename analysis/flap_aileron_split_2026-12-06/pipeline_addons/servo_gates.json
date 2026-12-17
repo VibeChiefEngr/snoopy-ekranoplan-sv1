@@ -1,0 +1,11 @@
+{
+ "_doc": "Append these entries to pipeline/gates.json 'gates' list (tier fast). Stage `servo_gate` writes work/servo_gate.json metrics.",
+ "gates": [
+  {"id": "servo_sf_16",   "tier": "fast", "metric": "servo_SF_min_16", "op": ">=", "value": 3.0, "severity": "fail", "desc": "ES08MA II (4.8 V stall) torque SF >= 3 on every channel at 16 m/s, thin-airfoil Ch"},
+  {"id": "servo_sf_13",   "tier": "fast", "metric": "servo_SF_min_13", "op": ">=", "value": 3.0, "severity": "fail", "desc": "same at 13 m/s cruise"},
+  {"id": "servo_sf_flap13","tier": "fast", "metric": "servo_SF_flap_13", "op": ">=", "value": 3.0, "severity": "fail", "desc": "flap servo torque SF >= 3 at 13 m/s (flaps retracted above 13 m/s [ASSUMED])"},
+  {"id": "servo_rate",    "tier": "fast", "metric": "servo_rate_margin_min_16", "op": ">=", "value": 1.5, "severity": "warn", "desc": "surface rate at full hinge load >= 1.5 x demanded rate at 16 m/s"},
+  {"id": "servo_reach_ail","tier": "fast", "metric": "servo_reach_pct_aileron_16", "op": ">=", "value": 100.0, "severity": "fail", "desc": "aileron reaches full commanded throw at 16 m/s (servo does not stall first)"},
+  {"id": "servo_reach_elev","tier": "fast", "metric": "servo_reach_pct_elevator_16", "op": ">=", "value": 100.0, "severity": "warn", "desc": "elevator reaches full throw at 16 m/s"}
+ ]
+}

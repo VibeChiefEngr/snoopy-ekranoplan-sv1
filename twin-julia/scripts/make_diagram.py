@@ -1,0 +1,28 @@
+"""make_diagram.py - plots/10_control_links.png (same content as docs/control_links.mmd)."""
+import matplotlib; matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+fig,ax=plt.subplots(figsize=(13,7.2)); ax.set_xlim(0,130); ax.set_ylim(0,72); ax.axis('off')
+def box(x,y,w,h,t,c='#e8eef7',fs=8.5,ec='#34495e'):
+    ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.4,rounding_size=1.2',fc=c,ec=ec,lw=1.2)); ax.text(x+w/2,y+h/2,t,ha='center',va='center',fontsize=fs)
+def arr(a,b,st='<->',col='#2c3e50'): ax.annotate('',xy=b,xytext=a,arrowprops=dict(arrowstyle=st,color=col,lw=1.4))
+ax.add_patch(plt.Rectangle((1,2),35,68,fc='#f7f3e8',ec='#b5a36b',lw=1.2,ls='--')); ax.text(18,67.5,'GROUND / SHORE',ha='center',fontweight='bold',fontsize=9)
+ax.add_patch(plt.Rectangle((50,2),79,68,fc='#eef7f0',ec='#6b9b78',lw=1.2,ls='--')); ax.text(89,67.5,'ORLYONOK (on board)',ha='center',fontweight='bold',fontsize=9)
+box(4,52,29,9,'Text / voice command\n"race track 2 over the rock,\nthen low & fast, home"',c='#fff')
+box(4,38,29,9,'LLM (laptop / GPU rig)\n-> mission or MAVLink command\n+ geofence + limits CHECK',c='#fdf1d6')
+box(4,24,29,9,'QGroundControl /\nMission Planner (map plan)',c='#fff')
+box(4,11,13,9,'SiK 915 MHz\nground radio',fs=8); box(20,11,13,9,'RadioMaster\nPocket ELRS TX',c='#fde0dc',fs=8)
+box(55,48,24,10,'RP1 ELRS RX\n(manual RC)',c='#fde0dc'); box(55,32,24,10,'SiK air radio',fs=8.5)
+box(88,34,36,18,'ARK FPV flight controller\nArduPilot Plane\nmodes: MANUAL / FBWA / AUTO / RTL\ngeofence, failsafes ALWAYS win',c='#d9ead3',fs=9)
+box(88,12,17,10,'CANnode:\nelevator, rudder',fs=8); box(107,12,17,10,'ESC + servos:\nEDFs, tail, wing',fs=8)
+box(55,12,28,12,'Raspberry Pi 5 companion\nvision + MAVLink bridge\n+ safety monitor',c='#d6e4f7',fs=8)
+box(55,0.5,13,7,'Pi Camera 3\n(forward)',fs=7.5); box(70,0.5,14,7,'Thumb 2 bow/tail\n(record only)',fs=7.5,c='#eee')
+box(88,57,17,8,'GPS + pitot\n(ASPD-4525)',fs=8); box(107,57,17,8,'MB7040 sonar\non fin top (floor)',fs=8)
+arr((18.5,52),(18.5,47),'->'); arr((18.5,38),(18.5,33),'->'); arr((18.5,24),(10.5,20),'->')
+arr((33,17),(55,52),'->','#c0392b'); ax.text(41.5,36,'ELRS 2.4 GHz\nmanual flying',fontsize=7.5,color='#c0392b',ha='center',rotation=0,bbox=dict(fc='white',ec='none',pad=1))
+arr((17,16),(55,37),'<->'); ax.text(40,24.5,'MAVLink\ntelemetry +\nmissions',fontsize=7.5,ha='center',bbox=dict(fc='white',ec='none',pad=1))
+arr((79,53),(88,46),'->','#c0392b'); arr((79,37),(88,41),'<->'); arr((97,34),(97,22),'->'); arr((115,34),(115,22),'->')
+arr((88,38),(83,22),'<->'); ax.text(81,31,'MAVLink\nUART',fontsize=7.5,ha='right')
+arr((96,57),(96,52),'->'); arr((115,57),(115,52),'->'); arr((61,7.5),(61,12),'->')
+ax.set_title('Orlyonok control and sensor links (calm-water "crawl / walk" build)',fontsize=11)
+plt.savefig('plots/10_control_links.png',dpi=140,bbox_inches='tight')

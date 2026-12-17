@@ -1,0 +1,100 @@
+{
+ "rows": [
+  {
+   "id": "H3-A1",
+   "item": "hull walls 1.0 -> 0.8 mm above z 40 (1.0 mm keel, joints, rails, bosses, 8 mm hatch coamings)",
+   "delta_g": -4.150000000000006,
+   "status": "APPLIED",
+   "basis": "hull printed mass 216.6 g -> 212.4 g"
+  },
+  {
+   "id": "H3-A2",
+   "item": "fin fairing walls 1.0 -> 0.8 mm (tongue, servo pockets, pylon, nacelle kept)",
+   "delta_g": -1.9699999999999989,
+   "status": "APPLIED",
+   "basis": "fin 38.9 g -> 36.9 g"
+  },
+  {
+   "id": "H3-A3",
+   "item": "hatch lids 1.0 -> 0.8 mm + underside ribs and cam pads",
+   "delta_g": -1.0899999999999999,
+   "status": "APPLIED",
+   "basis": "lids 6.7 g -> 5.6 g (ribs add a little back)"
+  },
+  {
+   "id": "H3-A4",
+   "item": "EPP 30 g/L -> 20 g/L (JSP ARPRO / ARPLANK 1.3 pcf class; same outer volume)",
+   "delta_g": -13.419999999999998,
+   "status": "APPLIED",
+   "basis": "foam 40.2 g -> 26.8 g; film unchanged at 17.1 g"
+  },
+  {
+   "id": "H3-A5",
+   "item": "other printed-part residual (W0h, features, rounding)",
+   "delta_g": 0.01008444683964882,
+   "status": "APPLIED",
+   "basis": "roll-up residual"
+  },
+  {
+   "id": "ref-h2",
+   "item": "h2 already applied (smaller pack, no paint, shorter lead, minus swap hardware)",
+   "delta_g": -43.19575880430364,
+   "status": "ALREADY IN H2",
+   "basis": "h1 904.7 g -> h2 861.5 g"
+  },
+  {
+   "id": "H3-O4",
+   "item": "ESC/PAB/aft sleds PETG -> LW-PLA (rails creep/crack; not the battery cradle) (still not applied)",
+   "delta_g": -12.416155437658125,
+   "status": "OPTION (not recommended)",
+   "basis": "24.3 g of PETG sleds"
+  },
+  {
+   "id": "H3-O5",
+   "item": "hull features (collars, spigots, rails, bosses, channels) printed at foamed density instead of solid PLA (still not applied)",
+   "delta_g": -62.57821948489491,
+   "status": "OPTION (not recommended)",
+   "basis": "100.9 cm3 of features; weakens every joint, dovetail and M2 insert boss"
+  },
+  {
+   "id": "H3-O5b",
+   "item": "trim 20 % of the solid-PLA joint features (shorter spigots, pocketed rail roots, thinner collars) - CAD rework + joint tests (still not applied)",
+   "delta_g": -25.03128779395796,
+   "status": "OPTION",
+   "basis": "about 20 % of the feature mass; needs a redesign pass, not a print setting"
+  },
+  {
+   "id": "H3-O6",
+   "item": "lightening cut-outs in the 4 module bulkheads (55 % open) (still not applied)",
+   "delta_g": -6.131976531038446,
+   "status": "OPTION (not recommended)",
+   "basis": "bulkhead area 180 cm2 x 1.0 mm = 11.1 g; opening them joins the compartments (flooding/splash isolation, hull stiffness at the joints)"
+  },
+  {
+   "id": "H3-O7",
+   "item": "1.5 mm laser-ply bulkheads (replacing the printed 1.0 mm bulkheads) (still not applied)",
+   "delta_g": 5.03505404308142,
+   "status": "OPTION (adds mass)",
+   "basis": "ply 0.6 g/cm3 x 1.5 mm vs LW-PLA 0.62 g/cm3 x 1.0 mm; stiffer, but heavier; needs the cut-outs below to break even"
+  },
+  {
+   "id": "H3-O8",
+   "item": "1.5 mm ply bulkheads + 55 % cut-outs + 0.8 mm shell above z 40 (still not applied)",
+   "delta_g": -18.688577815615986,
+   "status": "OPTION (not recommended)",
+   "basis": "combined; ply with 55 % cut-outs, thinner shell"
+  },
+  {
+   "id": "H3-O10",
+   "item": "true hot-swap backup cell (still not applied)",
+   "delta_g": 0.0,
+   "status": "DROPPED",
+   "basis": "owner swaps powered-off between flights; one README line only"
+  }
+ ],
+ "total_h1_crawl_g": 904.6760915112484,
+ "total_h2_crawl_g": 861.4803327069448,
+ "total_h3_crawl_g": 840.8604171537844,
+ "h3_vs_h2_g": -20.619915553160354,
+ "h3_vs_h1_g": -63.81567435746399
+}

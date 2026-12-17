@@ -1,0 +1,90 @@
+[
+ {
+  "file": "t1p5_sheet01",
+  "thickness_mm": 1.5,
+  "sheet_mm": [
+   400.0,
+   100.0
+  ],
+  "parts": [
+   "WR10",
+   "WR10"
+  ],
+  "part_area_utilisation": 0.151
+ },
+ {
+  "file": "t1p6_sheet01",
+  "thickness_mm": 1.6,
+  "sheet_mm": [
+   400.0,
+   100.0
+  ],
+  "parts": [
+   "WR1",
+   "WR1",
+   "WR2",
+   "WR2"
+  ],
+  "part_area_utilisation": 0.624
+ },
+ {
+  "file": "t1p6_sheet02",
+  "thickness_mm": 1.6,
+  "sheet_mm": [
+   400.0,
+   100.0
+  ],
+  "parts": [
+   "WR3",
+   "WR3",
+   "WR4",
+   "WR4",
+   "WR9",
+   "WR9"
+  ],
+  "part_area_utilisation": 0.705
+ },
+ {
+  "file": "t1p6_sheet03",
+  "thickness_mm": 1.6,
+  "sheet_mm": [
+   400.0,
+   100.0
+  ],
+  "parts": [
+   "WR5",
+   "WR5",
+   "WR6",
+   "WR6",
+   "WR7",
+   "WR7"
+  ],
+  "part_area_utilisation": 0.658
+ },
+ {
+  "file": "t1p6_sheet04",
+  "thickness_mm": 1.6,
+  "sheet_mm": [
+   400.0,
+   100.0
+  ],
+  "parts": [
+   "WR8",
+   "WR8"
+  ],
+  "part_area_utilisation": 0.184
+ },
+ {
+  "file": "t3p0_sheet01",
+  "thickness_mm": 3.0,
+  "sheet_mm": [
+   400.0,
+   100.0
+  ],
+  "parts": [
+   "WR0",
+   "WR0"
+  ],
+  "part_area_utilisation": 0.347
+ }
+]

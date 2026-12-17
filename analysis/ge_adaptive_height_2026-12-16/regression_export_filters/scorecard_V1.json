@@ -1,0 +1,1557 @@
+{
+ "suite": "snoopy_flight_regression",
+ "suite_version": "1.0.0",
+ "run_id": "20261216-202512",
+ "timestamp_local": "2026-12-16 20:25:13",
+ "tz": "host local time (America/New_York)",
+ "vehicle": "V1",
+ "label": "Unclass V1 (v6.6 + nose ballast, fixed CAD EDF jets)",
+ "status": "PASS",
+ "mass": {
+  "Ixx": 0.0671493,
+  "Iyy": 0.18062,
+  "Izz": 0.22157,
+  "cg_pct": 45,
+  "m_kg": 1.7861,
+  "zcg_m": 0.07895
+ },
+ "tests": {
+  "T0": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T0.sign",
+     "desc": "IBIT: surface command sign -> angular accel sign (elev/ail/rud) + sweep sign (incl. flap)",
+     "metric": "sign_errors",
+     "value": 0,
+     "unit": "count",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.travel",
+     "desc": "IBIT: full-deflection sweep end-hold position / command, worst surface",
+     "metric": "travel_ratio_min",
+     "value": 1.0,
+     "unit": "frac",
+     "kind": "min",
+     "pass": 0.99,
+     "warn": 0.97,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.deadtime",
+     "desc": "IBIT: measured dead time vs DroneCAN 7.5 + servo 15 ms spec (1 tick = 2.5 ms)",
+     "metric": "deadtime_err_ms_max",
+     "value": 0.0,
+     "unit": "ms",
+     "kind": "max",
+     "pass": 2.5,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.slew",
+     "desc": "IBIT: peak surface rate / 269.2 deg/s ES08MA II slew (must not exceed)",
+     "metric": "slew_ratio_max",
+     "value": 1.0,
+     "unit": "-",
+     "kind": "max",
+     "pass": 1.0001,
+     "warn": 1.05,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.slew_reach",
+     "desc": "IBIT: full swing reaches the slew limit (actuator model alive)",
+     "metric": "slew_ratio_min",
+     "value": 1.0,
+     "unit": "-",
+     "kind": "min",
+     "pass": 0.95,
+     "warn": 0.8,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.servo9495",
+     "desc": "IBIT: SERVO 94/95 boot->takeoff->cruise ownership conflicts",
+     "metric": "servo9495_conflicts",
+     "value": 0,
+     "unit": "frames",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.conflict_det",
+     "desc": "IBIT: 94/95 conflict detector self-test (forced double write is caught)",
+     "metric": "conflict_detector_failed",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.lru_rates",
+     "desc": "IBIT: LRU update rates IMU 400 / pitot 100 / ToF 50 / GPS 10 Hz",
+     "metric": "lru_rate_err_pct",
+     "value": 0.0,
+     "unit": "%",
+     "kind": "max",
+     "pass": 1.0,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.health",
+     "desc": "IBIT: all ISM health flags good, no synthetic airspeed, on healthy LRUs",
+     "metric": "nominal_health_flag_bad",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.fault_trip",
+     "desc": "IBIT: stale/out-of-range ToF, pitot, GPS, IMU each trip their fault flag (7 cases)",
+     "metric": "fault_trips_missed",
+     "value": 0,
+     "unit": "count",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.tof_latency",
+     "desc": "IBIT: ToF stale/out-of-range -> tof_ok = false latency (ISM T_INVALID 0.5 s)",
+     "metric": "tof_trip_latency_s",
+     "value": 0.48,
+     "unit": "s",
+     "kind": "max",
+     "pass": 0.6,
+     "warn": 1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.synth",
+     "desc": "IBIT: synthetic airspeed fallback error during a pitot dropout",
+     "metric": "synth_airspeed_err_mps",
+     "value": 0.0,
+     "unit": "m/s",
+     "kind": "max",
+     "pass": 0.5,
+     "warn": 1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.ibit_pass",
+     "desc": "Boot: IBIT pass + EDF armed + battery OK -> PREFLIGHT/IBIT -> TAKEOFF allowed",
+     "metric": "nominal_boot_blocked",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.interlocks",
+     "desc": "Boot: TAKEOFF blocked on IBIT fail / EDF disarmed / low V / low SoC / 4S-in-3S (5 cases)",
+     "metric": "interlock_leaks",
+     "value": 0,
+     "unit": "count",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.edf_interlock",
+     "desc": "Boot: SERVO 94/95 output held at 0 while the EDFs are disarmed",
+     "metric": "edf_disarmed_output_max",
+     "value": 0.0,
+     "unit": "-",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T0.pitot_fb",
+     "desc": "IBIT: pitot-lost fallback mode logic (hold/synthetic blend, latch, wind-vector synthetic, baro-aided height, safe-return director phases, warning, speed floor; 10 unit cases)",
+     "metric": "pitot_fb_unit_fail",
+     "value": 0,
+     "unit": "count",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    }
+   ]
+  },
+  "T1": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T1.sm_min",
+     "desc": "min static margin over CG corners",
+     "metric": "static_margin_min",
+     "value": 0.402643,
+     "unit": "MAC",
+     "kind": "min",
+     "pass": 0.05,
+     "warn": 0.02,
+     "status": "PASS"
+    },
+    {
+     "id": "T1.sm_max",
+     "desc": "max static margin (nose-heavy / elevator power)",
+     "metric": "static_margin_max",
+     "value": 0.463098,
+     "unit": "MAC",
+     "kind": "max",
+     "pass": 0.55,
+     "warn": 0.7,
+     "status": "PASS"
+    },
+    {
+     "id": "T1.de_trim",
+     "desc": "|cruise trim elevator| / travel, worst CG corner",
+     "metric": "trim_elev_frac_max",
+     "value": 0.116052,
+     "unit": "frac",
+     "kind": "max",
+     "pass": 0.5,
+     "warn": 0.75,
+     "status": "PASS"
+    },
+    {
+     "id": "T1.height_stab",
+     "desc": "Irodov margin x_alpha - x_h, worst CG corner",
+     "metric": "height_stab_margin_min",
+     "value": 0.238762,
+     "unit": "MAC",
+     "kind": "min",
+     "pass": 0.05,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T1.dCLdh",
+     "desc": "heave stiffness dCL/d(h/c) at cruise (must be < 0)",
+     "metric": "dCL_dhc",
+     "value": -0.268731,
+     "unit": "1/(h/c)",
+     "kind": "max",
+     "pass": -0.05,
+     "warn": 0.0,
+     "status": "PASS"
+    }
+   ]
+  },
+  "T10": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T10.sea_gap",
+     "desc": "changing sea state (calm/10/25 mm/calm, sensors): min float clearance (= T5.waves gate) [GEA-REQ-004]",
+     "metric": "sea_min_gap_mm",
+     "value": 35.3021,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 10.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.sea_valid",
+     "desc": "test validity: low cruise active when the 25 mm waves arrive",
+     "metric": "sea_not_low_at_step",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.sea_exit",
+     "desc": "25 mm waves arrive -> command back at nominal [GEA-REQ-003]",
+     "metric": "sea_exit_latency_s",
+     "value": 0.52,
+     "unit": "s",
+     "kind": "max",
+     "pass": 1.5,
+     "warn": 3.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.sea_floor",
+     "desc": "height command never below the low-cruise height [GEA-REQ-001]",
+     "metric": "sea_cmd_below_low",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.sea_reentry",
+     "desc": "returns to low cruise once the sea calms [GEA-REQ-002]",
+     "metric": "sea_not_reentered",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.sea_low_info",
+     "desc": "INFO: fraction of the changing-sea run with the command lowered",
+     "metric": "sea_low_frac",
+     "value": 0.624067,
+     "unit": "-",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T10.fault_valid",
+     "desc": "test validity: low cruise active when each sensor fault is injected",
+     "metric": "fault_not_low_at_fault",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.fault_exit",
+     "desc": "ToF dropout / ToF +40 mm bias / pitot dropout at low cruise -> fail-safe to nominal [GEA-REQ-005]",
+     "metric": "fault_exit_max_s",
+     "value": 0.5,
+     "unit": "s",
+     "kind": "max",
+     "pass": 1.0,
+     "warn": 2.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.fault_gap",
+     "desc": "sensor faults at low cruise: min float clearance (= T7.glint_gap / T7.tofloss_gap) [GEA-REQ-005]",
+     "metric": "fault_min_gap_mm",
+     "value": 26.6773,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 15.0,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.fault_lockout",
+     "desc": "no re-entry to low cruise within the fault lock-out [GEA-REQ-005]",
+     "metric": "fault_reentry_in_lockout",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.lowgust_adm",
+     "desc": "+/-G_MIN longitudinal gust at low cruise (sensors): float clearance kept = M_CLR [GEA-REQ-006]",
+     "metric": "lowgust_adm_min_gap_mm",
+     "value": 39.3677,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.lowgust_design",
+     "desc": "unwarned +/-1.5 m/s design gust at low cruise (sensors): no float strike (= T3.clear) [GEA-REQ-006]",
+     "metric": "lowgust_design_min_gap_mm",
+     "value": 14.9717,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 5.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.speedstep",
+     "desc": "+/-10 % airspeed command step at 110 and 85 mm: max height excursion [GEA-REQ-007]",
+     "metric": "speedstep_dh_mm",
+     "value": 15.8315,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 25.0,
+     "warn": 40.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.speedstep_gap",
+     "desc": "+/-10 % speed steps: min float clearance [GEA-REQ-007]",
+     "metric": "speedstep_min_gap_mm",
+     "value": 38.4,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.speedstep_legacy",
+     "desc": "INFO: same steps with the legacy mixing (before)",
+     "metric": "info_speedstep_dh_legacy_mm",
+     "value": 37.997,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T10.binding_cf",
+     "desc": "INFO: controls-fixed trim height shift per +1 % speed (plant)",
+     "metric": "info_binding_cf_dh_per_1pct_mm",
+     "value": 22.8962,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T10.zeta",
+     "desc": "closed-loop height damping from 10 mm steps at 85 and 110 mm (= T3.zeta) [GEA-REQ-008]",
+     "metric": "zeta_cl_min",
+     "value": 0.601371,
+     "unit": "-",
+     "kind": "min",
+     "pass": 0.3,
+     "warn": 0.15,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.range_calm",
+     "desc": "calm water: adaptive vs fixed 110 mm propulsive energy per km (range gain >= 0) [GEA-REQ-009]",
+     "metric": "range_gain_calm_pct",
+     "value": 3.93644,
+     "unit": "%",
+     "kind": "min",
+     "pass": 0.0,
+     "warn": -1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T10.range_rough",
+     "desc": "INFO: 25 mm waves: adaptive vs fixed (expected ~0: stays at 110)",
+     "metric": "range_gain_rough_pct",
+     "value": 0.0,
+     "unit": "%",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T10.lowfrac_calm",
+     "desc": "INFO: calm 60 s run, fraction of time lowered",
+     "metric": "low_frac_calm",
+     "value": 1.0,
+     "unit": "-",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    }
+   ]
+  },
+  "T2": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T2.hump",
+     "desc": "min net forward-accel margin m*a_min before liftoff (hump or post-ramp-off), worst chain",
+     "metric": "hump_margin_N_min",
+     "value": 4.20788,
+     "unit": "N",
+     "kind": "min",
+     "pass": 2.0,
+     "warn": 1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.liftoff_t",
+     "desc": "liftoff time, worst chain (planar model)",
+     "metric": "liftoff_t_max",
+     "value": 2.8745,
+     "unit": "s",
+     "kind": "max",
+     "pass": 4.0,
+     "warn": 6.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.liftoff_x",
+     "desc": "liftoff distance, worst chain",
+     "metric": "liftoff_x_max",
+     "value": 13.8602,
+     "unit": "m",
+     "kind": "max",
+     "pass": 20.0,
+     "warn": 30.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.water_pitch",
+     "desc": "peak planing pitch",
+     "metric": "peak_water_pitch_max",
+     "value": 7.06401,
+     "unit": "deg",
+     "kind": "max",
+     "pass": 10.0,
+     "warn": 13.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.suction",
+     "desc": "peak jet-induced wing suction in the 40-80 mm band",
+     "metric": "suction_peak_min",
+     "value": 0.0,
+     "unit": "N",
+     "kind": "min",
+     "pass": -0.5,
+     "warn": -1.5,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.recontact",
+     "desc": "water re-contact after liftoff",
+     "metric": "recontact_s_max",
+     "value": 0.0,
+     "unit": "s",
+     "kind": "max",
+     "pass": 0.0,
+     "warn": 0.2,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.nosein",
+     "desc": "nose-in / porpoise dig",
+     "metric": "nose_in_any",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.edf_mAh",
+     "desc": "bow-EDF charge used, worst chain",
+     "metric": "edf_mAh_max",
+     "value": 24.89,
+     "unit": "mAh",
+     "kind": "max",
+     "pass": 30.0,
+     "warn": 50.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.servo9495",
+     "desc": "SERVO 94/95: rampoff and popup writing in the same frame (OSM arbitration)",
+     "metric": "servo9495_conflicts",
+     "value": 0,
+     "unit": "frames",
+     "kind": "max",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T2.rampoff_replay",
+     "desc": "INFO: FACS ramp-off trigger replay vs plant state machine",
+     "metric": "rampoff_replay_dt_s",
+     "value": 0.26,
+     "unit": "s",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    }
+   ]
+  },
+  "T3": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T3.overshoot",
+     "desc": "worst height-step overshoot",
+     "metric": "overshoot_max_pct",
+     "value": 5.59602,
+     "unit": "%",
+     "kind": "max",
+     "pass": 25.0,
+     "warn": 40.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T3.settle",
+     "desc": "worst settling time (band max(10 %, 3 mm))",
+     "metric": "settle_max_s",
+     "value": 1.48,
+     "unit": "s",
+     "kind": "max",
+     "pass": 2.0,
+     "warn": 3.5,
+     "status": "PASS"
+    },
+    {
+     "id": "T3.zeta",
+     "desc": "pitch-heave damping (from step overshoot)",
+     "metric": "zeta_min",
+     "value": 0.676148,
+     "unit": "-",
+     "kind": "min",
+     "pass": 0.3,
+     "warn": 0.15,
+     "status": "PASS"
+    },
+    {
+     "id": "T3.clear",
+     "desc": "min float/water clearance over the step sequence",
+     "metric": "min_float_gap_mm",
+     "value": 12.0004,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 5.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T3.hold_rms",
+     "desc": "INFO: RMS height error in the last 1.5 s of each step",
+     "metric": "hold_rms_mm",
+     "value": 1.36687,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T3.servo_sat",
+     "desc": "servo saturation (any surface at +/-100 %), % of time",
+     "metric": "servo_sat_pct",
+     "value": 0.0,
+     "unit": "%",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 15.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T3.orig30",
+     "desc": "INFO: min float gap if the original 30 mm step is commanded (floor 35 mm)",
+     "metric": "info_orig30_min_float_gap_mm",
+     "value": 8.64892,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    }
+   ]
+  },
+  "T4": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T4.tip_clear",
+     "desc": "min wingtip-float clearance, all turn classes (Large IGE, Medium 20, Tight 30)",
+     "metric": "min_tip_clear_mm",
+     "value": 41.2079,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.speed_loss",
+     "desc": "speed loss from turn entry",
+     "metric": "speed_loss_max",
+     "value": 0.878134,
+     "unit": "m/s",
+     "kind": "max",
+     "pass": 2.0,
+     "warn": 3.5,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.recovery",
+     "desc": "rollout / descent start -> back in the cruise +/- 15 mm GE band (held 1 s)",
+     "metric": "recovery_max_s",
+     "value": 2.38,
+     "unit": "s",
+     "kind": "max",
+     "pass": 6.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.alpha",
+     "desc": "peak free-air CL / CLmax (stall margin)",
+     "metric": "clf_clmax_max",
+     "value": 0.603206,
+     "unit": "-",
+     "kind": "max",
+     "pass": 0.8,
+     "warn": 0.9,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.servo_sat",
+     "desc": "servo saturation, % of time (both turns)",
+     "metric": "servo_sat_pct",
+     "value": 0.0,
+     "unit": "%",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 15.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.aileron",
+     "desc": "peak aileron command / full travel (roll authority margin)",
+     "metric": "ail_peak_frac",
+     "value": 0.794035,
+     "unit": "frac",
+     "kind": "max",
+     "pass": 0.9,
+     "warn": 1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.ay_rms",
+     "desc": "lateral specific force RMS while banked (ball in centre; 0.05 g / 0.10 g)",
+     "metric": "ay_rms_max",
+     "value": 0.393055,
+     "unit": "m/s2",
+     "kind": "max",
+     "pass": 0.49,
+     "warn": 0.98,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.large_popup",
+     "desc": "Large IGE turn stays in ground effect (no pop-up)",
+     "metric": "large_peak_h_mm",
+     "value": 147.442,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 200.0,
+     "warn": 300.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.large_clear",
+     "desc": "Large IGE turn tip-float clearance",
+     "metric": "large_tip_clear_mm",
+     "value": 41.2079,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T4.large_rad",
+     "desc": "INFO: Large turn radius",
+     "metric": "large_radius_m",
+     "value": 144.221,
+     "unit": "m",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    }
+   ]
+  },
+  "T5": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T5.vgust",
+     "desc": "+/-1.5 m/s 1-cos vertical gust (surface-blocked, H 0.5/1/2 m)",
+     "metric": "min_gap_vgust_mm",
+     "value": 57.404,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T5.lgust",
+     "desc": "+/-1.5 m/s 1-cos longitudinal gust (H 4 m)",
+     "metric": "min_gap_lgust_mm",
+     "value": 35.4375,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T5.waves",
+     "desc": "+/-25 mm sinusoidal waves, lambda 1.5 and 6 m",
+     "metric": "min_gap_waves_mm",
+     "value": 56.9685,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 10.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T5.pitch",
+     "desc": "peak pitch deviation, all gusts",
+     "metric": "peak_pitch_dev_deg",
+     "value": 2.51612,
+     "unit": "deg",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 8.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T5.recovery",
+     "desc": "gust end -> back within 10 mm of hold (held 0.5 s)",
+     "metric": "recovery_max_s",
+     "value": 0.9,
+     "unit": "s",
+     "kind": "max",
+     "pass": 2.0,
+     "warn": 4.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T5.uniform_info",
+     "desc": "INFO: unblocked uniform -1.5 m/s, H 2 m (old over-conservative gate)",
+     "metric": "min_gap_uniform_mm",
+     "value": -0.195013,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T5.servo_sat",
+     "desc": "servo saturation, % of time (worst gust/wave case)",
+     "metric": "servo_sat_pct",
+     "value": 0.0,
+     "unit": "%",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 15.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T5.trade_h85v12p5",
+     "desc": "INFO trade: longitudinal gust min float gap at the old 85 mm / 12.5 m/s cruise",
+     "metric": "info_lgust_h85_v12p5_mm",
+     "value": 6.56525,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T5.trade_h110v14",
+     "desc": "INFO trade: ... at 110 mm / 14 m/s cruise",
+     "metric": "info_lgust_h110_v14_mm",
+     "value": 35.4375,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T5.trade_h120v14",
+     "desc": "INFO trade: ... at 120 mm / 14 m/s cruise",
+     "metric": "info_lgust_h120_v14_mm",
+     "value": 44.5085,
+     "unit": "mm",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    }
+   ]
+  },
+  "T6a": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T6a.yaw",
+     "desc": "heading excursion after one bow EDF fails mid-hump",
+     "metric": "yaw_excursion_deg",
+     "value": 1.98331,
+     "unit": "deg",
+     "kind": "max",
+     "pass": 10.0,
+     "warn": 20.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6a.rudder",
+     "desc": "max rudder yaw moment / EDF asymmetric moment at failure",
+     "metric": "rudder_authority_ratio",
+     "value": 4.31493,
+     "unit": "-",
+     "kind": "min",
+     "pass": 1.5,
+     "warn": 1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6a.liftoff",
+     "desc": "liftoff time continuing on one EDF",
+     "metric": "oei_liftoff_t",
+     "value": 3.428,
+     "unit": "s",
+     "kind": "max",
+     "pass": 6.0,
+     "warn": 8.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6a.nosein",
+     "desc": "nose-in after the failure",
+     "metric": "nose_in_any",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    }
+   ]
+  },
+  "T6b": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T6b.sink",
+     "desc": "touchdown sink rate, power-off flare from GE cruise",
+     "metric": "td_sink_mps",
+     "value": 0.0338615,
+     "unit": "m/s",
+     "kind": "max",
+     "pass": 0.3,
+     "warn": 0.6,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.pitch",
+     "desc": "pitch at touchdown (nose-up)",
+     "metric": "td_pitch_deg",
+     "value": 2.86326,
+     "unit": "deg",
+     "kind": "min",
+     "pass": 2.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.post_pitch",
+     "desc": "min pitch in the 2 s run-out",
+     "metric": "post_td_pitch_min_deg",
+     "value": -1.45355,
+     "unit": "deg",
+     "kind": "min",
+     "pass": -3.0,
+     "warn": -8.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.nosedig",
+     "desc": "bow point under water during run-out",
+     "metric": "nose_dig",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.bounce",
+     "desc": "CG rise after first water contact (bounce)",
+     "metric": "td_bounce_mm",
+     "value": 0.183771,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 10.0,
+     "warn": 25.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.relift",
+     "desc": "re-lift after touchdown (> 0.1 s with no water contact)",
+     "metric": "relift",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.swing",
+     "desc": "flare smoothness: largest height climb-back between power cut and touchdown",
+     "metric": "flare_h_reversal_mm",
+     "value": 5.68049,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 10.0,
+     "warn": 25.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T6b.elev_release",
+     "desc": "elevator servo command released to centre (SERVO8_TRIM) on the water, last 1 s of run-out",
+     "metric": "runout_elev_cmd_abs_max_deg",
+     "value": 0.0,
+     "unit": "deg",
+     "kind": "max",
+     "pass": 3.0,
+     "warn": 8.0,
+     "status": "PASS"
+    }
+   ]
+  },
+  "T7": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T7.hold_gap",
+     "desc": "sensor-driven height steps (50-164 mm): min float clearance",
+     "metric": "hold_min_float_gap_mm",
+     "value": 19.2157,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 5.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.hold_rms",
+     "desc": "sensor-driven hold: RMS height error at end of each step",
+     "metric": "hold_rms_mm",
+     "value": 2.7664,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 6.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.hold_os",
+     "desc": "sensor-driven steps: worst overshoot (noise floor ~5 mm RMS)",
+     "metric": "hold_overshoot_max_mm",
+     "value": 10.0301,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 12.0,
+     "warn": 20.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.hold_settle",
+     "desc": "sensor-driven steps: settling (band max(10 %, 8 mm))",
+     "metric": "hold_settle_max_s",
+     "value": 2.48,
+     "unit": "s",
+     "kind": "max",
+     "pass": 3.6,
+     "warn": 4.0,
+     "status": "PASS",
+     "src": "DERIVED analysis/sv1_t7_settle_derivation_2026-12-14 (settled before the next T7 height command: WARN = 4.0 s step spacing, PASS = 3.6 s keeps 10 % of the window; climb-rate limit 0.35 m/s bounds the reference from below); check: tools/derive_t7_settle.py --check"
+    },
+    {
+     "id": "T7.est_h",
+     "desc": "estimator height error vs truth, RMS",
+     "metric": "est_h_rms_mm",
+     "value": 1.56574,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 4.0,
+     "warn": 8.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.est_hd",
+     "desc": "estimator vertical-speed error vs truth, RMS",
+     "metric": "est_hd_rms_mps",
+     "value": 0.00509652,
+     "unit": "m/s",
+     "kind": "max",
+     "pass": 0.03,
+     "warn": 0.06,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.turn_clear",
+     "desc": "30 deg pop-up turn on sensors: min wingtip-float clearance",
+     "metric": "turn_min_tip_clear_mm",
+     "value": 71.0688,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.turn_recovery",
+     "desc": "30 deg pop-up turn on sensors: rollout -> GE band",
+     "metric": "turn_recovery_s",
+     "value": 2.26,
+     "unit": "s",
+     "kind": "max",
+     "pass": 6.0,
+     "warn": 10.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.lgust",
+     "desc": "+/-1.5 m/s longitudinal gust on sensors: min float gap",
+     "metric": "lgust_min_gap_mm",
+     "value": 34.4411,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.waves",
+     "desc": "+/-25 mm waves on sensors: min float gap",
+     "metric": "waves_min_gap_mm",
+     "value": 47.9261,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 10.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.glint_gap",
+     "desc": "ToF glints (+150/-40/+100/-45 mm) + 0.4 s dropout during a descent: min float gap",
+     "metric": "stress_min_float_gap_mm",
+     "value": 51.7486,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 15.0,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.glint_dev",
+     "desc": "glint/dropout stress: max height deviation vs the fault-free sensor run",
+     "metric": "stress_dev_vs_clean_mm",
+     "value": 7.78025,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 12.0,
+     "warn": 25.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.glint_est",
+     "desc": "glint/dropout stress: max estimator height error",
+     "metric": "stress_est_err_mm",
+     "value": 10.5711,
+     "unit": "mm",
+     "kind": "max",
+     "pass": 15.0,
+     "warn": 30.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.pitot_gap",
+     "desc": "pitot dropout 1-4.5 s through a +/-1.5 m/s gust: min float gap",
+     "metric": "pitot_min_gap_mm",
+     "value": 27.2516,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 25.0,
+     "warn": 0.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.pitot_verr",
+     "desc": "pitot dropout: max airspeed estimate error (GPS-minus-held-wind fallback)",
+     "metric": "pitot_V_err_max",
+     "value": 1.46041,
+     "unit": "m/s",
+     "kind": "max",
+     "pass": 2.0,
+     "warn": 3.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.servo_sat",
+     "desc": "all T7 cases: servo saturation, % of time",
+     "metric": "servo_sat_pct_max",
+     "value": 0.0,
+     "unit": "%",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 15.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.chatter_hold",
+     "desc": "elevator command RMS rate, noisy hold (limit 25 % / 37 % of the 269 deg/s servo rate)",
+     "metric": "hold_el_rate_rms_dps",
+     "value": 34.9419,
+     "unit": "deg/s",
+     "kind": "max",
+     "pass": 67.0,
+     "warn": 100.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.chatter_all",
+     "desc": "elevator command RMS rate, worst T7 case (gusts)",
+     "metric": "el_cmd_rate_rms_max_dps",
+     "value": 39.1083,
+     "unit": "deg/s",
+     "kind": "max",
+     "pass": 100.0,
+     "warn": 150.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.tofloss_gap",
+     "desc": "2 s ToF loss -> RECOVERY attitude hold: min float gap",
+     "metric": "tofloss_min_gap_mm",
+     "value": 73.8568,
+     "unit": "mm",
+     "kind": "min",
+     "pass": 15.0,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T7.tofloss_stuck",
+     "desc": "Mode Manager returns to CRUISE after ToF recovers",
+     "metric": "tofloss_stuck",
+     "value": false,
+     "unit": "-",
+     "kind": "bool_false",
+     "pass": 0,
+     "warn": 0,
+     "status": "PASS"
+    }
+   ]
+  },
+  "T8": {
+   "status": "PASS",
+   "gates": [
+    {
+     "id": "T8.dyad_compile",
+     "desc": "Dyad SnoopySystems + snoopy_t8_power.dyad compiled & bench solved (0 ok, 1 no record, 2 failed)",
+     "metric": "dyad_compile_missing",
+     "value": 0.0,
+     "unit": "-",
+     "kind": "max",
+     "pass": 0,
+     "warn": 1,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.dyad_parity",
+     "desc": "Julia T8 power chain vs compiled Dyad SnoopyT8Bench3S/4S: max error (V, I, T)",
+     "metric": "dyad_parity_pct",
+     "value": 0.108024,
+     "unit": "%",
+     "kind": "max",
+     "pass": 2.0,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.servo_rate",
+     "desc": "peak surface rate / 269.2 deg/s ES08MA II slew, worst-case sortie",
+     "metric": "servo_rate_ratio",
+     "value": 1.0,
+     "unit": "-",
+     "kind": "max",
+     "pass": 1.0001,
+     "warn": 1.05,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.servo_rate_sat",
+     "desc": "time any surface runs at >= 98 % of the slew limit (rate clipping)",
+     "metric": "servo_rate_sat_pct",
+     "value": 0.0549209,
+     "unit": "%",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 15.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.servo_speed",
+     "desc": "loaded servo speed available / required (torque-speed line, 5.0 V)",
+     "metric": "servo_speed_margin_min",
+     "value": 1.2933,
+     "unit": "-",
+     "kind": "min",
+     "pass": 1.2,
+     "warn": 1.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.servo_torque",
+     "desc": "ES08MA II stall torque @ 5 V / peak hinge+inertia torque",
+     "metric": "servo_torque_margin",
+     "value": 5.66246,
+     "unit": "-",
+     "kind": "min",
+     "pass": 2.0,
+     "warn": 1.2,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.bec_peak",
+     "desc": "peak simultaneous servo current vs Pololu D24V50F5 5 A (pass at 50 %)",
+     "metric": "bec_peak_A",
+     "value": 0.199121,
+     "unit": "A",
+     "kind": "max",
+     "pass": 2.5,
+     "warn": 5.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.bec_rms",
+     "desc": "RMS servo current, all segments",
+     "metric": "bec_rms_A",
+     "value": 0.0276245,
+     "unit": "A",
+     "kind": "max",
+     "pass": 1.0,
+     "warn": 2.5,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.bec_stall",
+     "desc": "all 4 servos stalled (0.7 A ASSUMED each) vs 5 A BEC",
+     "metric": "bec_all_stall_A",
+     "value": 2.824,
+     "unit": "A",
+     "kind": "max",
+     "pass": 5.0,
+     "warn": 6.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.tail_deficit",
+     "desc": "airborne tail thrust demand the tail drive cannot deliver at its current limit",
+     "metric": "tail_deficit_N",
+     "value": 0.00359132,
+     "unit": "N",
+     "kind": "max",
+     "pass": 0.16,
+     "warn": 0.4,
+     "status": "PASS",
+     "src": "DERIVED analysis/sv1_gate_derivation_2026-12-14 (run budget 35 m to 13.5 m/s, 13 % thrust-model uncertainty consumed first); check: tools/derive_t8_threshold.py --check"
+    },
+    {
+     "id": "T8.tail_peak",
+     "desc": "tail motor current peak vs the configured tail current limit (motor datasheet maximum is higher)",
+     "metric": "tail_motor_peak_A",
+     "value": 23.0,
+     "unit": "A",
+     "kind": "max",
+     "pass": 23.0,
+     "warn": 30.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.esc_peak",
+     "desc": "ARK 4IN1 per-channel peak vs 25 A closed-bay derate (50 A with airflow)",
+     "metric": "esc_ch_peak_A",
+     "value": 23.0,
+     "unit": "A",
+     "kind": "max",
+     "pass": 25.0,
+     "warn": 50.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.edf_peak",
+     "desc": "bow EDF current per fan vs AEO M1306-8000KV 17.6 A @ 12.6 V datasheet max",
+     "metric": "edf_each_peak_A",
+     "value": 14.7784,
+     "unit": "A",
+     "kind": "max",
+     "pass": 17.6,
+     "warn": 20.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.pack_C",
+     "desc": "3S 1300 pack peak C-rate (gate 40C real vs 130C marketing)",
+     "metric": "pack_peak_C",
+     "value": 39.0232,
+     "unit": "C",
+     "kind": "max",
+     "pass": 40.0,
+     "warn": 65.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.vcell_hump",
+     "desc": "min loaded cell voltage, takeoff hump at 30 % SoC (EDFs + tail full)",
+     "metric": "vcell_min_hump",
+     "value": 3.37463,
+     "unit": "V/cell",
+     "kind": "min",
+     "pass": 3.3,
+     "warn": 3.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.vcell_turn",
+     "desc": "min loaded cell voltage, 30 deg pop-up turn at 20 % SoC (BATT_CRT 3.40)",
+     "metric": "vcell_min_turn",
+     "value": 3.56234,
+     "unit": "V/cell",
+     "kind": "min",
+     "pass": 3.4,
+     "warn": 3.3,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.pack_dT",
+     "desc": "adiabatic bagged-pack temperature rise per aggressive cycle",
+     "metric": "pack_dT_K",
+     "value": 1.18013,
+     "unit": "K",
+     "kind": "max",
+     "pass": 15.0,
+     "warn": 25.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.endur_nom",
+     "desc": "nominal pond cruise 110 mm / 14 m/s endurance, 100 -> 20 % SoC",
+     "metric": "endurance_nom_min",
+     "value": 10.45,
+     "unit": "min",
+     "kind": "min",
+     "pass": 10.0,
+     "warn": 6.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.endur_wc",
+     "desc": "worst-case sortie: assisted takeoff + repeated 30 deg figure-8s/gusts/waves to 20 % SoC",
+     "metric": "endurance_wc_min",
+     "value": 8.11967,
+     "unit": "min",
+     "kind": "min",
+     "pass": 5.0,
+     "warn": 3.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.energy",
+     "desc": "energy closure: OCV energy = terminal energy + I2R loss, per cycle",
+     "metric": "energy_balance_pct",
+     "value": 0.000477133,
+     "unit": "%",
+     "kind": "max",
+     "pass": 1.0,
+     "warn": 3.0,
+     "status": "PASS"
+    },
+    {
+     "id": "T8.cruise_I",
+     "desc": "INFO: nominal cruise pack current (incl. avionics + servos)",
+     "metric": "cruise_I_A",
+     "value": 5.67766,
+     "unit": "A",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T8.info_4s_hump",
+     "desc": "INFO 4S 3300 (hw34): min cell V at the 30 % SoC hump, same thrust",
+     "metric": "info_4s_vcell_min_hump",
+     "value": 3.52762,
+     "unit": "V/cell",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T8.info_4s_nom",
+     "desc": "INFO 4S 3300 (hw34): nominal cruise endurance (+232 g NOT flown)",
+     "metric": "info_4s_endurance_nom_min",
+     "value": 34.5,
+     "unit": "min",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    },
+    {
+     "id": "T8.info_4s_wc",
+     "desc": "INFO 4S 3300 (hw34): worst-case sortie endurance (+232 g NOT flown)",
+     "metric": "info_4s_endurance_wc_min",
+     "value": 28.506,
+     "unit": "min",
+     "kind": "info",
+     "pass": 0,
+     "warn": 0,
+     "status": "INFO"
+    }
+   ]
+  }
+ },
+ "mission": {
+  "closed_loop": true,
+  "end_dist_to_launch_m": 0.0,
+  "rest_dist_to_launch_m": 6.57426,
+  "completed": true
+ }
+}

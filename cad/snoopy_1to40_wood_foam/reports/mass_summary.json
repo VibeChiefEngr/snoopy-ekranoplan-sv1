@@ -1,0 +1,251 @@
+{
+ "materials": {
+  "balsa_sheet": [
+   0.112,
+   "g/cm3",
+   "light balsa ~7 lb/ft3 (Specialized Balsa grades: light 6-10, medium 10-14 lb/ft3); select sheets by weight"
+  ],
+  "balsa_rib": [
+   0.144,
+   "g/cm3",
+   "light-medium balsa ~9 lb/ft3 for ribs, sticks, posts"
+  ],
+  "lite_ply": [
+   0.45,
+   "g/cm3",
+   "poplar laser lite-ply ~450 kg/m3 (Panguaneta / Kitronik poplar laser ply class), approx"
+  ],
+  "depron": [
+   0.033,
+   "g/cm3",
+   "Depron 6 mm: 198 g/m2, 33 kg/m3 (R&G datasheet via lindinger.at)"
+  ],
+  "xps": [
+   0.028,
+   "g/cm3",
+   "XPS insulation board (Foamular 150 class) ~1.5-1.8 lb/ft3"
+  ],
+  "glass_cloth": [
+   25.4,
+   "g/m2",
+   "0.75 oz/yd2 E-glass (Fiberglass Warehouse / Radical RC listing)"
+  ],
+  "resin_wet": [
+   40.0,
+   "g/m2",
+   "finishing epoxy wet-out + fill on foam/balsa, squeegeed: ~1.6x cloth weight (A)"
+  ],
+  "film": [
+   43.0,
+   "g/m2",
+   "Oracover Oralight opaque 43 g/m2 incl. adhesive (lindinger.at); transparent 36 g/m2"
+  ],
+  "glue_frac": [
+   0.07,
+   "-",
+   "aliphatic/CA glue allowance as a fraction of wood mass (A)"
+  ],
+  "lw_pla": [
+   0.62,
+   "g/cm3",
+   "foamed LW-PLA as in v6"
+  ]
+ },
+ "results": {
+  "A": {
+   "name": "A  v6 all-printed (baseline)",
+   "M_no_ballast": 1613.75,
+   "cg_no_ballast_x": 641.6096762199845,
+   "cg_pct_no_ballast": 49.73086701684667,
+   "ballast_g": 32.54706945238292,
+   "nose_ballast_g": 32.54706945238292,
+   "tail_ballast_g": 0.0,
+   "battery_aft_mm": 0.0,
+   "AUW_g": 1646.25,
+   "cg": [
+    630.1276324981018,
+    0.42797327258921797,
+    82.68359119210326
+   ],
+   "cg_pct": 45.006706693551976,
+   "Ixx_kgm2": 0.05509116418161835,
+   "Iyy_kgm2": 0.17372852319151325,
+   "Izz_kgm2": 0.20267509689303387,
+   "TW": 0.7498861047835991,
+   "wing_loading_gdm2": 66.12501393294713,
+   "V_stall_GE_ms": 9.857143895623334,
+   "contra_arm_mm": 228.5164088078967,
+   "by_group": {
+    "hardware + internals": 647.8229305476168,
+    "floats": 43.8,
+    "wing": 324.1,
+    "hull": 430.15,
+    "tail + fin": 167.83,
+    "ballast": 32.54706945238292
+   },
+   "info": {},
+   "dM_vs_A": 0.0,
+   "Iyy_ratio": 1.0,
+   "Ixx_ratio": 1.0,
+   "Izz_ratio": 1.0,
+   "bowdown_accel_ratio": 1.0,
+   "short_period_freq_ratio": 1.0,
+   "bowdown_accel_ratio_sameTW": 1.0
+  },
+  "B": {
+   "name": "B  wood/foam max (minimal prints)",
+   "M_no_ballast": 1157.65,
+   "cg_no_ballast_x": 597.7582006651405,
+   "cg_pct_no_ballast": 31.68866077273457,
+   "ballast_g": 0.0,
+   "nose_ballast_g": 0.0,
+   "tail_ballast_g": 0.0,
+   "battery_aft_mm": 299.62881916911846,
+   "AUW_g": 1157.65,
+   "cg": [
+    630.1113319190944,
+    0.5860769662678702,
+    86.55606703235
+   ],
+   "cg_pct": 44.999999999999964,
+   "Ixx_kgm2": 0.027968054287773405,
+   "Iyy_kgm2": 0.09379849684175703,
+   "Izz_kgm2": 0.1026495502229041,
+   "TW": 1.0663844858117737,
+   "wing_loading_gdm2": 46.499390967031886,
+   "V_stall_GE_ms": 8.26593223457942,
+   "contra_arm_mm": 224.64393296765,
+   "by_group": {
+    "hardware + internals": 641.0699999999998,
+    "hull": 267.86,
+    "tail + fin": 84.48999999999998,
+    "wing": 143.63,
+    "floats": 20.6
+   },
+   "info": {
+    "hull": {
+     "A_skin": 0.32535492532753174,
+     "A_bot": 0.06425325,
+     "m_form": 52.407900000000005
+    },
+    "wing": {
+     "A_half_mm2": 110328.1503276816,
+     "A_main_half": 96239.2128276816,
+     "xc": 627.9763525242455,
+     "yc": 269.2831877675693
+    },
+    "tail": {
+     "A_half": 45584.60215839039,
+     "xc": 1305.189076883643
+    }
+   },
+   "dM_vs_A": -488.5999999999999,
+   "Iyy_ratio": 0.5399142012987488,
+   "Ixx_ratio": 0.5076686017302424,
+   "Izz_ratio": 0.5064734237037499,
+   "bowdown_accel_ratio": 1.8207593663937323,
+   "short_period_freq_ratio": 1.360935756322972,
+   "bowdown_accel_ratio_sameTW": 1.2803657284772691
+  },
+  "C": {
+   "name": "C  printed hull + tail, wood wing, foam floats",
+   "M_no_ballast": 1410.08,
+   "cg_no_ballast_x": 641.319259190968,
+   "cg_pct_no_ballast": 49.611378131512225,
+   "ballast_g": 27.72103131913563,
+   "nose_ballast_g": 27.72103131913563,
+   "tail_ballast_g": 0.0,
+   "battery_aft_mm": 0.0,
+   "AUW_g": 1437.78,
+   "cg": [
+    630.1196712988079,
+    0.49002698604793504,
+    92.71275577626619
+   ],
+   "cg_pct": 45.003431145858485,
+   "Ixx_kgm2": 0.03202182091570602,
+   "Iyy_kgm2": 0.16976336591739574,
+   "Izz_kgm2": 0.17792419711658364,
+   "TW": 0.8586153653549222,
+   "wing_loading_gdm2": 57.75138802278676,
+   "V_stall_GE_ms": 9.211904385132835,
+   "contra_arm_mm": 218.4872442237338,
+   "by_group": {
+    "hardware + internals": 647.8489686808642,
+    "hull": 430.15,
+    "tail + fin": 167.83,
+    "wing": 143.63,
+    "floats": 20.6,
+    "ballast": 27.72103131913563
+   },
+   "info": {
+    "wing": {
+     "A_half_mm2": 110328.1503276816,
+     "A_main_half": 96239.2128276816,
+     "xc": 627.9763525242455,
+     "yc": 269.2831877675693
+    }
+   },
+   "dM_vs_A": -208.47000000000003,
+   "Iyy_ratio": 0.9771761297380832,
+   "Ixx_ratio": 0.5812514836342917,
+   "Izz_ratio": 0.8778789295977836,
+   "bowdown_accel_ratio": 0.9784437129234661,
+   "short_period_freq_ratio": 1.0116110747901974,
+   "bowdown_accel_ratio_sameTW": 0.8545401983702968
+  },
+  "D": {
+   "name": "D  printed hull, wood wing + tail",
+   "M_no_ballast": 1346.95,
+   "cg_no_ballast_x": 610.634512788151,
+   "cg_pct_no_ballast": 36.98647746071268,
+   "ballast_g": 49.180376327877994,
+   "nose_ballast_g": 0.0,
+   "tail_ballast_g": 49.180376327877994,
+   "battery_aft_mm": 25.0,
+   "AUW_g": 1396.15,
+   "cg": [
+    630.1179364681445,
+    0.5030097052608961,
+    85.20626436987429
+   ],
+   "cg_pct": 45.002717368904996,
+   "Ixx_kgm2": 0.028300510552836704,
+   "Iyy_kgm2": 0.13929293942478008,
+   "Izz_kgm2": 0.14781163574959322,
+   "TW": 0.8842173118934211,
+   "wing_loading_gdm2": 56.07923353226067,
+   "V_stall_GE_ms": 9.077562396800785,
+   "contra_arm_mm": 225.99373563012568,
+   "by_group": {
+    "hardware + internals": 647.8896236721218,
+    "hull": 430.15,
+    "tail + fin": 104.70000000000002,
+    "wing": 143.63,
+    "floats": 20.6,
+    "ballast": 49.180376327877994
+   },
+   "info": {
+    "wing": {
+     "A_half_mm2": 110328.1503276816,
+     "A_main_half": 96239.2128276816,
+     "xc": 627.9763525242455,
+     "yc": 269.2831877675693
+    },
+    "tail": {
+     "A_half": 45584.60215839039,
+     "xc": 1305.189076883643
+    }
+   },
+   "dM_vs_A": -250.0999999999999,
+   "Iyy_ratio": 0.8017850889760204,
+   "Ixx_ratio": 0.5137032584669797,
+   "Izz_ratio": 0.7293033925505115,
+   "bowdown_accel_ratio": 1.2334485401961912,
+   "short_period_freq_ratio": 1.1167887035310868,
+   "bowdown_accel_ratio_sameTW": 1.0460617642489978
+  }
+ },
+ "x_target": 630.1113319190945,
+ "thrust_g": 1234.5
+}

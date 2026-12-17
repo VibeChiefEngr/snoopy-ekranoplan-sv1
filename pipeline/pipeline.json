@@ -1,0 +1,173 @@
+{
+ "project": "Snoopy (1:40 A-90 Orlyonok RC ekranoplan)",
+ "baseline_tag": "baseline-v6.6",
+ "paths": {
+  "mass_csv": "cad/snoopy_1to40_printed/reports/v67_final_S274_mass_cg_lw_7x5_2026-12-06.csv",
+  "mass_json_ref": "cad/snoopy_1to40_printed/hardware_integration/v66/mass_v66_lw_7x5_v66.json",
+  "cad_geom_dir": "cad/snoopy_1to40_printed/src",
+  "cad_sources": [
+   "cad/snoopy_1to40_printed/src/geom40.py",
+   "cad/snoopy_1to40_printed/src/build40.py",
+   "cad/snoopy_1to40_printed/hardware_integration/v66/make_v66.py",
+   "cad/snoopy_1to60/src/revdash_copy/params2.py",
+   "cad/snoopy_1to60/src/revdash_copy/common.py"
+  ],
+  "cad_export_stamp": "pipeline/inputs/cad_export_stamp.json",
+  "physics_model": "flight_sw/turn_scenarios_2026-12-06/model/snoopy_physics.py",
+  "of_cases": "flight_sw/turn_scenarios_2026-12-06/model/data/of_cases.csv",
+  "scenario_dir": "flight_sw/turn_scenarios_2026-12-06",
+  "julia_takeoff_src": "analysis/takeoff_planar_2026-12-06_traces/src/takeoff_planar.jl",
+  "thrust_table": "flight_sw/turn_scenarios_2026-12-06/model/data/thrust_vs_airspeed.csv",
+  "aero_requirements": "analysis/flap_aileron_split_2026-12-06/outputs/requirements.json",
+  "turn_baseline_metrics": "flight_sw/turn_scenarios_2026-12-06/figures/turn_metrics.json",
+  "dyad_gen": "analysis/dyad_prompts_work/gen.py",
+  "geom_model_dir": "analysis/flap_aileron_split_2026-12-06/model_geom",
+  "dyad_ingest_dir": "analysis/dyad_ingest_2026-12-06",
+  "dyad_tuned_dir": "analysis/dyad_v6p4_headless_2026-12-06/outputs/sB_control_mission"
+ },
+ "rollup": {
+  "target_cg_pct_mac": 45.0,
+  "ballast_x_mm": 60.0,
+  "ballast_note": "nose ballast pod (BALLAST_POD_nose, x 60 mm) sized to put the CG at target % MAC"
+ },
+ "aero": {
+  "backend": "geom",
+  "geom_module": "analysis/flap_aileron_split_2026-12-06/model_geom/snoopy_physics_geom.py",
+  "cruise_height_m": 0.085,
+  "cruise_speed_mps": 12.5,
+  "hc_grid": [
+   0.2,
+   0.3,
+   0.5
+  ],
+  "trim_speeds_mps": [
+   10.0,
+   12.5,
+   13.0
+  ],
+  "backend_note": "geom = exec of the constants+derivative block of snoopy_physics_geom.py (OpenFOAM tables + CAD-geometry VLM control/damping/flap derivatives, split from params.json, mass/CG/inertia from params.json). stub (snoopy_physics.py constants, lumped estimates) is kept only as a comparison baseline: SNOOPY_AERO_BACKEND=stub."
+ },
+ "hosts": {
+  "heavy": [
+   "the compute node",
+   "the compute node"
+  ],
+  "sitl": [
+   "the compute node"
+  ],
+  "ssh_config": "<workspace>/bot-ssh/config",
+  "remote_root": "~/snoopy/pipeline",
+  "blender_pattern": "Blender",
+  "busy_patterns": [
+   "Blender",
+   "ffmpeg",
+   "coord_render",
+   "finisher",
+   "anim_scene",
+   "compose2",
+   "arduplane",
+   "snoopy_physics",
+   "julia.*(takeoff|controls_tuning)",
+   "simpleFoam|pisoFoam|interFoam|snappyHexMesh"
+  ],
+  "quiet_probes": 3,
+  "quiet_gap_s": 10,
+  "quiet_note": "Blender renders spawn one process per frame chunk, so a single clear pgrep can be a gap between chunks. A mini counts as free only after quiet_probes clear probes quiet_gap_s apart."
+ },
+ "tiers": {
+  "fast": "seconds, box",
+  "medium": "minutes, minis (Julia) + box (seconds-scale python)",
+  "heavy": "tens of minutes - hours, minis, one job per mini, queued behind Blender"
+ },
+ "heavy_scenarios": [
+  {
+   "run": "tsc1_lazy",
+   "env": "SGG_ON=1 SGG_H=0.085 SGG_BANK=2.6 SGG_MARG=0",
+   "tend": 150,
+   "ref": "tsc1_lazy"
+  },
+  {
+   "run": "tsc2_g5",
+   "env": "SGG_ON=1 SGG_H=0.14 SGG_BANK=5",
+   "tend": 90,
+   "ref": "tsc2_g5"
+  },
+  {
+   "run": "tsc3_g10r",
+   "env": "SGG_ON=1 SGG_H=0.18 SGG_BANK=10 SGG_RSK=3",
+   "tend": 60,
+   "ref": "tsc3_g10r"
+  },
+  {
+   "run": "tsc4_g20",
+   "env": "SGG_ON=1 SGG_H=0.27 SGG_BANK=20",
+   "tend": 45,
+   "ref": "tsc4_g20"
+  },
+  {
+   "run": "tsc5_pop45",
+   "env": "SGG_ON=0 SGG_RUDFIX=0",
+   "tend": 40,
+   "ref": "tsc5_pop45"
+  }
+ ],
+ "optional_heavy": {
+  "gust_sweep": true,
+  "openfoam_rerun": false,
+  "renders": false
+ },
+ "tuning": {
+  "use_in_sitl": true,
+  "note": "heavy SITL flies the Julia-tuned gains (work/tuned_sets.txt) when the controls_tuning stage passed; set false to fly the baseline gains",
+  "sitl_source": "file:inputs/gains_popup_A_2026-12-07.txt",
+  "sitl_source_note": "Default since 2026-12-07: large-signal pop-up retune set A (SITL-test gains, not flight-cleared; the owner approved). 'file:<path>' (relative to pipeline/) flies that gain file; 'julia' = work/tuned_sets.txt (only when controls_tuning tune_ok); 'dyad' = Dyad headless gains from paths.dyad_tuned_dir (tuned_gains.json + tuned_sets.txt; flown even if its own tuning_ok is false: SITL-test gains). Env SNOOPY_SITL_GAINS overrides."
+ },
+ "heavy_physics": {
+  "model": "geom",
+  "_doc": "geom = snoopy_physics_geom.py (CAD/VLM-derived derivatives + ES08MA II servo model); it reads mass/CG/inertia/geometry and the split from work/params.json (SNOOPY_PARAMS), so CAD/CG/split changes reach HEAVY. patched = original snoopy_physics.py with roll-up values patched in (physpatch). The split is NOT set here: it is the 'split' key of inputs/overrides.json (default S274 as-built; S310/S337/S370/S400)."
+ },
+ "dyad": {
+  "host": "the compute node",
+  "remote_root": "$HOME/snoopy/SnoopySystems/outputs",
+  "sync_dirs": [
+   "sA_airframe_servos",
+   "s1_electrical",
+   "v4"
+  ],
+  "sync_files": {
+   "s1_electrical": [
+    "c_step_response_timeseries.csv",
+    "c_step_response_summary.csv",
+    "c_chirp_bode.csv",
+    "c_chirp_summary.csv"
+   ],
+   "v4": [
+    "summary.md",
+    "E1_eigen_check.csv",
+    "E2_sweep.csv",
+    "E2_irodov_grid.csv",
+    "D_hydrostatics_check.csv",
+    "E4_static_attitude_vs_throttle.csv",
+    "F_trim_throttle.csv"
+   ]
+  },
+  "hydro_pitch_stiffness_Nm_per_rad": {
+   "cad": 16.6,
+   "dyad_v4": 14.2
+  },
+  "_doc": "read-only mirror of the Dyad model outputs on the mini (lib/dyad_sync.py); sA_airframe_servos is picked up by the actuators stage as source=dyad as soon as it exists"
+ },
+ "propulsion": {
+  "candidate": "C3x: tail motor single tail motor + APC prop, 3S, ESC current limit ~23 A (analysis/propulsion_trade_2026-12-07)",
+  "thrust_table": "pipeline/inputs/propulsion/C3x_soc100.csv",
+  "thrust_table_soc30": "pipeline/inputs/propulsion/C3x_soc30.csv",
+  "contra_scale": 1.0,
+  "hump_speed_mps": 4.4,
+  "hump_drag_N": {
+   "no_foil": 5.3,
+   "foil": 2.8
+  },
+  "tw_rule": 0.7,
+  "_note": "thrust_table null = the shipped flight_sw model table (paths.thrust_table, stage-1 6x4 x contra_scale 1.23). A candidate table (inputs/propulsion/*.csv, real N, contra_scale 1.0) replaces it in the aero stage and the FAST static T/W + hump metrics. The SITL on the minis still reads model_geom/data/thrust_vs_airspeed.csv."
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "rev": 2,
+ "generated_by": "cad/src/rev2/params2.py",
+ "units": "m (unless *_mm or *_deg)",
+ "source": {
+  "three_view": "https://commons.wikimedia.org/wiki/File:A-90_Orlyonok.svg (Kaboldy, CC BY-SA 3.0)",
+  "photos": "https://commons.wikimedia.org/wiki/Category:A-90_Orlyonok",
+  "scale": 30
+ },
+ "frame": "X aft from bow tip, Y port, Z up; Z=0 = flat wing bottom",
+ "control_surfaces": {
+  "elevator": {
+   "qty": 2,
+   "span_m": 0.43,
+   "host_chord_m": 0.15215639269406392,
+   "cf_m": 0.0456,
+   "E": 0.3,
+   "note": "T-tail elevator halves, 30 % chord (drawing), split by the fin; 45 deg LE sweep",
+   "Sf_m2": 0.01961
+  },
+  "rudder": {
+   "qty": 1,
+   "span_m": 0.198,
+   "hinge_length_m": 0.3236,
+   "host_chord_m": 0.29,
+   "cf_m": 0.087,
+   "E": 0.3,
+   "note": "span_m = vertical height deck->tailplane (198 mm after the likeness-pass fin-top raise to z 362; was 155); hinge swept ~54 deg so hinge length is longer; fin chord grows upward (260 -> 320 mm)",
+   "Sf_m2": 0.01723
+  },
+  "flap": {
+   "qty": 2,
+   "span_m": 0.1406,
+   "y_from_m": 0.15,
+   "y_to_m": 0.2906,
+   "host_chord_m": 0.3333,
+   "cf_m": 0.046,
+   "E": 0.138,
+   "note": "inner 2 of the 5 drawn TE sections per side (drawing: constant 46 mm chord, y 135-510 mm); starts at the 150 mm panel joint",
+   "Sf_m2": 0.00647
+  },
+  "aileron": {
+   "qty": 2,
+   "span_m": 0.2344,
+   "y_from_m": 0.2906,
+   "y_to_m": 0.525,
+   "host_chord_m": 0.2845,
+   "cf_m": 0.046,
+   "E": 0.162,
+   "note": "outer 3 drawn TE sections per side, to the tip float",
+   "Sf_m2": 0.01078
+  },
+  "outlet": {
+   "qty": 2,
+   "note": "swivelling bow-EDF exhaust outlets, pivot about the lateral (Y) axis at X=352 mm; 0 deg = aft, + = jet down under the wing; 0..40 deg",
+   "pivot_x_m": 0.352,
+   "pivot_y_m": 0.059,
+   "pivot_z_m": 0.092,
+   "dmax_deg": 40
+  }
+ },
+ "rev1_values": {
+  "rudder_span_cad": 0.21,
+  "rudder_span_twin": 0.3,
+  "flap_span_cad": 0.19,
+  "flap_span_twin": 0.235,
+  "aileron_span_cad": 0.235,
+  "aileron_span_twin": 0.2,
+  "elevator_span_twin": 0.27,
+  "te_hinge_xc": 0.75
+ },
+ "wing": {
+  "span_m": 1.05,
+  "root_chord_m": 0.3907,
+  "tip_chord_m": 0.254,
+  "le_sweep_deg": 15.0,
+  "area_m2": 0.3384,
+  "mac_m": 0.3272,
+  "x_le_root_m": 0.608,
+  "z_bottom_m": 0.0,
+  "airfoil": "Clark Y flat-bottom 14 %",
+  "te_surface_chord_m": 0.046,
+  "x_mac_quarter_m": 0.7552
+ },
+ "tailplane": {
+  "span_m": 0.876,
+  "root_chord_m": 0.241,
+  "tip_chord_m": 0.0665,
+  "le_sweep_deg": 45.0,
+  "area_m2": 0.1347,
+  "AR": 5.7,
+  "mac_m": 0.1703,
+  "x_le_root_m": 1.4478,
+  "z_m": 0.362,
+  "dihedral_deg": 0.0,
+  "x_mac_quarter_m": 1.6679,
+  "tail_arm_m": 0.9127,
+  "Vh": 1.11,
+  "airfoil": "NACA 0010",
+  "incidence_deg": -4.0,
+  "note": "rev 1 / ge-vlm geometry.py used AR 2.5, 30 deg sweep, span 0.58 m, arm 0.867 m, z 0.367 m -> rerun"
+ },
+ "fin": {
+  "x_le_root_m": 1.1815,
+  "z_root_m": 0.164,
+  "c_root_m": 0.26,
+  "x_le_top_m": 1.3955,
+  "z_top_m": 0.362,
+  "c_top_m": 0.32,
+  "height_m": 0.198,
+  "area_m2": 0.0574,
+  "airfoil": "NACA 0010"
+ },
+ "hull": {
+  "length_m": 1.534,
+  "beam_m": 0.119,
+  "depth_m": 0.1855,
+  "keel_z_m": -0.0215,
+  "deck_z_m": 0.164,
+  "chine_height_above_keel_m": 0.04,
+  "step_x_m": 1.159,
+  "step_height_m": 0.02
+ },
+ "battery": {
+  "type": "4S 3300 mAh LiPo, heat-sealed in PE bag (McMaster 4895T2, 6x8 in PE, double-bagged) in printed cradle",
+  "x_mm": 520.0,
+  "z_center_mm": 31.5,
+  "size_mm": [
+   138.0,
+   43.0,
+   33.0
+  ],
+  "mass_g": 369.0,
+  "tub": false
+ },
+ "floats": {
+  "length_m": 0.385,
+  "width_m": 0.018,
+  "bottom_z_m": -0.029,
+  "top_z_m": 0.032,
+  "x_from_m": 0.639,
+  "x_to_m": 1.024
+ },
+ "propulsion": {
+  "bow": {
+   "n": 2,
+   "type": "50 mm EDF inside the forward hull, top intakes, swivelling side outlets",
+   "fan_x_m": 0.175,
+   "y_m": 0.029,
+   "z_m": 0.095,
+   "outlet_x_m": 0.352,
+   "outlet_y_m": 0.059,
+   "outlet_z_m": 0.092
+  },
+  "cruise": {
+   "type": "coaxial contra-rotating tractor pair on the fin-top nacelle",
+   "motor": "Himax CR2816-1100 (164 g incl. adapters)",
+   "props": "APC 8x6E + 8x6EP (pusher-rotation) on 4S, or 9x4.7 + 8x6P - wattmeter-test",
+   "axis_z_m": 0.415,
+   "prop_x_m": [
+    1.266,
+    1.291
+   ],
+   "prop_d_m": 0.2032,
+   "esc_channels": "ARK 4in1 ch3 (front rotor) + ch4 (rear rotor)"
+  }
+ }
+}

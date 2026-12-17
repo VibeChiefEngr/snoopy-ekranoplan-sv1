@@ -1,0 +1,401 @@
+group,split,delta_deg,de_deg,soc,variant,t_lift_s,dist_m,V_lift_mps,hump_V,hump_TD,theta_max_deg,theta_min_deg,nose_in
+main,S274 (current),0,-25,s30,baseline-assumptions,2.799,15.38,9.77,3.72,2.351,19.38,0.0,no
+main,S274 (current),0,-25,s100,baseline-assumptions,2.206,12.8,10.098,3.74,2.793,20.56,0.0,no
+main,S274 (current),0,-10,s30,baseline-assumptions,2.658,14.01,9.375,4.81,2.054,9.84,-0.09,no
+main,S274 (current),0,-10,s100,baseline-assumptions,2.067,11.39,9.683,4.16,2.468,9.32,0.0,no
+main,S274 (current),0,0,s30,baseline-assumptions,4.069,27.16,12.058,4.34,1.944,7.16,-1.47,no
+main,S274 (current),0,0,s100,baseline-assumptions,3.319,24.42,13.096,4.35,2.274,8.02,-1.6,no
+main,S274 (current),10,-25,s30,baseline-assumptions,2.802,15.4,9.728,3.71,2.365,20.04,0.0,no
+main,S274 (current),10,-25,s100,baseline-assumptions,2.199,12.72,10.029,3.73,2.806,20.87,0.0,no
+main,S274 (current),10,-10,s30,baseline-assumptions,2.603,13.54,9.241,4.83,2.05,9.42,-0.08,no
+main,S274 (current),10,-10,s100,baseline-assumptions,2.04,11.14,9.575,4.16,2.465,9.13,0.0,no
+main,S274 (current),10,0,s30,baseline-assumptions,4.046,26.88,11.948,4.34,1.944,7.49,-1.47,no
+main,S274 (current),10,0,s100,baseline-assumptions,3.306,24.23,12.999,4.35,2.274,8.45,-1.6,no
+main,S274 (current),15,-25,s30,baseline-assumptions,2.731,14.7,9.506,3.71,2.37,19.15,0.0,no
+main,S274 (current),15,-25,s100,baseline-assumptions,2.197,12.67,9.982,3.73,2.811,20.91,0.0,no
+main,S274 (current),15,-10,s30,baseline-assumptions,2.732,14.77,9.685,4.83,2.049,8.8,-0.07,no
+main,S274 (current),15,-10,s100,baseline-assumptions,2.035,11.09,9.535,4.16,2.464,9.08,0.0,no
+main,S274 (current),15,0,s30,baseline-assumptions,4.038,26.78,11.896,4.34,1.944,7.58,-1.47,no
+main,S274 (current),15,0,s100,baseline-assumptions,3.301,24.17,12.949,4.35,2.274,8.58,-1.6,no
+main,S274 (current),20,-25,s30,baseline-assumptions,2.736,14.7,9.461,3.7,2.374,19.15,0.0,no
+main,S274 (current),20,-25,s100,baseline-assumptions,2.198,12.65,9.932,3.72,2.815,20.89,0.0,no
+main,S274 (current),20,-10,s30,baseline-assumptions,2.899,16.42,10.169,4.84,2.049,9.66,-0.06,no
+main,S274 (current),20,-10,s100,baseline-assumptions,2.032,11.05,9.495,4.16,2.466,9.02,0.0,no
+main,S274 (current),20,0,s30,baseline-assumptions,4.033,26.71,11.844,4.34,1.944,7.63,-1.47,no
+main,S274 (current),20,0,s100,baseline-assumptions,3.298,24.12,12.897,4.35,2.274,8.66,-1.6,no
+main,S274 (current),30,-25,s30,baseline-assumptions,2.839,15.54,9.55,3.7,2.379,20.01,0.0,no
+main,S274 (current),30,-25,s100,baseline-assumptions,2.209,12.67,9.825,3.72,2.821,20.72,0.0,no
+main,S274 (current),30,-10,s30,baseline-assumptions,2.966,17.01,10.211,4.84,2.048,10.08,-0.06,no
+main,S274 (current),30,-10,s100,baseline-assumptions,2.035,11.04,9.417,4.16,2.464,8.82,0.0,no
+main,S274 (current),30,0,s30,baseline-assumptions,4.026,26.62,11.736,4.34,1.944,7.58,-1.47,no
+main,S274 (current),30,0,s100,baseline-assumptions,3.294,24.05,12.785,4.35,2.274,8.63,-1.6,no
+main,S310,0,-25,s30,baseline-assumptions,2.799,15.38,9.77,3.72,2.351,19.38,0.0,no
+main,S310,0,-25,s100,baseline-assumptions,2.206,12.8,10.098,3.74,2.793,20.56,0.0,no
+main,S310,0,-10,s30,baseline-assumptions,2.658,14.01,9.375,4.81,2.054,9.84,-0.09,no
+main,S310,0,-10,s100,baseline-assumptions,2.067,11.39,9.683,4.16,2.468,9.32,0.0,no
+main,S310,0,0,s30,baseline-assumptions,4.069,27.16,12.058,4.34,1.944,7.16,-1.47,no
+main,S310,0,0,s100,baseline-assumptions,3.319,24.42,13.096,4.35,2.274,8.02,-1.6,no
+main,S310,10,-25,s30,baseline-assumptions,2.73,14.71,9.532,3.71,2.368,19.19,0.0,no
+main,S310,10,-25,s100,baseline-assumptions,2.196,12.69,10.008,3.73,2.809,20.94,0.0,no
+main,S310,10,-10,s30,baseline-assumptions,2.577,13.32,9.179,4.83,2.047,9.0,-0.07,no
+main,S310,10,-10,s100,baseline-assumptions,2.035,11.1,9.554,4.16,2.466,9.11,0.0,no
+main,S310,10,0,s30,baseline-assumptions,4.041,26.82,11.922,4.34,1.944,7.57,-1.47,no
+main,S310,10,0,s100,baseline-assumptions,3.303,24.19,12.975,4.35,2.274,8.55,-1.6,no
+main,S310,15,-25,s30,baseline-assumptions,2.73,14.68,9.476,3.7,2.374,19.28,0.0,no
+main,S310,15,-25,s100,baseline-assumptions,2.194,12.64,9.949,3.72,2.816,20.98,0.0,no
+main,S310,15,-10,s30,baseline-assumptions,2.864,16.09,10.106,4.84,2.055,9.34,-0.06,no
+main,S310,15,-10,s100,baseline-assumptions,2.029,11.04,9.504,4.17,2.466,9.08,0.0,no
+main,S310,15,0,s30,baseline-assumptions,4.032,26.7,11.858,4.34,1.944,7.67,-1.47,no
+main,S310,15,0,s100,baseline-assumptions,3.297,24.11,12.912,4.35,2.274,8.7,-1.6,no
+main,S310,20,-25,s30,baseline-assumptions,2.735,14.67,9.417,3.7,2.379,19.27,0.0,no
+main,S310,20,-25,s100,baseline-assumptions,2.196,12.62,9.888,3.72,2.821,20.97,0.0,no
+main,S310,20,-10,s30,baseline-assumptions,2.906,16.49,10.176,4.84,2.048,9.72,-0.06,no
+main,S310,20,-10,s100,baseline-assumptions,2.028,11.01,9.458,4.17,2.465,9.04,0.0,no
+main,S310,20,0,s30,baseline-assumptions,4.026,26.62,11.795,4.34,1.944,7.73,-1.47,no
+main,S310,20,0,s100,baseline-assumptions,3.293,24.05,12.848,4.35,2.274,8.78,-1.6,no
+main,S310,30,-25,s30,baseline-assumptions,2.763,14.77,9.294,3.69,2.385,18.92,0.0,no
+main,S310,30,-25,s100,baseline-assumptions,2.21,12.63,9.75,3.71,2.828,20.73,0.0,no
+main,S310,30,-10,s30,baseline-assumptions,3.021,17.54,10.258,4.84,2.042,11.21,-0.05,no
+main,S310,30,-10,s100,baseline-assumptions,2.034,11.01,9.364,4.17,2.464,8.82,0.0,no
+main,S310,30,0,s30,baseline-assumptions,4.018,26.51,11.662,4.34,1.944,7.64,-1.47,no
+main,S310,30,0,s100,baseline-assumptions,3.289,23.97,12.709,4.35,2.274,8.76,-1.6,no
+main,S337 (wood CAD),0,-25,s30,baseline-assumptions,2.799,15.38,9.77,3.72,2.351,19.38,0.0,no
+main,S337 (wood CAD),0,-25,s100,baseline-assumptions,2.206,12.8,10.098,3.74,2.793,20.56,0.0,no
+main,S337 (wood CAD),0,-10,s30,baseline-assumptions,2.658,14.01,9.375,4.81,2.054,9.84,-0.09,no
+main,S337 (wood CAD),0,-10,s100,baseline-assumptions,2.067,11.39,9.683,4.16,2.468,9.32,0.0,no
+main,S337 (wood CAD),0,0,s30,baseline-assumptions,4.069,27.16,12.058,4.34,1.944,7.16,-1.47,no
+main,S337 (wood CAD),0,0,s100,baseline-assumptions,3.319,24.42,13.096,4.35,2.274,8.02,-1.6,no
+main,S337 (wood CAD),10,-25,s30,baseline-assumptions,2.73,14.71,9.522,3.71,2.371,19.29,0.0,no
+main,S337 (wood CAD),10,-25,s100,baseline-assumptions,2.194,12.66,9.991,3.73,2.812,20.97,0.0,no
+main,S337 (wood CAD),10,-10,s30,baseline-assumptions,2.709,14.56,9.639,4.83,2.046,8.66,-0.07,no
+main,S337 (wood CAD),10,-10,s100,baseline-assumptions,2.032,11.07,9.54,4.17,2.464,9.11,0.0,no
+main,S337 (wood CAD),10,0,s30,baseline-assumptions,4.037,26.77,11.903,4.34,1.944,7.6,-1.47,no
+main,S337 (wood CAD),10,0,s100,baseline-assumptions,3.301,24.16,12.958,4.35,2.274,8.61,-1.6,no
+main,S337 (wood CAD),15,-25,s30,baseline-assumptions,2.731,14.68,9.46,3.7,2.377,19.4,0.0,no
+main,S337 (wood CAD),15,-25,s100,baseline-assumptions,2.192,12.61,9.925,3.72,2.819,21.03,0.0,no
+main,S337 (wood CAD),15,-10,s30,baseline-assumptions,2.911,16.57,10.234,4.84,2.054,10.03,-0.06,no
+main,S337 (wood CAD),15,-10,s100,baseline-assumptions,2.026,11.01,9.484,4.17,2.464,9.09,0.0,no
+main,S337 (wood CAD),15,0,s30,baseline-assumptions,4.027,26.64,11.831,4.34,1.944,7.72,-1.47,no
+main,S337 (wood CAD),15,0,s100,baseline-assumptions,3.295,24.08,12.887,4.35,2.274,8.78,-1.6,no
+main,S337 (wood CAD),20,-25,s30,baseline-assumptions,2.735,14.65,9.387,3.69,2.382,19.35,0.0,no
+main,S337 (wood CAD),20,-25,s100,baseline-assumptions,2.195,12.6,9.856,3.72,2.825,21.02,0.0,no
+main,S337 (wood CAD),20,-10,s30,baseline-assumptions,2.934,16.78,10.227,4.85,2.046,10.3,-0.05,no
+main,S337 (wood CAD),20,-10,s100,baseline-assumptions,2.026,10.99,9.434,4.17,2.463,9.08,0.0,no
+main,S337 (wood CAD),20,0,s30,baseline-assumptions,4.021,26.56,11.76,4.34,1.944,7.78,-1.47,no
+main,S337 (wood CAD),20,0,s100,baseline-assumptions,3.29,24.01,12.813,4.35,2.274,8.87,-1.6,no
+main,S337 (wood CAD),30,-25,s30,baseline-assumptions,2.765,14.74,9.238,3.69,2.389,18.91,0.0,no
+main,S337 (wood CAD),30,-25,s100,baseline-assumptions,2.213,12.63,9.7,3.71,2.834,20.77,0.0,no
+main,S337 (wood CAD),30,-10,s30,baseline-assumptions,3.019,17.49,10.192,4.85,2.048,11.17,-0.05,no
+main,S337 (wood CAD),30,-10,s100,baseline-assumptions,2.034,11.01,9.33,4.17,2.462,8.86,0.0,no
+main,S337 (wood CAD),30,0,s30,baseline-assumptions,4.012,26.44,11.61,4.34,1.944,7.67,-1.47,no
+main,S337 (wood CAD),30,0,s100,baseline-assumptions,3.285,23.92,12.655,4.35,2.274,8.83,-1.6,no
+main,S370,0,-25,s30,baseline-assumptions,2.799,15.38,9.77,3.72,2.351,19.38,0.0,no
+main,S370,0,-25,s100,baseline-assumptions,2.206,12.8,10.098,3.74,2.793,20.56,0.0,no
+main,S370,0,-10,s30,baseline-assumptions,2.658,14.01,9.375,4.81,2.054,9.84,-0.09,no
+main,S370,0,-10,s100,baseline-assumptions,2.067,11.39,9.683,4.16,2.468,9.32,0.0,no
+main,S370,0,0,s30,baseline-assumptions,4.069,27.16,12.058,4.34,1.944,7.16,-1.47,no
+main,S370,0,0,s100,baseline-assumptions,3.319,24.42,13.096,4.35,2.274,8.02,-1.6,no
+main,S370,10,-25,s30,baseline-assumptions,2.727,14.68,9.503,3.7,2.373,19.36,0.0,no
+main,S370,10,-25,s100,baseline-assumptions,2.192,12.64,9.975,3.72,2.815,21.03,0.0,no
+main,S370,10,-10,s30,baseline-assumptions,2.784,15.31,9.896,4.84,2.054,8.68,-0.06,no
+main,S370,10,-10,s100,baseline-assumptions,2.029,11.04,9.523,4.17,2.465,9.11,0.0,no
+main,S370,10,0,s30,baseline-assumptions,4.033,26.72,11.882,4.34,1.944,7.64,-1.47,no
+main,S370,10,0,s100,baseline-assumptions,3.298,24.13,12.938,4.35,2.274,8.68,-1.6,no
+main,S370,15,-25,s30,baseline-assumptions,2.726,14.62,9.425,3.7,2.38,19.45,0.0,no
+main,S370,15,-25,s100,baseline-assumptions,2.191,12.59,9.899,3.72,2.823,21.09,0.0,no
+main,S370,15,-10,s30,baseline-assumptions,2.914,16.61,10.234,4.85,2.054,10.17,-0.05,no
+main,S370,15,-10,s100,baseline-assumptions,2.024,10.98,9.464,4.17,2.463,9.13,0.0,no
+main,S370,15,0,s30,baseline-assumptions,4.023,26.59,11.802,4.34,1.944,7.78,-1.47,no
+main,S370,15,0,s100,baseline-assumptions,3.292,24.04,12.857,4.35,2.274,8.86,-1.6,no
+main,S370,20,-25,s30,baseline-assumptions,2.735,14.63,9.35,3.69,2.386,19.44,0.0,no
+main,S370,20,-25,s100,baseline-assumptions,2.193,12.56,9.815,3.71,2.83,21.05,0.0,no
+main,S370,20,-10,s30,baseline-assumptions,2.962,17.06,10.26,4.86,2.049,11.04,-0.04,no
+main,S370,20,-10,s100,baseline-assumptions,2.025,10.97,9.41,4.17,2.463,9.16,0.0,no
+main,S370,20,0,s30,baseline-assumptions,4.015,26.49,11.72,4.34,1.944,7.83,-1.47,no
+main,S370,20,0,s100,baseline-assumptions,3.287,23.96,12.773,4.35,2.274,8.95,-1.6,no
+main,S370,30,-25,s30,baseline-assumptions,2.77,14.73,9.176,3.68,2.394,18.89,0.0,no
+main,S370,30,-25,s100,baseline-assumptions,2.214,12.6,9.634,3.7,2.84,20.74,0.0,no
+main,S370,30,-10,s30,baseline-assumptions,3.028,17.54,10.133,4.86,2.054,11.44,-0.05,no
+main,S370,30,-10,s100,baseline-assumptions,2.036,11.01,9.293,4.17,2.464,8.93,0.0,no
+main,S370,30,0,s30,baseline-assumptions,4.007,26.36,11.551,4.34,1.944,7.71,-1.47,no
+main,S370,30,0,s100,baseline-assumptions,3.281,23.86,12.592,4.35,2.274,8.88,-1.6,no
+main,S400,0,-25,s30,baseline-assumptions,2.799,15.38,9.77,3.72,2.351,19.38,0.0,no
+main,S400,0,-25,s100,baseline-assumptions,2.206,12.8,10.098,3.74,2.793,20.56,0.0,no
+main,S400,0,-10,s30,baseline-assumptions,2.658,14.01,9.375,4.81,2.054,9.84,-0.09,no
+main,S400,0,-10,s100,baseline-assumptions,2.067,11.39,9.683,4.16,2.468,9.32,0.0,no
+main,S400,0,0,s30,baseline-assumptions,4.069,27.16,12.058,4.34,1.944,7.16,-1.47,no
+main,S400,0,0,s100,baseline-assumptions,3.319,24.42,13.096,4.35,2.274,8.02,-1.6,no
+main,S400,10,-25,s30,baseline-assumptions,2.726,14.67,9.491,3.7,2.375,19.45,0.0,no
+main,S400,10,-25,s100,baseline-assumptions,2.191,12.63,9.96,3.72,2.817,21.07,0.0,no
+main,S400,10,-10,s30,baseline-assumptions,2.898,16.47,10.236,4.84,2.045,9.97,-0.06,no
+main,S400,10,-10,s100,baseline-assumptions,2.026,11.02,9.51,4.17,2.464,9.12,0.0,no
+main,S400,10,0,s30,baseline-assumptions,4.03,26.68,11.865,4.34,1.944,7.68,-1.47,no
+main,S400,10,0,s100,baseline-assumptions,3.296,24.09,12.92,4.35,2.274,8.71,-1.6,no
+main,S400,15,-25,s30,baseline-assumptions,2.727,14.62,9.407,3.69,2.383,19.57,0.0,no
+main,S400,15,-25,s100,baseline-assumptions,2.189,12.57,9.874,3.72,2.827,21.14,0.0,no
+main,S400,15,-10,s30,baseline-assumptions,2.917,16.64,10.229,4.85,2.047,10.33,-0.05,no
+main,S400,15,-10,s100,baseline-assumptions,2.022,10.97,9.448,4.17,2.464,9.19,0.0,no
+main,S400,15,0,s30,baseline-assumptions,4.019,26.54,11.776,4.34,1.944,7.82,-1.47,no
+main,S400,15,0,s100,baseline-assumptions,3.289,24.0,12.832,4.35,2.274,8.93,-1.6,no
+main,S400,20,-25,s30,baseline-assumptions,2.735,14.62,9.318,3.69,2.39,19.52,0.0,no
+main,S400,20,-25,s100,baseline-assumptions,2.192,12.54,9.78,3.71,2.835,21.09,0.0,no
+main,S400,20,-10,s30,baseline-assumptions,2.976,17.19,10.256,4.86,2.042,11.48,-0.05,no
+main,S400,20,-10,s100,baseline-assumptions,2.025,10.98,9.394,4.17,2.463,9.26,0.0,no
+main,S400,20,0,s30,baseline-assumptions,4.011,26.43,11.686,4.34,1.944,7.86,-1.47,no
+main,S400,20,0,s100,baseline-assumptions,3.284,23.92,12.739,4.35,2.274,9.03,-1.6,no
+main,S400,30,-25,s30,baseline-assumptions,2.776,14.73,9.123,3.68,2.399,18.88,0.0,no
+main,S400,30,-25,s100,baseline-assumptions,2.217,12.59,9.58,3.7,2.846,20.75,0.0,no
+main,S400,30,-10,s30,baseline-assumptions,3.032,17.54,10.072,4.86,2.051,11.48,-0.05,no
+main,S400,30,-10,s100,baseline-assumptions,2.038,11.02,9.261,4.17,2.462,8.98,0.0,no
+main,S400,30,0,s30,baseline-assumptions,4.002,26.3,11.5,4.34,1.944,7.71,-1.47,no
+main,S400,30,0,s100,baseline-assumptions,3.278,23.82,12.537,4.35,2.274,8.93,-1.6,no
+main,FLAPERON (full span),0,-25,s30,baseline-assumptions,2.799,15.38,9.77,3.72,2.351,19.38,0.0,no
+main,FLAPERON (full span),0,-25,s100,baseline-assumptions,2.206,12.8,10.098,3.74,2.793,20.56,0.0,no
+main,FLAPERON (full span),0,-10,s30,baseline-assumptions,2.658,14.01,9.375,4.81,2.054,9.84,-0.09,no
+main,FLAPERON (full span),0,-10,s100,baseline-assumptions,2.067,11.39,9.683,4.16,2.468,9.32,0.0,no
+main,FLAPERON (full span),0,0,s30,baseline-assumptions,4.069,27.16,12.058,4.34,1.944,7.16,-1.47,no
+main,FLAPERON (full span),0,0,s100,baseline-assumptions,3.319,24.42,13.096,4.35,2.274,8.02,-1.6,no
+main,FLAPERON (full span),10,-25,s30,baseline-assumptions,2.722,14.62,9.439,3.7,2.383,19.72,0.0,no
+main,FLAPERON (full span),10,-25,s100,baseline-assumptions,2.185,12.55,9.9,3.72,2.826,21.2,0.0,no
+main,FLAPERON (full span),10,-10,s30,baseline-assumptions,2.897,16.47,10.223,4.86,2.049,10.14,-0.05,no
+main,FLAPERON (full span),10,-10,s100,baseline-assumptions,2.021,10.97,9.473,4.17,2.463,9.22,0.0,no
+main,FLAPERON (full span),10,0,s30,baseline-assumptions,4.018,26.53,11.801,4.34,1.944,7.71,-1.47,no
+main,FLAPERON (full span),10,0,s100,baseline-assumptions,3.289,24.0,12.86,4.35,2.274,8.84,-1.6,no
+main,FLAPERON (full span),15,-25,s30,baseline-assumptions,2.73,14.62,9.334,3.69,2.393,19.93,0.0,no
+main,FLAPERON (full span),15,-25,s100,baseline-assumptions,2.184,12.49,9.781,3.71,2.84,21.28,0.0,no
+main,FLAPERON (full span),15,-10,s30,baseline-assumptions,2.913,16.6,10.153,4.87,2.05,10.61,-0.05,no
+main,FLAPERON (full span),15,-10,s100,baseline-assumptions,2.022,10.97,9.407,4.17,2.463,9.47,0.0,no
+main,FLAPERON (full span),15,0,s30,baseline-assumptions,4.005,26.37,11.685,4.34,1.944,7.85,-1.47,no
+main,FLAPERON (full span),15,0,s100,baseline-assumptions,3.28,23.87,12.739,4.35,2.274,9.05,-1.6,no
+main,FLAPERON (full span),20,-25,s30,baseline-assumptions,2.745,14.63,9.21,3.68,2.402,19.83,0.0,no
+main,FLAPERON (full span),20,-25,s100,baseline-assumptions,2.19,12.45,9.649,3.7,2.851,21.18,0.0,no
+main,FLAPERON (full span),20,-10,s30,baseline-assumptions,2.913,16.5,9.998,4.88,2.048,10.27,-0.05,no
+main,FLAPERON (full span),20,-10,s100,baseline-assumptions,2.024,10.95,9.325,4.17,2.461,9.45,0.0,no
+main,FLAPERON (full span),20,0,s30,baseline-assumptions,3.997,26.25,11.567,4.34,1.944,7.88,-1.47,no
+main,FLAPERON (full span),20,0,s100,baseline-assumptions,3.275,23.79,12.613,4.35,2.274,9.15,-1.6,no
+main,FLAPERON (full span),30,-25,s30,baseline-assumptions,2.801,14.76,8.923,3.67,2.414,18.7,0.0,no
+main,FLAPERON (full span),30,-25,s100,baseline-assumptions,2.227,12.54,9.369,3.69,2.866,20.62,0.0,no
+main,FLAPERON (full span),30,-10,s30,baseline-assumptions,3.048,17.53,9.836,4.88,2.033,11.16,-0.06,no
+main,FLAPERON (full span),30,-10,s100,baseline-assumptions,2.044,11.02,9.135,4.17,2.461,8.84,0.0,no
+main,FLAPERON (full span),30,0,s30,baseline-assumptions,3.987,26.11,11.318,4.34,1.944,7.61,-1.47,no
+main,FLAPERON (full span),30,0,s100,baseline-assumptions,3.268,23.66,12.339,4.35,2.274,8.93,-1.6,no
+sens,S274 (current),15.0,-25,s30,psi=0.4,2.81,15.44,9.718,3.71,2.361,19.55,0.0,no
+sens,S274 (current),15.0,-25,s30,psi=1.0,2.725,14.65,9.484,3.7,2.375,19.4,0.0,no
+sens,S274 (current),15.0,-25,s30,eta0 x0.75 dCL and dCm,2.812,15.46,9.713,3.71,2.366,19.98,0.0,no
+sens,S274 (current),15.0,-25,s30,eta0 x1.25 dCL and dCm,2.727,14.66,9.488,3.7,2.374,19.35,0.0,no
+sens,S274 (current),15.0,-25,s30,CLmax 1.0,3.114,18.33,10.549,3.77,2.301,19.17,0.0,no
+sens,S274 (current),15.0,-25,s30,CLmax 1.4,2.574,13.34,9.016,3.69,2.399,20.98,0.0,no
+sens,S274 (current),15.0,-25,s30,no GE amplification of flap,2.73,14.69,9.503,3.71,2.37,19.18,0.0,no
+sens,S274 (current),15.0,-25,s30,flap drag x0.15 (Raymer-like),2.722,14.67,9.538,3.71,2.37,19.37,0.0,no
+sens,S274 (current),15.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.711,14.85,9.613,3.66,2.523,19.63,0.0,no
+sens,S274 (current),15.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.633,14.39,9.552,3.63,2.669,19.14,0.0,no
+sens,S274 (current),15.0,-25,s30,flap Cm x0 (no nose-down),2.727,14.67,9.495,3.7,2.373,19.35,0.0,no
+sens,S274 (current),15.0,0,s30,psi=0.4,4.038,26.78,11.896,4.34,1.944,7.58,-1.47,no
+sens,S274 (current),15.0,0,s30,psi=1.0,4.038,26.78,11.896,4.34,1.944,7.58,-1.47,no
+sens,S274 (current),15.0,0,s30,eta0 x0.75 dCL and dCm,4.045,26.87,11.925,4.34,1.944,7.45,-1.47,no
+sens,S274 (current),15.0,0,s30,eta0 x1.25 dCL and dCm,4.032,26.71,11.869,4.34,1.944,7.73,-1.47,no
+sens,S274 (current),15.0,0,s30,CLmax 1.0,4.04,26.8,11.912,4.34,1.944,7.3,-1.47,no
+sens,S274 (current),15.0,0,s30,CLmax 1.4,4.038,26.78,11.896,4.34,1.944,7.58,-1.47,no
+sens,S274 (current),15.0,0,s30,no GE amplification of flap,4.049,26.92,11.937,4.34,1.944,7.42,-1.47,no
+sens,S274 (current),15.0,0,s30,flap drag x0.15 (Raymer-like),4.038,26.78,11.925,4.34,1.944,7.69,-1.47,no
+sens,S274 (current),15.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.835,25.16,11.721,4.35,2.031,7.34,-1.39,no
+sens,S274 (current),15.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.643,23.63,11.54,4.37,2.125,7.1,-1.32,no
+sens,S274 (current),15.0,0,s30,flap Cm x0 (no nose-down),4.036,26.76,11.878,4.34,1.944,8.02,-1.47,no
+sens,S274 (current),30.0,-25,s30,psi=0.4,2.901,16.11,9.717,3.71,2.363,19.69,0.0,no
+sens,S274 (current),30.0,-25,s30,psi=1.0,2.744,14.66,9.322,3.69,2.386,19.25,0.0,no
+sens,S274 (current),30.0,-25,s30,eta0 x0.75 dCL and dCm,2.83,15.44,9.541,3.7,2.372,19.42,0.0,no
+sens,S274 (current),30.0,-25,s30,eta0 x1.25 dCL and dCm,2.748,14.7,9.332,3.69,2.385,19.2,0.0,no
+sens,S274 (current),30.0,-25,s30,CLmax 1.0,3.188,18.84,10.432,3.76,2.309,19.52,0.0,no
+sens,S274 (current),30.0,-25,s30,CLmax 1.4,2.591,13.37,8.883,3.67,2.421,20.73,0.0,no
+sens,S274 (current),30.0,-25,s30,no GE amplification of flap,2.824,15.41,9.518,3.7,2.379,19.89,0.0,no
+sens,S274 (current),30.0,-25,s30,flap drag x0.15 (Raymer-like),2.718,14.62,9.483,3.7,2.38,19.77,0.0,no
+sens,S274 (current),30.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.724,14.8,9.437,3.65,2.533,19.22,0.0,no
+sens,S274 (current),30.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.716,15.01,9.546,3.62,2.679,19.66,0.0,no
+sens,S274 (current),30.0,-25,s30,flap Cm x0 (no nose-down),2.746,14.68,9.336,3.69,2.384,19.16,0.0,no
+sens,S274 (current),30.0,0,s30,psi=0.4,4.026,26.62,11.736,4.34,1.944,7.58,-1.47,no
+sens,S274 (current),30.0,0,s30,psi=1.0,4.026,26.62,11.736,4.34,1.944,7.58,-1.47,no
+sens,S274 (current),30.0,0,s30,eta0 x0.75 dCL and dCm,4.035,26.73,11.774,4.34,1.944,7.34,-1.47,no
+sens,S274 (current),30.0,0,s30,eta0 x1.25 dCL and dCm,4.018,26.52,11.701,4.34,1.944,7.82,-1.47,no
+sens,S274 (current),30.0,0,s30,CLmax 1.0,4.028,26.64,11.751,4.34,1.944,7.31,-1.47,no
+sens,S274 (current),30.0,0,s30,CLmax 1.4,4.026,26.62,11.736,4.34,1.944,7.58,-1.47,no
+sens,S274 (current),30.0,0,s30,no GE amplification of flap,4.041,26.8,11.79,4.34,1.944,7.29,-1.47,no
+sens,S274 (current),30.0,0,s30,flap drag x0.15 (Raymer-like),4.024,26.61,11.847,4.34,1.944,7.98,-1.47,no
+sens,S274 (current),30.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.823,24.99,11.562,4.35,2.031,7.33,-1.39,no
+sens,S274 (current),30.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.63,23.46,11.383,4.37,2.125,7.08,-1.32,no
+sens,S274 (current),30.0,0,s30,flap Cm x0 (no nose-down),4.024,26.58,11.711,4.34,1.944,8.26,-1.47,no
+sens,S337 (wood CAD),15.0,-25,s30,psi=0.4,2.815,15.45,9.687,3.71,2.363,19.55,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,psi=1.0,2.722,14.61,9.428,3.69,2.384,19.77,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,eta0 x0.75 dCL and dCm,2.738,14.74,9.488,3.7,2.371,19.12,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,eta0 x1.25 dCL and dCm,2.722,14.61,9.43,3.7,2.383,19.68,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,CLmax 1.0,3.114,18.31,10.493,3.76,2.308,19.41,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,CLmax 1.4,2.568,13.29,8.969,3.67,2.417,21.12,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,no GE amplification of flap,2.728,14.65,9.453,3.7,2.378,19.45,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,flap drag x0.15 (Raymer-like),2.715,14.61,9.503,3.7,2.378,19.72,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.68,14.68,9.558,3.62,2.612,19.78,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.623,14.53,9.604,3.62,2.82,19.74,0.0,no
+sens,S337 (wood CAD),15.0,-25,s30,flap Cm x0 (no nose-down),2.722,14.61,9.436,3.69,2.383,19.71,0.0,no
+sens,S337 (wood CAD),15.0,0,s30,psi=0.4,4.027,26.64,11.831,4.34,1.944,7.72,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,psi=1.0,4.027,26.64,11.831,4.34,1.944,7.72,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,eta0 x0.75 dCL and dCm,4.036,26.75,11.869,4.34,1.944,7.53,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,eta0 x1.25 dCL and dCm,4.02,26.55,11.797,4.34,1.944,7.92,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,CLmax 1.0,4.029,26.66,11.847,4.34,1.944,7.45,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,CLmax 1.4,4.027,26.64,11.831,4.34,1.944,7.72,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,no GE amplification of flap,4.041,26.81,11.884,4.34,1.944,7.5,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,flap drag x0.15 (Raymer-like),4.027,26.65,11.874,4.34,1.944,7.88,-1.47,no
+sens,S337 (wood CAD),15.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.726,24.24,11.565,4.35,2.077,7.35,-1.35,no
+sens,S337 (wood CAD),15.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.448,22.02,11.285,4.37,2.231,6.97,-1.24,no
+sens,S337 (wood CAD),15.0,0,s30,flap Cm x0 (no nose-down),4.025,26.62,11.805,4.34,1.944,8.45,-1.47,no
+sens,S337 (wood CAD),30.0,-25,s30,psi=0.4,2.919,16.14,9.609,3.71,2.367,19.3,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,psi=1.0,2.747,14.6,9.182,3.68,2.401,19.46,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,eta0 x0.75 dCL and dCm,2.839,15.41,9.415,3.7,2.38,19.27,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,eta0 x1.25 dCL and dCm,2.752,14.64,9.193,3.68,2.398,19.35,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,CLmax 1.0,3.161,18.4,10.186,3.75,2.32,19.0,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,CLmax 1.4,2.596,13.34,8.776,3.64,2.447,20.73,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,no GE amplification of flap,2.851,15.55,9.424,3.69,2.392,20.22,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,flap drag x0.15 (Raymer-like),2.712,14.57,9.429,3.69,2.391,20.33,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.697,14.59,9.295,3.61,2.626,19.1,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.624,14.3,9.304,3.61,2.837,18.87,0.0,no
+sens,S337 (wood CAD),30.0,-25,s30,flap Cm x0 (no nose-down),2.749,14.61,9.198,3.68,2.398,19.37,0.0,no
+sens,S337 (wood CAD),30.0,0,s30,psi=0.4,4.012,26.44,11.61,4.34,1.944,7.67,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,psi=1.0,4.012,26.44,11.61,4.34,1.944,7.67,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,eta0 x0.75 dCL and dCm,4.024,26.57,11.658,4.34,1.944,7.35,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,eta0 x1.25 dCL and dCm,4.003,26.33,11.566,4.34,1.944,8.01,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,CLmax 1.0,4.015,26.47,11.627,4.34,1.944,7.43,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,CLmax 1.4,4.012,26.44,11.61,4.34,1.944,7.67,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,no GE amplification of flap,4.031,26.66,11.676,4.34,1.944,7.28,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,flap drag x0.15 (Raymer-like),4.011,26.45,11.771,4.34,1.944,8.28,-1.47,no
+sens,S337 (wood CAD),30.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.71,24.03,11.348,4.35,2.077,7.31,-1.35,no
+sens,S337 (wood CAD),30.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.432,21.81,11.074,4.37,2.231,6.94,-1.24,no
+sens,S337 (wood CAD),30.0,0,s30,flap Cm x0 (no nose-down),4.01,26.41,11.574,4.34,1.944,8.8,-1.47,no
+sens,S370,15.0,-25,s30,psi=0.4,2.816,15.44,9.669,3.71,2.364,19.52,0.0,no
+sens,S370,15.0,-25,s30,psi=1.0,2.718,14.57,9.395,3.69,2.389,19.93,0.0,no
+sens,S370,15.0,-25,s30,eta0 x0.75 dCL and dCm,2.737,14.71,9.462,3.7,2.374,19.16,0.0,no
+sens,S370,15.0,-25,s30,eta0 x1.25 dCL and dCm,2.724,14.62,9.409,3.69,2.387,19.88,0.0,no
+sens,S370,15.0,-25,s30,CLmax 1.0,3.093,18.08,10.417,3.76,2.311,19.24,0.0,no
+sens,S370,15.0,-25,s30,CLmax 1.4,2.566,13.26,8.945,3.67,2.426,21.17,0.0,no
+sens,S370,15.0,-25,s30,no GE amplification of flap,2.726,14.63,9.426,3.7,2.382,19.56,0.0,no
+sens,S370,15.0,-25,s30,flap drag x0.15 (Raymer-like),2.712,14.59,9.487,3.7,2.381,19.89,0.0,no
+sens,S370,15.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.662,14.57,9.524,3.62,2.65,19.81,0.0,no
+sens,S370,15.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.577,14.21,9.524,3.62,2.906,19.46,0.0,no
+sens,S370,15.0,-25,s30,flap Cm x0 (no nose-down),2.715,14.54,9.398,3.69,2.388,19.83,0.0,no
+sens,S370,15.0,0,s30,psi=0.4,4.023,26.59,11.802,4.34,1.944,7.78,-1.47,no
+sens,S370,15.0,0,s30,psi=1.0,4.023,26.59,11.802,4.34,1.944,7.78,-1.47,no
+sens,S370,15.0,0,s30,eta0 x0.75 dCL and dCm,4.032,26.7,11.842,4.34,1.944,7.55,-1.47,no
+sens,S370,15.0,0,s30,eta0 x1.25 dCL and dCm,4.015,26.49,11.764,4.34,1.944,8.0,-1.47,no
+sens,S370,15.0,0,s30,CLmax 1.0,4.024,26.61,11.817,4.34,1.944,7.52,-1.47,no
+sens,S370,15.0,0,s30,CLmax 1.4,4.023,26.59,11.802,4.34,1.944,7.78,-1.47,no
+sens,S370,15.0,0,s30,no GE amplification of flap,4.038,26.77,11.86,4.34,1.944,7.52,-1.47,no
+sens,S370,15.0,0,s30,flap drag x0.15 (Raymer-like),4.022,26.59,11.85,4.34,1.944,7.95,-1.47,no
+sens,S370,15.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.67,23.78,11.486,4.36,2.102,7.33,-1.33,no
+sens,S370,15.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.35,21.22,11.154,4.35,2.292,6.89,-1.2,no
+sens,S370,15.0,0,s30,flap Cm x0 (no nose-down),4.02,26.56,11.77,4.34,1.944,8.66,-1.47,no
+sens,S370,30.0,-25,s30,psi=0.4,2.914,16.01,9.522,3.71,2.368,18.87,0.0,no
+sens,S370,30.0,-25,s30,psi=1.0,2.751,14.58,9.115,3.67,2.408,19.56,0.0,no
+sens,S370,30.0,-25,s30,eta0 x0.75 dCL and dCm,2.843,15.39,9.351,3.69,2.384,19.15,0.0,no
+sens,S370,30.0,-25,s30,eta0 x1.25 dCL and dCm,2.756,14.63,9.128,3.67,2.405,19.43,0.0,no
+sens,S370,30.0,-25,s30,CLmax 1.0,3.164,18.35,10.096,3.74,2.324,18.93,0.0,no
+sens,S370,30.0,-25,s30,CLmax 1.4,2.599,13.33,8.72,3.63,2.459,20.69,0.0,no
+sens,S370,30.0,-25,s30,no GE amplification of flap,2.762,14.67,9.161,3.68,2.398,18.97,0.0,no
+sens,S370,30.0,-25,s30,flap drag x0.15 (Raymer-like),2.722,14.66,9.431,3.69,2.396,20.8,0.0,no
+sens,S370,30.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.685,14.49,9.226,3.6,2.667,19.02,0.0,no
+sens,S370,30.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.595,14.09,9.22,3.61,2.927,18.65,0.0,no
+sens,S370,30.0,-25,s30,flap Cm x0 (no nose-down),2.752,14.59,9.133,3.67,2.406,19.5,0.0,no
+sens,S370,30.0,0,s30,psi=0.4,4.007,26.36,11.551,4.34,1.944,7.71,-1.47,no
+sens,S370,30.0,0,s30,psi=1.0,4.007,26.36,11.551,4.34,1.944,7.71,-1.47,no
+sens,S370,30.0,0,s30,eta0 x0.75 dCL and dCm,4.018,26.5,11.602,4.34,1.944,7.33,-1.47,no
+sens,S370,30.0,0,s30,eta0 x1.25 dCL and dCm,3.997,26.25,11.503,4.34,1.944,8.08,-1.47,no
+sens,S370,30.0,0,s30,CLmax 1.0,4.011,26.41,11.57,4.34,1.944,7.46,-1.47,no
+sens,S370,30.0,0,s30,CLmax 1.4,4.007,26.36,11.551,4.34,1.944,7.71,-1.47,no
+sens,S370,30.0,0,s30,no GE amplification of flap,4.026,26.59,11.621,4.34,1.944,7.25,-1.47,no
+sens,S370,30.0,0,s30,flap drag x0.15 (Raymer-like),4.005,26.37,11.736,4.34,1.944,8.39,-1.47,no
+sens,S370,30.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.654,23.55,11.242,4.36,2.102,7.26,-1.33,no
+sens,S370,30.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.333,21.0,10.916,4.35,2.292,6.83,-1.2,no
+sens,S370,30.0,0,s30,flap Cm x0 (no nose-down),4.004,26.33,11.508,4.34,1.944,9.06,-1.47,no
+sens,S400,15.0,-25,s30,psi=0.4,2.821,15.48,9.662,3.71,2.365,19.54,0.0,no
+sens,S400,15.0,-25,s30,psi=1.0,2.718,14.56,9.373,3.69,2.393,20.1,0.0,no
+sens,S400,15.0,-25,s30,eta0 x0.75 dCL and dCm,2.741,14.74,9.453,3.7,2.376,19.27,0.0,no
+sens,S400,15.0,-25,s30,eta0 x1.25 dCL and dCm,2.722,14.59,9.383,3.69,2.391,20.01,0.0,no
+sens,S400,15.0,-25,s30,CLmax 1.0,3.071,17.83,10.339,3.76,2.314,19.02,0.0,no
+sens,S400,15.0,-25,s30,CLmax 1.4,2.565,13.25,8.926,3.66,2.433,21.24,0.0,no
+sens,S400,15.0,-25,s30,no GE amplification of flap,2.724,14.6,9.401,3.69,2.385,19.65,0.0,no
+sens,S400,15.0,-25,s30,flap drag x0.15 (Raymer-like),2.712,14.59,9.479,3.69,2.384,20.08,0.0,no
+sens,S400,15.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.638,14.4,9.473,3.62,2.686,19.71,0.0,no
+sens,S400,15.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.537,13.93,9.456,3.62,2.988,19.22,0.0,no
+sens,S400,15.0,-25,s30,flap Cm x0 (no nose-down),2.717,14.55,9.381,3.69,2.392,20.06,0.0,no
+sens,S400,15.0,0,s30,psi=0.4,4.019,26.54,11.776,4.34,1.944,7.82,-1.47,no
+sens,S400,15.0,0,s30,psi=1.0,4.019,26.54,11.776,4.34,1.944,7.82,-1.47,no
+sens,S400,15.0,0,s30,eta0 x0.75 dCL and dCm,4.028,26.65,11.82,4.34,1.944,7.57,-1.47,no
+sens,S400,15.0,0,s30,eta0 x1.25 dCL and dCm,4.01,26.43,11.735,4.34,1.944,8.06,-1.47,no
+sens,S400,15.0,0,s30,CLmax 1.0,4.02,26.56,11.791,4.34,1.944,7.56,-1.47,no
+sens,S400,15.0,0,s30,CLmax 1.4,4.019,26.54,11.776,4.34,1.944,7.82,-1.47,no
+sens,S400,15.0,0,s30,no GE amplification of flap,4.035,26.73,11.838,4.34,1.944,7.54,-1.47,no
+sens,S400,15.0,0,s30,flap drag x0.15 (Raymer-like),4.018,26.54,11.831,4.34,1.944,8.01,-1.47,no
+sens,S400,15.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.621,23.37,11.417,4.36,2.126,7.31,-1.32,no
+sens,S400,15.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.264,20.52,11.035,4.34,2.349,6.81,-1.16,no
+sens,S400,15.0,0,s30,flap Cm x0 (no nose-down),4.016,26.5,11.739,4.34,1.944,8.84,-1.47,no
+sens,S400,30.0,-25,s30,psi=0.4,2.922,16.02,9.472,3.7,2.369,18.62,0.0,no
+sens,S400,30.0,-25,s30,psi=1.0,2.755,14.58,9.057,3.67,2.414,19.66,0.0,no
+sens,S400,30.0,-25,s30,eta0 x0.75 dCL and dCm,2.847,15.37,9.293,3.69,2.387,19.03,0.0,no
+sens,S400,30.0,-25,s30,eta0 x1.25 dCL and dCm,2.761,14.62,9.07,3.67,2.41,19.48,0.0,no
+sens,S400,30.0,-25,s30,CLmax 1.0,3.167,18.29,10.016,3.74,2.329,18.85,0.0,no
+sens,S400,30.0,-25,s30,CLmax 1.4,2.603,13.32,8.672,3.62,2.467,20.65,0.0,no
+sens,S400,30.0,-25,s30,no GE amplification of flap,2.765,14.65,9.101,3.68,2.403,18.94,0.0,no
+sens,S400,30.0,-25,s30,flap drag x0.15 (Raymer-like),2.628,13.79,9.191,3.68,2.401,19.45,0.0,no
+sens,S400,30.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.662,14.29,9.138,3.6,2.705,18.77,0.0,no
+sens,S400,30.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.611,14.3,9.235,3.6,3.013,18.98,0.0,no
+sens,S400,30.0,-25,s30,flap Cm x0 (no nose-down),2.751,14.54,9.066,3.67,2.412,19.55,0.0,no
+sens,S400,30.0,0,s30,psi=0.4,4.002,26.3,11.5,4.34,1.944,7.7,-1.47,no
+sens,S400,30.0,0,s30,psi=1.0,4.002,26.3,11.5,4.34,1.944,7.71,-1.47,no
+sens,S400,30.0,0,s30,eta0 x0.75 dCL and dCm,4.014,26.45,11.554,4.34,1.944,7.31,-1.47,no
+sens,S400,30.0,0,s30,eta0 x1.25 dCL and dCm,3.992,26.18,11.449,4.34,1.944,8.12,-1.47,no
+sens,S400,30.0,0,s30,CLmax 1.0,4.007,26.36,11.521,4.34,1.944,7.47,-1.47,no
+sens,S400,30.0,0,s30,CLmax 1.4,4.002,26.3,11.5,4.34,1.944,7.71,-1.47,no
+sens,S400,30.0,0,s30,no GE amplification of flap,4.022,26.54,11.573,4.34,1.944,7.21,-1.47,no
+sens,S400,30.0,0,s30,flap drag x0.15 (Raymer-like),4.0,26.31,11.706,4.34,1.944,8.47,-1.47,no
+sens,S400,30.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.604,23.13,11.149,4.36,2.126,7.22,-1.32,no
+sens,S400,30.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,3.246,20.28,10.776,4.34,2.349,6.73,-1.16,no
+sens,S400,30.0,0,s30,flap Cm x0 (no nose-down),4.0,26.27,11.451,4.34,1.944,9.31,-1.47,no
+sens,FLAPERON (full span),15.0,-25,s30,psi=0.4,2.825,15.45,9.596,3.71,2.367,19.33,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,psi=1.0,2.639,13.8,9.106,3.68,2.407,19.34,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,eta0 x0.75 dCL and dCm,2.737,14.66,9.369,3.69,2.384,19.34,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,eta0 x1.25 dCL and dCm,2.645,13.85,9.12,3.68,2.403,19.16,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,CLmax 1.0,3.049,17.55,10.187,3.75,2.324,19.01,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,CLmax 1.4,2.56,13.19,8.849,3.63,2.459,21.39,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,no GE amplification of flap,2.723,14.56,9.319,3.68,2.398,20.03,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,flap drag x0.15 (Raymer-like),2.63,13.84,9.248,3.69,2.394,19.33,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.564,13.9,9.323,3.61,2.837,19.48,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.46,13.54,9.364,3.61,3.359,19.1,0.0,no
+sens,FLAPERON (full span),15.0,-25,s30,flap Cm x0 (no nose-down),2.713,14.48,9.287,3.67,2.408,20.72,0.0,no
+sens,FLAPERON (full span),15.0,0,s30,psi=0.4,4.005,26.37,11.685,4.34,1.944,7.85,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,psi=1.0,4.005,26.37,11.685,4.34,1.944,7.85,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,eta0 x0.75 dCL and dCm,4.017,26.51,11.739,4.34,1.944,7.57,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,eta0 x1.25 dCL and dCm,3.996,26.26,11.635,4.34,1.944,8.16,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,CLmax 1.0,4.009,26.42,11.705,4.34,1.944,7.63,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,CLmax 1.4,4.005,26.37,11.685,4.34,1.944,7.85,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,no GE amplification of flap,4.024,26.59,11.758,4.34,1.944,7.52,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,flap drag x0.15 (Raymer-like),4.004,26.37,11.763,4.34,1.944,8.13,-1.47,no
+sens,FLAPERON (full span),15.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.433,21.81,11.147,4.38,2.226,7.11,-1.24,no
+sens,FLAPERON (full span),15.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,2.938,17.87,10.553,4.44,2.6,6.35,-1.01,no
+sens,FLAPERON (full span),15.0,0,s30,flap Cm x0 (no nose-down),4.003,26.34,11.629,4.34,1.944,9.57,-1.47,no
+sens,FLAPERON (full span),30.0,-25,s30,psi=0.4,3.065,17.1,9.473,3.7,2.371,18.97,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,psi=1.0,2.77,14.53,8.829,3.65,2.436,19.8,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,eta0 x0.75 dCL and dCm,2.947,16.06,9.222,3.68,2.398,19.52,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,eta0 x1.25 dCL and dCm,2.779,14.6,8.849,3.65,2.43,19.51,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,CLmax 1.0,3.236,18.67,9.804,3.73,2.344,19.15,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,CLmax 1.4,2.624,13.34,8.493,3.61,2.488,20.46,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,no GE amplification of flap,2.783,14.62,8.891,3.66,2.423,18.81,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,flap drag x0.15 (Raymer-like),2.612,13.64,9.089,3.67,2.418,19.9,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,EDF-assist trap eta_f=0.25*area ratio,2.659,14.31,8.981,3.58,2.867,18.76,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,EDF-assist trap eta_f=0.5*area ratio,2.552,13.94,9.021,3.58,3.402,18.42,0.0,no
+sens,FLAPERON (full span),30.0,-25,s30,flap Cm x0 (no nose-down),2.759,14.44,8.832,3.64,2.438,19.82,0.0,no
+sens,FLAPERON (full span),30.0,0,s30,psi=0.4,3.989,26.13,11.323,4.34,1.944,7.58,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,psi=1.0,3.987,26.11,11.318,4.34,1.944,7.62,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,eta0 x0.75 dCL and dCm,4.0,26.26,11.38,4.34,1.944,7.1,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,eta0 x1.25 dCL and dCm,3.978,25.99,11.258,4.34,1.944,8.13,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,CLmax 1.0,3.997,26.22,11.347,4.34,1.944,7.29,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,CLmax 1.4,3.987,26.11,11.318,4.34,1.944,7.62,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,no GE amplification of flap,4.009,26.36,11.398,4.34,1.944,6.98,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,flap drag x0.15 (Raymer-like),3.985,26.13,11.605,4.34,1.944,8.7,-1.47,no
+sens,FLAPERON (full span),30.0,0,s30,EDF-assist trap eta_f=0.25*area ratio,3.414,21.55,10.799,4.38,2.226,6.91,-1.24,no
+sens,FLAPERON (full span),30.0,0,s30,EDF-assist trap eta_f=0.5*area ratio,2.918,17.61,10.224,4.44,2.6,6.17,-1.01,no
+sens,FLAPERON (full span),30.0,0,s30,flap Cm x0 (no nose-down),3.985,26.08,11.242,4.34,1.944,10.2,-1.47,no

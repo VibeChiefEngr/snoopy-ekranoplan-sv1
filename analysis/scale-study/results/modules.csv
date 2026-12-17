@@ -1,0 +1,101 @@
+scale,module,kind,L,W,H,fits_one_piece,print_pieces
+30,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,380,190.4,192.3,False,2
+30,M2 forward hull / battery bay (rails),printed hull,220,119,192.3,True,1
+30,M3 center hull + wing saddle / avionics bay (rails),printed hull,400,119,192.3,False,2
+30,M4 aft hull + planing step,printed hull,350,119,192.3,False,2
+30,M5 tail cone + fin socket,printed hull,184,119,192.3,True,1
+30,W0 wing center section (bolts to M3; flap servos),wing,300,391,55,False,4
+30,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,375,352,49,False,4
+30,F1/F2 endplate floats x2,printed,385,24,61,False,2
+30,T0 fin + tail nacelle + contra motor (plugs into M5),tail,320,245,255,False,4
+30,T1/T2 tailplane halves x2 (elevator),tail,438,241,25,False,4
+36,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,316.7,158.7,160.3,False,2
+36,M2 forward hull / battery bay (rails),printed hull,183.3,99.17,160.3,True,1
+36,M3 center hull + wing saddle / avionics bay (rails),printed hull,333.3,99.17,160.3,False,2
+36,M4 aft hull + planing step,printed hull,291.7,99.17,160.3,False,2
+36,M5 tail cone + fin socket,printed hull,153.3,99.17,160.3,True,1
+36,W0 wing center section (bolts to M3; flap servos),wing,250,325.8,45.83,False,4
+36,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,312.5,293.3,40.83,False,4
+36,F1/F2 endplate floats x2,printed,320.8,21,50.83,False,2
+36,T0 fin + tail nacelle + contra motor (plugs into M5),tail,266.7,204.2,212.5,False,2
+36,T1/T2 tailplane halves x2 (elevator),tail,365,200.8,20.83,False,2
+40,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,285,142.8,144.2,False,2
+40,M2 forward hull / battery bay (rails),printed hull,165,89.25,144.2,True,1
+40,M3 center hull + wing saddle / avionics bay (rails),printed hull,300,89.25,144.2,False,2
+40,M4 aft hull + planing step,printed hull,262.5,89.25,144.2,False,2
+40,M5 tail cone + fin socket,printed hull,138,89.25,144.2,True,1
+40,W0 wing center section (bolts to M3; flap servos),wing,225,293.2,41.25,False,4
+40,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,281.2,264,36.75,False,4
+40,F1/F2 endplate floats x2,printed,288.8,19.5,45.75,False,2
+40,T0 fin + tail nacelle + contra motor (plugs into M5),tail,240,183.8,191.2,True,1
+40,T1/T2 tailplane halves x2 (elevator),tail,328.5,180.8,18.75,False,2
+45,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,253.3,126.9,128.2,False,2
+45,M2 forward hull / battery bay (rails),printed hull,146.7,79.33,128.2,True,1
+45,M3 center hull + wing saddle / avionics bay (rails),printed hull,266.7,79.33,128.2,False,2
+45,M4 aft hull + planing step,printed hull,233.3,79.33,128.2,True,1
+45,M5 tail cone + fin socket,printed hull,122.7,79.33,128.2,True,1
+45,W0 wing center section (bolts to M3; flap servos),wing,200,260.7,36.67,False,2
+45,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,250,234.7,32.67,False,4
+45,F1/F2 endplate floats x2,printed,256.7,18,40.67,False,2
+45,T0 fin + tail nacelle + contra motor (plugs into M5),tail,213.3,163.3,170,True,1
+45,T1/T2 tailplane halves x2 (elevator),tail,292,160.7,16.67,False,2
+48,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,237.5,119,120.2,True,1
+48,M2 forward hull / battery bay (rails),printed hull,137.5,74.38,120.2,True,1
+48,M3 center hull + wing saddle / avionics bay (rails),printed hull,250,74.38,120.2,True,2
+48,M4 aft hull + planing step,printed hull,218.8,74.38,120.2,True,1
+48,M5 tail cone + fin socket,printed hull,115,74.38,120.2,True,1
+48,W0 wing center section (bolts to M3; flap servos),wing,187.5,244.4,34.38,True,2
+48,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,234.4,220,30.62,True,1
+48,F1/F2 endplate floats x2,printed,240.6,17.25,38.12,True,2
+48,T0 fin + tail nacelle + contra motor (plugs into M5),tail,200,153.1,159.4,True,1
+48,T1/T2 tailplane halves x2 (elevator),tail,273.8,150.6,15.62,False,2
+50,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,228,114.2,115.4,True,1
+50,M2 forward hull / battery bay (rails),printed hull,132,71.4,115.4,True,1
+50,M3 center hull + wing saddle / avionics bay (rails),printed hull,240,71.4,115.4,True,1
+50,M4 aft hull + planing step,printed hull,210,71.4,115.4,True,1
+50,M5 tail cone + fin socket,printed hull,110.4,71.4,115.4,True,1
+50,W0 wing center section (bolts to M3; flap servos),wing,180,234.6,33,True,1
+50,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,225,211.2,29.4,True,1
+50,F1/F2 endplate floats x2,printed,231,16.8,36.6,True,1
+50,T0 fin + tail nacelle + contra motor (plugs into M5),tail,192,147,153,True,1
+50,T1/T2 tailplane halves x2 (elevator),tail,262.8,144.6,15,False,2
+55,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,207.3,103.9,104.9,True,1
+55,M2 forward hull / battery bay (rails),printed hull,120,64.91,104.9,True,1
+55,M3 center hull + wing saddle / avionics bay (rails),printed hull,218.2,64.91,104.9,True,1
+55,M4 aft hull + planing step,printed hull,190.9,64.91,104.9,True,1
+55,M5 tail cone + fin socket,printed hull,100.4,64.91,104.9,True,1
+55,W0 wing center section (bolts to M3; flap servos),wing,163.6,213.3,30,True,1
+55,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,204.5,192,26.73,True,1
+55,F1/F2 endplate floats x2,printed,210,15.82,33.27,True,1
+55,T0 fin + tail nacelle + contra motor (plugs into M5),tail,174.5,133.6,139.1,True,1
+55,T1/T2 tailplane halves x2 (elevator),tail,238.9,131.5,13.64,True,1
+60,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,190,95.2,96.15,True,1
+60,M2 forward hull / battery bay (rails),printed hull,110,59.5,96.15,True,1
+60,M3 center hull + wing saddle / avionics bay (rails),printed hull,200,59.5,96.15,True,1
+60,M4 aft hull + planing step,printed hull,175,59.5,96.15,True,1
+60,M5 tail cone + fin socket,printed hull,92,59.5,96.15,True,1
+60,W0 wing center section (bolts to M3; flap servos),wing,150,195.5,27.5,True,1
+60,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,187.5,176,24.5,True,1
+60,F1/F2 endplate floats x2,printed,192.5,15,30.5,True,1
+60,T0 fin + tail nacelle + contra motor (plugs into M5),tail,160,122.5,127.5,True,1
+60,T1/T2 tailplane halves x2 (elevator),tail,219,120.5,12.5,True,1
+64,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,178.1,89.25,90.14,True,1
+64,M2 forward hull / battery bay (rails),printed hull,103.1,55.78,90.14,True,1
+64,M3 center hull + wing saddle / avionics bay (rails),printed hull,187.5,55.78,90.14,True,1
+64,M4 aft hull + planing step,printed hull,164.1,55.78,90.14,True,1
+64,M5 tail cone + fin socket,printed hull,86.25,55.78,90.14,True,1
+64,W0 wing center section (bolts to M3; flap servos),wing,140.6,183.3,25.78,True,1
+64,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,175.8,165,22.97,True,1
+64,F1/F2 endplate floats x2,printed,180.5,14.44,28.59,True,1
+64,T0 fin + tail nacelle + contra motor (plugs into M5),tail,150,114.8,119.5,True,1
+64,T1/T2 tailplane halves x2 (elevator),tail,205.3,113,11.72,True,1
+72,"M1 swing nose + bow EDF module (nose hinges right, as the real A-90)",printed hull,158.3,79.33,80.13,True,1
+72,M2 forward hull / battery bay (rails),printed hull,91.67,49.58,80.13,True,1
+72,M3 center hull + wing saddle / avionics bay (rails),printed hull,166.7,49.58,80.13,True,1
+72,M4 aft hull + planing step,printed hull,145.8,49.58,80.13,True,1
+72,M5 tail cone + fin socket,printed hull,76.67,49.58,80.13,True,1
+72,W0 wing center section (bolts to M3; flap servos),wing,125,162.9,22.92,True,1
+72,"W1/W2 outer wing panels x2 (aileron servos, float hard-points)",wing,156.2,146.7,20.42,True,1
+72,F1/F2 endplate floats x2,printed,160.4,13.5,25.42,True,1
+72,T0 fin + tail nacelle + contra motor (plugs into M5),tail,133.3,102.1,106.2,True,1
+72,T1/T2 tailplane halves x2 (elevator),tail,182.5,100.4,10.42,True,1

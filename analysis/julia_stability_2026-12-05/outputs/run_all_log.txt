@@ -1,0 +1,30 @@
+=== validate ===
+ns=28 nc=6  N= 168  CL_alpha=3.877 /rad  x_ac=0.5764 m (22.9% MAC)
+ns=40 nc=8  N= 320  CL_alpha=3.851 /rad  x_ac=0.5762 m (22.8% MAC)
+Helmbold wing-alone slope, AR 4.34, 15 deg LE sweep: 3.942 /rad
+=== mass_run ===
+
+lw_design groups (g): [("printed hull", 292.4), ("printed wing", 252.8), ("printed tail", 153.1), ("battery", 125.5), ("propulsion", 124.6), ("wiring", 80.0), ("printed internal", 61.0), ("servos", 51.6), ("avionics", 50.5), ("printed float", 43.8), ("linkage hw", 42.3), ("structure hw", 34.6), ("camera", 16.8), ("fasteners", 15.0), ("ballast", 12.0), ("printed pins", 6.8)]
+v4 groups (g): [("printed hull", 461.6), ("printed wing", 252.8), ("printed tail", 153.1), ("battery", 125.5), ("propulsion", 124.6), ("wiring", 80.0), ("printed internal", 61.0), ("servos", 51.6), ("avionics", 50.5), ("printed float", 43.8), ("linkage hw", 42.3), ("structure hw", 34.6), ("camera", 16.8), ("fasteners", 15.0), ("ballast", 12.0), ("printed pins", 9.1)]
+=== run_static ===
+GKS: cannot open display - headless operation mode active
+h/c=2.000  NP_theta=  79.9 NP_cg=  73.9 x_h= 118.9 SSM=-0.391 | wing x_th= 23.7 x_h= 26.5 | eps 0.346/0.440 | analytic 69.9/68.2
+OGE: NP_theta=77.0 (no hull 80.9) NP_cg=71.2  eps_vlm=0.383 eps_horseshoe=0.485 eps_datcom=0.348 analytic=66.8 (no hull 70.7) wing AC=23.6 CLa=4.773
+done static
+=== run_trim ===
+GKS: cannot open display - headless operation mode active
+v4 V=12.0 h/c=0.30: alpha= 3.10 de= +5.02 T=1.30N CL=0.68 CLt=+0.04 L/D=11.5 clr=+51.0 mm (float)  | SP wn=11.3 z=0.67 slow=0.083+4.64i real=[-0.228] maxRe=+0.083
+v4 V=12.0 h/c=0.50: alpha= 4.12 de= +4.03 T=1.39N CL=0.68 CLt=+0.05 L/D=10.8 clr=+98.8 mm (keel@x=857)  | SP wn=10.2 z=0.70 slow=-0.134+2.72i real=[-0.299] maxRe=-0.134
+done trim
+=== run_cgband ===
+GKS: cannot open display - headless operation mode active
+v4: aft limit (SM>=5% everywhere incl. OGE) 66% MAC ; trim-authority window 30..70% MAC
+v4_optB: aft limit (SM>=5% everywhere incl. OGE) 66% MAC ; trim-authority window 30..70% MAC
+done cgband
+=== run_sens ===
+tail x1.00 (V_H=1.13): NP_cg h/c .15=95.5 OGE=71.2% | Irodov margin h/c .15=+0.450 .5=+0.154 .7=+0.016 | de(10.5, .2)=+3.25 | maxRe=+0.025
+tail x1.15 (V_H=1.30): NP_cg h/c .15=104.1 OGE=77.1% | Irodov margin h/c .15=+0.504 .5=+0.181 .7=+0.030 | de(10.5, .2)=+2.94 | maxRe=+0.002
+done sens
+=== run_time ===
+GKS: cannot open display - headless operation mode active
+done time

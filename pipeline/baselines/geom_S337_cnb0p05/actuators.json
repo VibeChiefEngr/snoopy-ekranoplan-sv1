@@ -1,0 +1,185 @@
+{
+ "stage": "actuators",
+ "status": "ok",
+ "metrics": {
+  "actuator_source": "dyad",
+  "servo_bw_hz": 9.37,
+  "servo_rate_dps": 514.0,
+  "servo_stall_Nm": 0.1635,
+  "servo_delay_ms": 12.5,
+  "servo_torque_margin_aileron": 3.7,
+  "servo_torque_margin_flap": 3.06,
+  "servo_torque_margin_elevator": 1.51,
+  "servo_torque_margin_rudder": 3.08,
+  "servo_torque_margin_min": 1.51,
+  "servo_full_travel_time_s_aileron": 0.125,
+  "surf_rate_aileron_dps": 401.0,
+  "surf_rate_elevator_dps": 475.0,
+  "servo_deadband_deg": 0.2,
+  "thrust_max_12p5_N": 6.704,
+  "contra_lag_s": 0.056,
+  "edf_lag_s": 0.238,
+  "propulsion_source": "dyad",
+  "dyad_contra_bw3dB_hz": 3.91,
+  "dyad_edf_bw3dB_hz": 1.09,
+  "dyad_contra_lag_deg_2Hz": 27.09,
+  "dyad_edf_lag_deg_2Hz": 61.21
+ },
+ "notes": [
+  "ingested Dyad parameters from analysis/dyad_ingest_2026-12-06/outputs/sA_airframe_servos/actuators_for_pipeline.json",
+  "servo -3 dB bandwidth 9.37 Hz from Dyad Bode",
+  "Dyad Bode fit: lag tau 16.2 ms + delay 22.5 ms (rms phase error 0.6 deg over 0.1-12 Hz); tuner servo delay = fit - half a 50 Hz frame = 12.5 ms",
+  "contra thrust lag 56 ms (63 %, incl. dead time) from Dyad analysis/dyad_ingest_2026-12-06/outputs/sA_airframe_servos/propulsion_step.csv",
+  "edf thrust lag 238 ms (63 %, incl. dead time) from Dyad analysis/dyad_ingest_2026-12-06/outputs/s1_electrical/propulsion_step_edf.csv"
+ ],
+ "actuators": {
+  "_doc": "INTERIM actuator + propulsion model, used until the owner's Dyad Prompt A run (outputs/sA_airframe_servos/) provides the model of record. SERVO numbers are overwritten at run time by lib/servo_model.py (= model_geom/servo_model.py: ES08MA II spec, P loop KP 25/s, 0.2 deg deadband, 5 ms latency + 50 Hz ZOH in the controller frame, aileron linkage table, thin-airfoil hinge moments); this file keeps the surface travels, hinge-load case and propulsion lags. Dyad outputs supersede it.",
+  "source": "interim",
+  "servo": {
+   "model": "EMAX ES08MA II",
+   "supply_v": 5.0,
+   "no_load_speed_s_per_60deg": 0.1167,
+   "_t1": "[DATASHEET] 0.12 s/60 deg @4.8 V (0.10 @6 V)",
+   "stall_torque_kgfcm": 1.667,
+   "_t2": "[DATASHEET] @4.8 V (2.0 @6 V)",
+   "small_signal_lag_s": 0.016153839854148536,
+   "_t3": "[ASSUMED, servo_model.KP = 25 /s analog-servo P loop] 40 ms small-signal lag (-3 dB 4.0 Hz); 50 Hz ZOH is the controller frame (modelled in the Julia loop delay), servo latency 5 ms",
+   "update_hz": 50,
+   "_t4": "[ASSUMED] 50 Hz PWM frame, mean delay half a frame + 1 loop tick",
+   "deadband_deg": 0.2,
+   "_t5": "[ASSUMED] 0.2 deg servo-angle deadband (servo_model.DEADBAND_DEG)",
+   "linkage_efficiency": 0.85,
+   "_t6": "[ASSUMED] pushrod/torque-rod friction and slop",
+   "horn_over_hinge_arm": 1.0,
+   "_t7": "[ASSUMED] servo arm / control-horn arm ratio (Dyad snoopy_actuators.dyad has the real linkage)",
+   "latency_s": 0.012539220576005561,
+   "deadband_surface_deg": 0.18461538461538463,
+   "rate_dps_aileron": 401.02827763496146,
+   "rate_dps_elevator": 474.5896776745106,
+   "bode_bw_hz": 9.369691500098295,
+   "bode_phase_at_bw_deg": -119.7081333171904,
+   "bode_fit": {
+    "tau_s": 0.016153839854148536,
+    "delay_s": 0.02253922057600556,
+    "rms_phase_deg": 0.5604181330404343,
+    "file": "servo_bode.csv"
+   }
+  },
+  "surfaces": {
+   "aileron": {
+    "travel_deg": 25,
+    "surfaces_per_servo": 2,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "_t": "[CAD] travel per prompt; Ch from thin-airfoil flap theory (flap_aileron_split wing.py)",
+    "bw_hz": 8.77,
+    "torque_sf_16": 4.62
+   },
+   "flap": {
+    "travel_deg": 30,
+    "surfaces_per_servo": 2,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "bw_hz": 7.73,
+    "torque_sf_16": 4.6
+   },
+   "elevator": {
+    "travel_deg": 25,
+    "surfaces_per_servo": 2,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "chord_frac": 0.3,
+    "bw_hz": 9.37,
+    "torque_sf_16": 1.81
+   },
+   "rudder": {
+    "travel_deg": 25,
+    "surfaces_per_servo": 1,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "chord_frac": 0.3,
+    "bw_hz": 8.76,
+    "torque_sf_16": 3.33
+   }
+  },
+  "hinge_load_case": {
+   "speed_mps": 16.0,
+   "alpha_deg": 8.0,
+   "_t": "[ASSUMED] worst credible: 14 m/s pop-up + 15 % margin, 8 deg local alpha"
+  },
+  "propulsion": {
+   "contra_lag_s": 0.056,
+   "_t1": "[ASSUMED] motor+ESC+prop spool-up time constant (Himax CR2805 + APC 7x5); Dyad snoopy_propulsion.dyad supersedes",
+   "edf_lag_s": 0.238,
+   "_t2": "[ASSUMED] AEO 30 mm EDF spool",
+   "throttle_slew_per_s": 4.0,
+   "source": "dyad",
+   "dyad": {
+    "contra_worst_soc": 0.3,
+    "contra_tau63_s": 0.05700000000000005,
+    "edf_worst_soc": 1.0,
+    "edf_tau63_s": 0.23750000000000004
+   },
+   "contra_bw3dB_hz": 3.9091120095803387,
+   "contra_lag_deg_2Hz": 27.09023679154705,
+   "edf_bw3dB_hz": 1.0868093991530734,
+   "edf_lag_deg_2Hz": 61.20550512505066
+  },
+  "surfaces_S337": {
+   "aileron": {
+    "travel_deg": 25,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "bw_hz": 8.58,
+    "torque_sf_16": 6.18
+   },
+   "flap": {
+    "travel_deg": 30,
+    "Ch_delta": 0.9,
+    "Ch_alpha": 0.45,
+    "bw_hz": 8.09,
+    "torque_sf_16": 3.06
+   }
+  }
+ },
+ "hinge": {
+  "aileron": {
+   "H_Nm_per_servo": 0.03759887711973132,
+   "avail_Nm": 0.138955327175,
+   "margin": 3.6957307722915576,
+   "S_f_m2": 0.006935362500000002,
+   "c_f_m": 0.037950000000000005
+  },
+  "flap": {
+   "H_Nm_per_servo": 0.04546840954014019,
+   "avail_Nm": 0.138955327175,
+   "margin": 3.056085061702635,
+   "S_f_m2": 0.007153575000000002,
+   "c_f_m": 0.037950000000000005
+  },
+  "elevator": {
+   "H_Nm_per_servo": 0.09213440875321428,
+   "avail_Nm": 0.138955327175,
+   "margin": 1.5081805924125202,
+   "S_f_m2": 0.014768715318749995,
+   "c_f_m": 0.043670202439024385
+  },
+  "rudder": {
+   "H_Nm_per_servo": 0.04515973855175853,
+   "avail_Nm": 0.138955327175,
+   "margin": 3.0769736856589716,
+   "S_f_m2": 0.009689625,
+   "c_f_m": 0.06525
+  }
+ },
+ "source": "dyad",
+ "servo_tf": {
+  "tau_s": 0.016153839854148536,
+  "delay_s": 0.012539220576005561,
+  "rate_dps": 514.1388174807198,
+  "rate_dps_aileron": 401.02827763496146,
+  "rate_dps_elevator": 474.5896776745106,
+  "stall_Nm": 0.16347685550000002,
+  "deadband_deg": 0.18461538461538463
+ }
+}

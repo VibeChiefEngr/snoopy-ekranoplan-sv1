@@ -1,0 +1,40 @@
+[
+ {
+  "file": "t1p6_sheet01",
+  "thickness_mm": 1.6,
+  "sheet_mm": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   "TR1",
+   "TR1",
+   "TR2",
+   "TR2",
+   "TR3",
+   "TR3",
+   "TR4",
+   "TR4",
+   "TR5",
+   "TR5",
+   "TR6",
+   "TR6",
+   "TR7",
+   "TR7"
+  ],
+  "part_area_utilisation": 0.495
+ },
+ {
+  "file": "t3p0_sheet01",
+  "thickness_mm": 3.0,
+  "sheet_mm": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   "TR0",
+   "TR0"
+  ],
+  "part_area_utilisation": 0.18
+ }
+]

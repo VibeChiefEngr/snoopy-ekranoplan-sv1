@@ -1,0 +1,32 @@
+  1:30 modes: PAR50: TO 1.93 s, I pk/avg 65/64 A | TAIL: TO 2.84 s, I pk/avg 39/38 A | FULL: TO 1.36 s, I pk/avg 113/113 A; tail-only hump excess 12.1 N (1:30 Julia: 12.1 N)
+PROJECT SNOOPY: Orlyonok A-90 scale study  (Python port; validated against the 1:30 Julia study)
+wiring calibration k = 1.83; fastener points at 1:30 = 60
+VALIDATION 1:30 walk tier (this script vs analysis/propulsion-sizing/results):
+  mass 3330 g (3380) | Vs free/GE/flap 12.3/11.7/10.6 (12.3/11.8/10.7)
+  cruise 14.9 m/s drag 2.32 N (15 m/s, 2.35 N) | tail static 19.3 N (19.3) | EDF pair 16.5 N (16.6) | T/W 1.10 (1.08)
+  endurance 23 min (26 on 3300) | peak 65 A (~105-118) | takeoff no-EDF-assist 1.93 s 11.5 m (1.84 s, 11.0 m)
+
+SWEEP (best feasible hardware set per scale):
+ scale  L mm  span  S dm2  MAC  mass g  g/dm2  Vs/VsGE/flap   Vcr  Re_cr  T/W  hump  tailonly endur  TO s/m   wl mm m/mF  feas  picks
+ 1:30   1937  1050  33.8  327   3330   98.4 12.3/11.7/10.6  14.9   324k 1.10  3.9x  2.9x  22.7  1.9/11.5   8.9 0.66 Y  CR2816+8x6E | 2xXFly50 | 4S3300 | 9xSavoxKST | full
+ 1:36   1614   875  23.5  273   1690   71.9 10.6/10.2/ 9.2  12.9   235k 0.76  3.0x  2.6x  18.9  2.3/12.1   6.4 0.58 Y  CR2805+7x5E | 2xAEO30 | 3S1500 | 9xES08MAII | micro
+ 1:40   1453   788  19.0  245   1395   73.3 10.8/10.3/ 9.3  13.1   214k 0.70  2.6x  2.1x  12.1  2.9/15.0   6.6 0.65 Y  CR2805+6x4E | 2xAEO30 | 3S850 | 9xES08MAII | micro
+ 1:45   1291   700  15.0  218   1260   83.8 11.6/11.1/10.0  14.0   204k 0.78  2.9x  2.3x  31.0  2.7/15.0   7.8 0.84 Y  CR2805+6x4E | 2xAEO30 | 3S2200 | 9xES08MAII | compact
+ 1:48   1210   656  13.2  204   1099   83.1 11.6/11.1/10.0  14.0   191k 0.89  3.4x  2.7x  33.6  2.2/12.6   7.8 0.89 Y  CR2805+6x4E | 2xAEO30 | 3S2200 | 9xES9051 | compact
+ 1:50   1162   630  12.2  196   1035   84.9 11.7/11.2/10.1  14.2   186k 0.95  3.6x  2.8x  34.3  2.1/11.9   8.0 0.95 Y  CR2805+6x4E | 2xAEO30 | 3S2200 | 7xES9051 | compact
+ 1:55   1056   573  10.1  178    938   93.1 12.3/11.7/10.6  14.9   177k 1.05  4.0x  3.2x  34.5  1.9/11.7   8.9 1.14 Y  CR2805+6x4E | 2xAEO30 | 3S2200 | 7xES9051 | compact
+ 1:60    968   525   8.5  164    824   97.4 12.6/12.0/10.9  15.3   167k 1.20  4.5x  3.6x  24.5  1.7/10.7   9.4 1.30 Y  CR2805+6x4E | 2xAEO30 | 3S1500 | 7xES9051 | compact
+ 1:64    908   492   7.4  153    720   96.8 12.6/12.0/10.9  15.3   156k 1.38  5.2x  4.2x  14.7  1.5/ 9.1   9.3 1.38 Y  CR2805+6x4E | 2xAEO30 | 3S850 | 7xES9051 | compact
+ 1:72    807   438   5.9  136    625  106.4 13.3/12.7/11.5  16.1   146k 1.59  6.0x  4.8x  15.0  1.3/ 8.7  10.3 1.71 Y  CR2805+6x4E | 2xAEO30 | 3S850 | 7xES9051 | micro
+
+ACCESS / RAILS:
+ 1:30  beam 119.0  int 116.6  sled w 106.8  hatch  95.2  box h fwd/ctr 100.0/ 94.0  rail 6.0x4.0  hand True  2-finger True  ARK4in1 sled True  joints: internal flanges, reach by hand
+ 1:36  beam  99.2  int  97.2  sled w  88.7  hatch  79.3  box h fwd/ctr  83.3/ 78.3  rail 5.0x3.3  hand True  2-finger True  ARK4in1 sled True  joints: internal flanges, reach by hand
+ 1:40  beam  89.2  int  87.2  sled w  79.5  hatch  71.4  box h fwd/ctr  75.0/ 70.5  rail 4.5x3.0  hand True  2-finger True  ARK4in1 sled True  joints: internal flanges, reach by hand
+ 1:45  beam  79.3  int  77.3  sled w  70.2  hatch  63.5  box h fwd/ctr  66.7/ 62.7  rail 4.0x2.7  hand True  2-finger True  ARK4in1 sled True  joints: internal flanges, reach by hand
+ 1:48  beam  74.4  int  72.4  sled w  65.6  hatch  59.5  box h fwd/ctr  62.5/ 58.8  rail 3.8x2.5  hand False  2-finger True  ARK4in1 sled True  joints: radial M2 screws from outside (flush, underside)
+ 1:50  beam  71.4  int  69.4  sled w  62.6  hatch  57.1  box h fwd/ctr  60.0/ 56.4  rail 3.6x2.5  hand False  2-finger True  ARK4in1 sled True  joints: radial M2 screws from outside (flush, underside)
+ 1:55  beam  64.9  int  62.9  sled w  56.1  hatch  51.9  box h fwd/ctr  54.5/ 51.3  rail 3.3x2.5  hand False  2-finger True  ARK4in1 sled True  joints: radial M2 screws from outside (flush, underside)
+ 1:60  beam  59.5  int  57.5  sled w  50.7  hatch  47.6  box h fwd/ctr  50.0/ 47.0  rail 3.0x2.5  hand False  2-finger True  ARK4in1 sled True  joints: radial M2 screws from outside (flush, underside)
+ 1:64  beam  55.8  int  53.8  sled w  47.0  hatch  44.6  box h fwd/ctr  46.9/ 44.1  rail 3.0x2.5  hand False  2-finger True  ARK4in1 sled True  joints: radial M2 screws from outside (flush, underside)
+ 1:72  beam  49.6  int  47.6  sled w  40.8  hatch  39.6  box h fwd/ctr  41.7/ 39.2  rail 3.0x2.5  hand False  2-finger False  ARK4in1 sled False  joints: radial M2 screws from outside (flush, underside)

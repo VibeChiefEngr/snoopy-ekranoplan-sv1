@@ -1,0 +1,6 @@
+fused 15 tools in 21 s valid True
+T0b_stub_pylon_v65 {'material': 'LWPLA', 'rho': 0.62, 'up': [0, 0, 1], 'vol_cm3': 26.288, 'mass_g': 16.3, 'centroid': [1128.24, 0.0, 274.38], 'bbox': [1036.91, -18.0, 262.0, 1242.95, 18.0, 293.6], 'n_solids': 1, 'valid': True, 'source': 'v6_parts/T0b_stub_pylon_v6.step', 'note': 'v6.5: base-hole bosses +1.5 mm (P4 r4.9, P3 r6.0, wire-hole ring), 3 mm concave flare at the nacelle face, +1 mm (2 walls) inward over the top 10 mm; dV +2.40 cm3'}
+
+real	0m54.988s
+user	3m5.896s
+sys	0m2.525s

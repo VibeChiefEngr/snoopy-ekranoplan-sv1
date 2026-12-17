@@ -1,0 +1,422 @@
+[
+ {
+  "part": "W0_wing_centre_belly",
+  "module": "W0",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   195.7,
+   170.0,
+   38.9
+  ],
+  "fits": true,
+  "how": "flat, height 39 mm"
+ },
+ {
+  "part": "W1_outer_wing_port",
+  "module": "W1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   188.6,
+   151.9,
+   24.6
+  ],
+  "fits": true,
+  "how": "flat, height 25 mm"
+ },
+ {
+  "part": "W1_flap",
+  "module": "W1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   69.5,
+   23.1,
+   7.2
+  ],
+  "fits": true,
+  "how": "flat, height 7 mm"
+ },
+ {
+  "part": "W1_aileron",
+  "module": "W1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   116.6,
+   22.6,
+   7.2
+  ],
+  "fits": true,
+  "how": "flat, height 7 mm"
+ },
+ {
+  "part": "W2_outer_wing_stbd",
+  "module": "W2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   188.6,
+   151.9,
+   24.6
+  ],
+  "fits": true,
+  "how": "flat, height 25 mm"
+ },
+ {
+  "part": "W2_flap",
+  "module": "W2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   69.7,
+   22.6,
+   7.2
+  ],
+  "fits": true,
+  "how": "flat, height 7 mm"
+ },
+ {
+  "part": "W2_aileron",
+  "module": "W2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   116.6,
+   22.6,
+   7.2
+  ],
+  "fits": true,
+  "how": "flat, height 7 mm"
+ },
+ {
+  "part": "F1_float_port",
+  "module": "F1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   191.5,
+   30.5,
+   9.0
+  ],
+  "fits": true,
+  "how": "flat, height 9 mm"
+ },
+ {
+  "part": "F2_float_stbd",
+  "module": "F2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   191.5,
+   30.5,
+   9.0
+  ],
+  "fits": true,
+  "how": "flat, height 9 mm"
+ },
+ {
+  "part": "T0_fin_nacelle_pylon",
+  "module": "T0",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   260.7,
+   149.2,
+   31.0
+  ],
+  "fits": true,
+  "how": "diagonal 40 deg, height 149 mm"
+ },
+ {
+  "part": "T0_rudder",
+  "module": "T0",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   198.5,
+   28.0,
+   9.4
+  ],
+  "fits": true,
+  "how": "flat, height 9 mm"
+ },
+ {
+  "part": "T1_tailplane_port_inboard",
+  "module": "T1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   182.3,
+   57.0,
+   11.6
+  ],
+  "fits": true,
+  "how": "flat, height 12 mm"
+ },
+ {
+  "part": "T1_tailplane_port_outboard",
+  "module": "T1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   163.2,
+   36.7,
+   7.5
+  ],
+  "fits": true,
+  "how": "flat, height 7 mm"
+ },
+ {
+  "part": "T1_elevator",
+  "module": "T1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   259.9,
+   27.7,
+   6.8
+  ],
+  "fits": true,
+  "how": "diagonal 39 deg, height 7 mm"
+ },
+ {
+  "part": "T2_tailplane_stbd_inboard",
+  "module": "T2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   182.3,
+   57.0,
+   11.6
+  ],
+  "fits": true,
+  "how": "flat, height 12 mm"
+ },
+ {
+  "part": "T2_tailplane_stbd_outboard",
+  "module": "T2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   163.2,
+   36.7,
+   7.5
+  ],
+  "fits": true,
+  "how": "flat, height 7 mm"
+ },
+ {
+  "part": "T2_elevator",
+  "module": "T2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   259.9,
+   27.7,
+   6.8
+  ],
+  "fits": true,
+  "how": "diagonal 39 deg, height 7 mm"
+ },
+ {
+  "part": "M1_outlet_port",
+  "module": "M1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   25.0,
+   25.0,
+   11.2
+  ],
+  "fits": true,
+  "how": "flat, height 11 mm"
+ },
+ {
+  "part": "M1_outlet_stbd",
+  "module": "M1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   25.0,
+   25.0,
+   11.2
+  ],
+  "fits": true,
+  "how": "flat, height 11 mm"
+ },
+ {
+  "part": "M1_hull_bow_edf_swingnose",
+  "module": "M1",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   190.0,
+   92.5,
+   60.0
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M2_hatch_lid",
+  "module": "hatch",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   84.7,
+   47.1,
+   5.5
+  ],
+  "fits": true,
+  "how": "flat, height 6 mm"
+ },
+ {
+  "part": "M2_hull_fwd_battery_bay",
+  "module": "M2",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   126.3,
+   90.9,
+   59.5
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M3_hatch_lid",
+  "module": "hatch",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   139.5,
+   47.1,
+   5.5
+  ],
+  "fits": true,
+  "how": "flat, height 6 mm"
+ },
+ {
+  "part": "M3_hull_centre_avionics_bay",
+  "module": "M3",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   206.4,
+   88.0,
+   59.5
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M4_hull_aft_step",
+  "module": "M4",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   99.6,
+   92.8,
+   59.5
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "M5_hull_tailcone_fin_socket",
+  "module": "M5",
+  "kind": "printed",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   190.0,
+   82.3,
+   60.1
+  ],
+  "fits": true,
+  "how": "flat, height 60 mm"
+ },
+ {
+  "part": "SLED_battery_M2",
+  "module": "M2",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   80.0,
+   56.7,
+   12.6
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ },
+ {
+  "part": "SLED_esc_fc_M3",
+  "module": "M3",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   80.0,
+   56.7,
+   12.6
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ },
+ {
+  "part": "SLED_avionics_M3",
+  "module": "M3",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   88.0,
+   56.7,
+   13.2
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ },
+ {
+  "part": "SLED_aft_M4",
+  "module": "M4",
+  "kind": "sled",
+  "valid": true,
+  "solids": 1,
+  "obb_mm": [
+   72.0,
+   56.7,
+   13.2
+  ],
+  "fits": true,
+  "how": "flat, height 13 mm"
+ }
+]

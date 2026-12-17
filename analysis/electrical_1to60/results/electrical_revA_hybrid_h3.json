@@ -1,0 +1,297 @@
+{
+ "mass_g": 840.8604171537844,
+ "bus_V_loaded": 10.73,
+ "pack": {
+  "name": "CNHL MiniStar 3S 1000 mAh 100C (listing; verify)",
+  "mass_g": 98.0,
+  "dims_mm": [
+   62,
+   29,
+   28
+  ],
+  "C_listed_cont": 100,
+  "C_listed_burst": 200,
+  "I_cont_listed_A": 100.0,
+  "I_burst_listed_A": 200.0,
+  "IR_assumed_mohm": 30.0,
+  "baseline": {
+   "I_A": 23.46592834213524,
+   "C": 23.46592834213524,
+   "margin_vs_listed_cont": 4.261497714558378,
+   "sag_V": 0.7039778502640571,
+   "V_loaded": 11.496022149735943
+  },
+  "full": {
+   "I_A": 41.62592834213523,
+   "C": 41.62592834213523,
+   "margin_vs_listed_cont": 2.402348823984701,
+   "margin_vs_listed_burst": 4.804697647969402,
+   "sag_V": 1.248777850264057,
+   "V_loaded": 10.951222149735942,
+   "duration_s": 1.315
+  },
+  "derated_realistic_cont_C": 40,
+  "derated_margin_baseline": 1.7045990858233513,
+  "derated_margin_full": 0.9609395295938803,
+  "connector": {
+   "name": "Amass XT90 (blind-mate, vertical)",
+   "cont_A": 45.0,
+   "short_A": 90.0,
+   "mohm_pair": 0.3,
+   "margin_cont_vs_full": 1.0810569707931152,
+   "margin_cont_vs_baseline": 1.9176739715512703,
+   "insertion_N": [
+    34,
+    64
+   ],
+   "cycles": 100,
+   "alt_XT60_A": 35.0,
+   "alt_XT60_margin_full": 0.8408220883946452
+  },
+  "endurance_note": "see stability_revA_hybrid_h3.json"
+ },
+ "modes": {
+  "takeoff, fan 50 % (baseline)": {
+   "tail": 12.22,
+   "edf": 9.84,
+   "dur_s": 1.715,
+   "bus_total": 23.46592834213524
+  },
+  "takeoff, fans full": {
+   "tail": 12.22,
+   "edf": 28.0,
+   "dur_s": 1.315,
+   "bus_total": 41.62592834213523
+  },
+  "takeoff, tail only": {
+   "tail": 12.22,
+   "edf": 0.0,
+   "dur_s": 2.24,
+   "bus_total": 13.62592834213524
+  },
+  "cruise 17 m/s (mass-scaled ^1.5)": {
+   "tail": 2.9940712348328433,
+   "edf": 0.0,
+   "dur_s": null,
+   "bus_total": 4.399999576968082
+  }
+ },
+ "branches": [
+  {
+   "branch": "battery (M3 quick-swap) -> PAB -> 4IN1 (M2) main bus",
+   "I_peak_A": 41.62592834213523,
+   "I_baseline_A": 23.46592834213524,
+   "AWG": 12,
+   "mm2": 3.31,
+   "length_m": 0.18,
+   "drop_V": 0.07807359119850885,
+   "drop_pct": 0.7276196756617787,
+   "connector": "XT90 (Amass) blind-mate",
+   "conn_rating_A": 45.0,
+   "conn_margin": 1.0810569707931152,
+   "part": "ARK PAB current sense",
+   "part_rating_A": 60.0,
+   "part_margin": 1.4414092943908206,
+   "flag": "ok",
+   "note": "XT90: 45 A continuous (10 AWG, dT<85 C) / 90 A short-term, 0.30 mOhm per mated pair (Amass; verify). Full-fan burst ~1.3 s. Insertion/extraction 3.5-6.5 kgf (34-64 N, Amass XT90E datasheet class; verify)"
+  },
+  {
+   "branch": "4IN1 ch1 (M2) -> bow EDF (3-phase)",
+   "I_peak_A": 28.0,
+   "I_baseline_A": 9.84,
+   "AWG": 16,
+   "mm2": 1.31,
+   "length_m": 0.15,
+   "drop_V": 0.09602489677161855,
+   "drop_pct": 0.8949198207979361,
+   "connector": "3.5 mm gold bullets x3",
+   "conn_rating_A": 50.0,
+   "conn_margin": 1.7857142857142858,
+   "part": "ARK 4IN1 channel (50 A)",
+   "part_rating_A": 50.0,
+   "part_margin": 1.7857142857142858,
+   "flag": "ok",
+   "note": "ESC now in M2 right behind the fan: 0.15 m leads; 3.5 mm bullets ~50-70 A class (verify)"
+  },
+  {
+   "branch": "4IN1 ch2/ch3 -> contra motor (each, 3-phase)",
+   "I_peak_A": 6.11,
+   "I_baseline_A": 6.11,
+   "AWG": 20,
+   "mm2": 0.52,
+   "length_m": 0.52,
+   "drop_V": 0.183252291799401,
+   "drop_pct": 1.707849876974846,
+   "connector": "MR30 (Amass) x2",
+   "conn_rating_A": 20.0,
+   "conn_margin": 3.2733224222585924,
+   "part": "ARK 4IN1 channel (50 A)",
+   "part_rating_A": 50.0,
+   "part_margin": 8.183306055646481,
+   "flag": "ok",
+   "note": ""
+  },
+  {
+   "branch": "UBEC 5 V -> 5 servos + camera",
+   "I_peak_A": 3.25,
+   "I_baseline_A": 1.46,
+   "AWG": 20,
+   "mm2": 0.52,
+   "length_m": 0.4,
+   "drop_V": 0.08658000000000002,
+   "drop_pct": 0.8068965517241381,
+   "connector": "JST-GH / servo plug",
+   "conn_rating_A": 6.0,
+   "conn_margin": 1.8461538461538463,
+   "part": "5 V 5 A UBEC",
+   "part_rating_A": 5.0,
+   "part_margin": 1.5384615384615385,
+   "flag": "ok",
+   "note": "all 5 servos stalled + camera < 5 A"
+  },
+  {
+   "branch": "FC 5 V rail -> GPS, RX, CAN",
+   "I_peak_A": 0.4,
+   "I_baseline_A": 0.3,
+   "AWG": 22,
+   "mm2": 0.33,
+   "length_m": 0.3,
+   "drop_V": 0.012696,
+   "drop_pct": 0.11832246039142592,
+   "connector": "JST-GH",
+   "conn_rating_A": 2.0,
+   "conn_margin": 5.0,
+   "part": "ARK FPV 5 V out (0.5 A)",
+   "part_rating_A": 0.5,
+   "part_margin": 1.25,
+   "flag": "ok",
+   "note": ""
+  },
+  {
+   "branch": "WALK: bus -> DJI O4 Air Unit Pro (direct 3S)",
+   "I_peak_A": 1.2,
+   "I_baseline_A": 0.8,
+   "AWG": 22,
+   "mm2": 0.33,
+   "length_m": 0.35,
+   "drop_V": 0.044435999999999996,
+   "drop_pct": 0.41412861136999063,
+   "connector": "JST-GH 3-in-1",
+   "conn_rating_A": 2.0,
+   "conn_margin": 1.6666666666666667,
+   "part": "O4 input 7.4-26.4 V (V)",
+   "part_rating_A": 3.0,
+   "part_margin": 2.5,
+   "flag": "ok",
+   "note": "~10 W est. (A)"
+  },
+  {
+   "branch": "WALK: 5 V -> Meshtastic RAK19003",
+   "I_peak_A": 0.15,
+   "I_baseline_A": 0.1,
+   "AWG": 22,
+   "mm2": 0.33,
+   "length_m": 0.25,
+   "drop_V": 0.0039675,
+   "drop_pct": 0.03697576887232059,
+   "connector": "JST 2.54 header",
+   "conn_rating_A": 1.0,
+   "conn_margin": 6.666666666666667,
+   "part": "UBEC spare",
+   "part_rating_A": 1.0,
+   "part_margin": 6.666666666666667,
+   "flag": "ok",
+   "note": ""
+  }
+ ],
+ "fit": [
+  {
+   "item": "quick-swap shoe + CNHL 3S 1000 (62x36x28)",
+   "dims_mm": [
+    62,
+    36,
+    28
+   ],
+   "x": 412,
+   "z": 50.0,
+   "clear_width_mm": 52.5,
+   "side_clearance_mm": 8.25,
+   "ok": true,
+   "note": "cradle on the M3 lower rails under the battery hatch H3; clear opening 43.6 mm vs 36 mm shoe"
+  },
+  {
+   "item": "ARK 4IN1 + ARK FPV stack (43x41x16)",
+   "dims_mm": [
+    43,
+    41,
+    16
+   ],
+   "x": 226,
+   "z": 44.0,
+   "clear_width_mm": 52.5,
+   "side_clearance_mm": 5.75,
+   "ok": true,
+   "note": "M2 under H2: lid vent notches + drip baffle; EDF intake air passes nearby"
+  },
+  {
+   "item": "ARK PAB (est. 36x25x10)",
+   "dims_mm": [
+    36,
+    25,
+    10
+   ],
+   "x": 270,
+   "z": 38.0,
+   "clear_width_mm": 52.5,
+   "side_clearance_mm": 13.75,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "item": "5 V 5 A UBEC (est. 45x25x10)",
+   "dims_mm": [
+    45,
+    25,
+    10
+   ],
+   "x": 284,
+   "z": 38.0,
+   "clear_width_mm": 52.5,
+   "side_clearance_mm": 13.75,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "item": "DJI O4 TX module (33.5x33.5x13) WALK",
+   "dims_mm": [
+    33.5,
+    33.5,
+    13
+   ],
+   "x": 526,
+   "z": 68.0,
+   "clear_width_mm": 52.5,
+   "side_clearance_mm": 9.5,
+   "ok": true,
+   "note": "M4 aft-sled pocket; heat: needs airflow - add M4 vent or fly with lid-vent ducting (open item for walk)"
+  },
+  {
+   "item": "RAK19003+RAK4631 (35x30x9) WALK",
+   "dims_mm": [
+    35,
+    30,
+    9
+   ],
+   "x": 561,
+   "z": 66.0,
+   "clear_width_mm": 52.5,
+   "side_clearance_mm": 11.25,
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "notes": [
+  "Currents from the 1:60 scale study, re-scaled to the CAD mass where mass-dependent (cruise).",
+  "Takeoff currents are thrust-limited, not mass-limited (static thrust); the heavier model takes longer to unstick."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "stage": "clearance",
+ "status": "ok",
+ "metrics": {
+  "float_gap_level_85mm_mm": 63.2,
+  "float_gap_bank2.6_85mm_mm": 39.1,
+  "max_bank_for_30mm_gap_85mm_deg": 3.59,
+  "max_bank_for_30mm_gap_140mm_deg": 9.67,
+  "max_bank_for_30mm_gap_180mm_deg": 14.24,
+  "max_bank_for_30mm_gap_270mm_deg": 25.26,
+  "ballast_g": 42.041943324403434,
+  "ballast_fits_nose_pod": true,
+  "cg_pct_mac_error": -0.0
+ },
+ "notes": []
+}

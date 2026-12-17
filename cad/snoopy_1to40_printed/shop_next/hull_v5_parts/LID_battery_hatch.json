@@ -1,0 +1,47 @@
+{
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_LID_battery_hatch_PRINT_outer-down_centered_v5.stl",
+  "up": [
+    -0.020348295601487754,
+    0.0,
+    -0.99979295199862
+  ],
+  "x0": null,
+  "x1": null,
+  "step_volume_mm3": 13055.66242768953,
+  "step_valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+    181.6195068359375,
+    65.5,
+    7.718217849731418
+  ],
+  "zmin": 2.7411233005647517e-14,
+  "center_xy": [
+    0.0,
+    0.0
+  ],
+  "volume_cm3": 13.06,
+  "hyper_g": 16.2,
+  "lw_g": 8.1,
+  "centroid_assy": [
+    347.1724215632615,
+    -1.5331808441813724e-13,
+    124.80681647491112
+  ],
+  "info": {
+    "plane_a": 132.99994824186007,
+    "plane_b": -0.02035250954791272,
+    "plane_resid_max": 1.0290007784985846,
+    "y_flat": 29.08549290269902,
+    "edge_drop_deck": 4.3671894982954225,
+    "edge_drop_lid": 4.367189498295423,
+    "chamfer_deg": 50,
+    "zc": 120.02409638554217,
+    "up": [
+      -0.020348295601487754,
+      0.0,
+      -0.99979295199862
+    ]
+  }
+}

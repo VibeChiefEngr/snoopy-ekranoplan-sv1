@@ -1,0 +1,218 @@
+"""Project Snoopy Rev A HYBRID (1:60): printed hull + EPP foam flying surfaces + in-hull servos.
+Run: ../venv/bin/python src/build60h.py   (from cad/snoopy_1to60)
+Reuses build60 geometry; replaces wing/float/tail flying surfaces with EPP foam reference bodies,
+adds printed root fittings + linkage towers, M3 servo shelf (extended H3), vented lid, rod stuffing-tube bosses.
+Writes exports_hybrid/{step,stl}, exports_hybrid/manifest.json, exports_hybrid/<TAG>_assembly.step"""
+import os, sys, json, math
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import numpy as np
+import cadquery as cq
+from cadquery import Vector as V
+import geom60 as G
+from cadlib import *
+import build60 as B
+
+G.TAG = 'snoopy_1to60_revA_hybrid'
+B.OUT = os.path.join(B.ROOT, 'exports_hybrid'); B.OSTEP = os.path.join(B.OUT, 'step'); B.OSTL = os.path.join(B.OUT, 'stl')
+os.makedirs(B.OSTEP, exist_ok=True); os.makedirs(B.OSTL, exist_ok=True)
+PARTS, add, log = B.PARTS, B.add, B.log
+
+# ---------------------------------------------------------------- hybrid parameters
+HY = dict(
+    y_hull=33.0,          # W0h printed stub ends here (hull half-beam 29.8 + 3.2 fillet)
+    y_rf=35.0,            # root fitting (printed rib) y 33..35; foam starts at 35
+    x_hinge=476.6,        # hinge line (nearly unswept TE): x = 476.6 .. 478.3
+    z_rod=3.7,            # torque-rod axis height (mid-depth at hinge, ~7.4 mm thick)
+    tower_x=(452.0, 486.0), tower_y=(29.4, 41.0), tower_z=50.0,
+    z_exit=44.0,          # lateral pushrods / stuffing tubes through the hull side
+    x_exit_ail=466.0, x_exit_flap=480.0,
+    shelf_z=71.0, servo_x_ail=466.0, servo_x_flap=480.0,
+    h3=(330.0, 488.0),
+    spar_y=(6.0, 200.0),
+    batt_sled_x0=365.2,   # nominal detent (rail x0 305.2 + 12 x 5); mass60h picks the CG detent
+    batt_sled_x1_max=456.0,  # per-panel 6/4 carbon tube, plugs 27 mm into the W0h sleeve
+)
+G.HATCHES['H3']['x'] = HY['h3']
+ES08 = dict(L=23.0, W=11.5, H=24.0, flange=32.0)
+
+def ys(s, a, b): return (min(s * a, s * b), max(s * a, s * b))
+
+# ---------------------------------------------------------------- flying surfaces -> foam
+def hybrid_wing():
+    W0 = PARTS['W0_wing_centre_belly']; outer = PARTS['_W0_outer']['shape']
+    yh = HY['y_hull']
+    clip = bx(250, 560, -yh, yh, -60, 60)
+    w0 = W0['shape'].intersect(clip)
+    feats = [f.intersect(clip) for f in W0['feats']]
+    # root sockets for the RF tongues (x at 62 % chord, 12 x 5 x 14 deep), sealed pocket walls
+    for s in (1, -1):
+        c = G.chord_at(yh); xt = G.xle_at(yh) + 0.62 * c
+        wall = bx(xt - 8, xt + 8, *ys(s, yh - 17, yh), 0.4, 7.6).intersect(outer)
+        feats.append(wall); w0 = w0.fuse(wall)
+        w0 = w0.cut(bx(xt - 6.2, xt + 6.2, *ys(s, yh - 14.5, yh + 1), 1.0, 6.4))
+        w0 = w0.cut(cyl((xt, s * (yh - 7), -20), (xt, s * (yh - 7), 20), G.M2_CLR / 2))   # retaining M2 nylon screw
+    PARTS['_W0h_outer'] = dict(shape=outer.intersect(clip))
+    add('W0h_wing_stub_belly', largest_solid(w0.clean()), 'W0', feats=feats, note='printed; wing centre stub + belly, root sockets')
+    del PARTS['W0_wing_centre_belly']
+    for k in [k for k in list(PARTS) if k.startswith(('W1_', 'W2_'))]:
+        del PARTS[k]
+    for s, nm in ((1, 'W1'), (-1, 'W2')):
+        side = 'port' if s > 0 else 'stbd'
+        ya, yb = s * HY['y_rf'], s * G.SEMI
+        core = B.wing_loft([ya, yb], 'main').fuse(B.wing_loft([ya, s * (G.FLAP_Y[0])], 'aft'))
+        # spar bore (Ø6.2) on the 28 % line + hinge-line rod channel (Ø3.6) through the fixed root strip
+        zc = lambda y: 0.5 * 0.12 * G.chord_at(y) + 0.5
+        p0 = (B.spar_line(ya), ya, zc(ya)); p1 = (B.spar_line(s * HY['spar_y'][1]), s * HY['spar_y'][1], zc(s * HY['spar_y'][1]))
+        core = core.cut(cyl(p0, p1, 3.1))
+        core = core.cut(bx(*[B.spar_line(s * 120) - 1.6, B.spar_line(s * 120) + 1.6], *ys(s, HY['y_rf'] - 1, 190), -0.5, 1.2))   # 1x3 carbon strip notch (bottom)
+        h0 = (HY['x_hinge'], ya - s, HY['z_rod']); h1 = (G.xle_at(G.SEMI) + G.CT - G.TE_CHORD, yb + s, HY['z_rod'])
+        core = core.cut(cyl(h0, h1, 1.8))
+        core = core.cut(bx(HY['x_hinge'] - 12, HY['x_hinge'] + 2, *ys(s, HY['y_rf'] - 1, HY['y_rf'] + 6), 0.6, 7.0))   # horn notch
+        add(f'{nm}_foam_wing_{side}', largest_solid(core.clean()), nm, material='EPP30', kind='foam', note='EPP 30 g/L hot-wire core, film covered')
+        for cs, (y0, y1), bore in (('flap', G.FLAP_Y, 1.55), ('aileron', G.AIL_Y, 0.85)):
+            co = B.wing_loft([s * (y0 + 0.4), s * (y1 - 0.4)], 'aft')
+            co = co.cut(cyl(h0, h1, bore))
+            add(f'{nm}_foam_{cs}_{side}', co.clean(), nm, material='EPP30', kind='foam', note='control surface, film-hinged')
+        # reference rods (not printed)
+        add(f'{nm}_ref_spar_tube_6x4_{side}', tube((B.spar_line(s * HY['spar_y'][0]), s * HY['spar_y'][0], zc(s * 6)), p1, 3.0, 2.0), nm, material='CFRP', kind='ref')
+        add(f'{nm}_ref_flap_torque_tube_3x2_{side}', tube((HY['x_hinge'], s * (HY['y_rf'] + 1.5), HY['z_rod']), (HY['x_hinge'] + 0.6, s * (G.FLAP_Y[1] - 1), HY['z_rod']), 1.5, 1.0), nm, material='CFRP', kind='ref')
+        add(f'{nm}_ref_aileron_torque_rod_1p5_{side}', cyl((HY['x_hinge'], s * (HY['y_hull'] + 0.5), HY['z_rod']), (HY['x_hinge'] + 1.5, s * (G.SEMI - 3), HY['z_rod']), 0.75), nm, material='steel', kind='ref')
+        # printed root fitting: 2 mm root rib + tongue + linkage tower (free-flooding, no electronics)
+        rib = B.wing_loft([s * HY['y_hull'], s * HY['y_rf']], 'full')
+        c = G.chord_at(HY['y_hull']); xt = G.xle_at(HY['y_hull']) + 0.62 * c
+        tongue = bx(xt - 6.0, xt + 6.0, *ys(s, HY['y_hull'] - 14, HY['y_hull']), 1.2, 6.2).cut(cyl((xt, s * (HY['y_hull'] - 7), -5), (xt, s * (HY['y_hull'] - 7), 10), G.M2_INS['hole'] / 2))
+        x0t, x1t = HY['tower_x']; y0t, y1t = HY['tower_y']
+        prof = [(x0t, 0), (x0t + 10, 5.8), (x1t - 6, 5.8), (x1t, 2.0), (x1t, 0)]
+        tw = cq.Solid.extrudeLinear(cq.Face.makeFromWires(wire3([(x, s * (y0t + y), 2.0) for x, y in prof])), V(0, 0, HY['tower_z'] - 2.0))
+        tw = tw.cut(cq.Solid.extrudeLinear(cq.Face.makeFromWires(wire3([(x, s * (y0t + y), 2.0) for x, y in [(x0t + 4, 0.3), (x0t + 11, 4.8), (x1t - 7, 4.8), (x1t - 1.5, 1.6), (x1t - 1.5, 0.3)]])), V(0, 0, HY['tower_z'] - 3.5)))
+        tw = tw.fuse(bx(x0t + 6, x1t - 2, *ys(s, y0t + 2, y1t - 1), 2.0, 3.0))        # tower foot flange (glued to foam/film)
+        rin = B.wing_loft([s * (HY['y_hull'] - 1), s * (HY['y_rf'] + 1)], 'full', 3.0)
+        cr_ = G.chord_at(HY['y_hull']); xl_ = G.xle_at(HY['y_hull'])
+        for (fa, fb) in ((0.07, 0.21), (0.35, 0.56), (0.68, 0.80)):     # lightening windows (rib stays a 3 mm frame)
+            rib = rib.cut(rin.intersect(bx(xl_ + fa * cr_, xl_ + fb * cr_, -300, 300, -20, 40)))
+        rf = rib.fuse(tongue).fuse(tw)
+        rf = rf.cut(cyl(p0, (p0[0], ya - s * 5, p0[2]), 3.1)).cut(cyl((p0[0], s * 20, p0[2]), (p0[0], s * 40, p0[2]), 3.1))
+        rf = rf.cut(cyl((HY['x_hinge'], s * 30, HY['z_rod']), (HY['x_hinge'], s * 40, HY['z_rod']), 1.6))   # bushing bore (Ø3.2, grease)
+        rf = rf.cut(bx(HY['x_hinge'] - 12, HY['x_hinge'] + 2, *ys(s, HY['y_hull'] - 0.5, HY['y_rf'] + 0.5), 0.8, 6.8))  # horn window
+        add(f'{nm}_RF_root_fitting_tower_{side}', largest_solid(rf.clean()), nm, material='PETG', note='root rib + tongue + linkage tower')
+        # lateral pushrods (ref) at the hull exits
+        for xe in (HY['x_exit_ail'], HY['x_exit_flap']):
+            add(f'{nm}_ref_pushrod_{int(xe)}_{side}', cyl((xe, s * 2.0, HY['z_exit']), (xe, s * 37.0, HY['z_exit']), 0.6), nm, material='steel', kind='ref')
+            add(f'{nm}_ref_vrod_{int(xe)}_{side}', cyl((xe - 2, s * 37.0, 4.5), (xe - 2, s * 37.0, HY['z_exit'] - 2), 0.6), nm, material='steel', kind='ref')
+
+def hybrid_floats():
+    for s, nm, mod in ((1, 'F1_float_port', 'F1'), (-1, 'F2_float_stbd', 'F2')):
+        o = PARTS['_' + nm + '_outer']['shape']
+        side = 'port' if s > 0 else 'stbd'
+        del PARTS[nm]
+        add(f'{mod}_foam_float_{side}', o, mod, material='EPP30', kind='foam', note='solid EPP, glued + 2 x Ø2 carbon pins to the wing tip')
+
+def hybrid_tail():
+    Tl = G.TAIL
+    for k in [k for k in list(PARTS) if k.startswith(('T1_', 'T2_')) or k == 'T0_rudder']:
+        del PARTS[k]
+    z0, z1 = G.FIN['z_root'], G.FIN['z_top']
+    add('T0_foam_rudder', B.fin_loft(z0 + 0.5, z1 - 0.5, 'aft'), 'T0', material='EPP30', kind='foam', note='5 mm EPP sheet, bevelled')
+    xj = Tl['x_le'] + 0.30 * Tl['cr']
+    for s, nm in ((1, 'T1'), (-1, 'T2')):
+        side = 'port' if s > 0 else 'stbd'
+        ya, yb = s * (G.TAIL_STUB_Y + 0.2), s * Tl['b'] / 2
+        P = B.tail_loft(ya, yb, 'main').cut(cyl((xj, ya - s, Tl['z']), (xj, ya + s * 60, Tl['z']), 1.6))
+        add(f'{nm}_foam_tailplane_{side}', P.clean(), nm, material='EPP30', kind='foam', note='one piece (no bed limit) on Ø3 carbon joiner')
+        add(f'{nm}_foam_elevator_{side}', B.tail_loft(ya + s * 0.4, yb - s * 0.4, 'aft'), nm, material='EPP30', kind='foam', note='control surface, film-hinged')
+        add(f'{nm}_ref_joiner_3mm_{side}', cyl((xj, s * 1, Tl['z']), (xj, s * 70, Tl['z']), 1.5), nm, material='CFRP', kind='ref')
+
+# ---------------------------------------------------------------- hull additions
+def m3_extras(sh, outer, feats):
+    inner = B.hloft_any(440, 498, G.T)
+    hw = G.HATCH_HALF_W - G.LEDGE_W
+    z = HY['shelf_z']
+    shelf = bx(452, 491, -hw, hw, z, z + 1.6)
+    for xs in (HY['servo_x_ail'], HY['servo_x_flap']):
+        shelf = shelf.cut(bx(xs - ES08['W'] / 2 - 0.3, xs + ES08['W'] / 2 + 0.3, -ES08['L'] / 2 - 0.3, ES08['L'] / 2 + 0.3, z - 1, z + 3))
+        for yy in (-14.0, 14.0):
+            shelf = shelf.cut(cyl((xs, yy, z - 1), (xs, yy, z + 3), 0.8))      # M2 self-tapper pilot
+    gus = [bx(452, 491, s * (hw - 1.6), s * hw, z - 8, z).intersect(inner) if s > 0 else bx(452, 491, -hw, -hw + 1.6, z - 8, z).intersect(inner) for s in (1, -1)]
+    st = []
+    for s in (1, -1):
+        b = G.hull_params(470)[0]
+        for xe in (HY['x_exit_ail'], HY['x_exit_flap']):
+            boss = cyl((xe, s * (b - 9.0), HY['z_exit']), (xe, s * (b - 0.3), HY['z_exit']), 3.0).intersect(outer)
+            st.append(boss)
+    add_f = fuse_all([shelf.intersect(inner.fuse(bx(452, 491, -hw, hw, z, z + 1.6)))] + gus + st)
+    feats.append(add_f); sh = sh.fuse(add_f)
+    for s in (1, -1):
+        b = G.hull_params(470)[0]
+        for xe in (HY['x_exit_ail'], HY['x_exit_flap']):
+            sh = sh.cut(cyl((xe, s * (b - 10), HY['z_exit']), (xe, s * (b + 1), HY['z_exit']), 1.55))   # Ø3.1 for 3/2 brass stuffing tube
+    return sh, feats
+
+def vent_lid():
+    """vent notches at each lid's aft high point (H2: ESC/FC + BEC heat, H3: battery/servo bay breathing) + drip baffle underneath."""
+    for nm, (x0, x1) in (('M2_hatch_lid', G.HATCHES['H2']['x']), ('M3_hatch_lid', G.HATCHES['H3']['x'])):
+        lid = PARTS[nm]['shape']
+        for k in range(3):
+            yy = -6 + 6 * k
+            lid = lid.cut(bx(x1 - 22, x1 - 8, yy - 0.75, yy + 0.75, 60, 120))
+        baf = bx(x1 - 26, x1 - 4, -11, 11, G.HATCH_Z - 4.5, G.HATCH_Z - 3.5).fuse(bx(x1 - 26, x1 - 25, -11, 11, G.HATCH_Z - 4.5, G.HATCH_Z + 0.5)) \
+            .fuse(bx(x1 - 26, x1 - 4, 10, 11, G.HATCH_Z - 4.5, G.HATCH_Z + 0.5)).fuse(bx(x1 - 26, x1 - 4, -11, -10, G.HATCH_Z - 4.5, G.HATCH_Z + 0.5))
+        lid = lid.fuse(baf)
+        PARTS[nm]['shape'] = largest_solid(lid.clean()); PARTS[nm]['note'] = 'gasketed (1 mm closed-cell tape), 3 vent notches + drip baffle'
+
+def main():
+    B.build_wing(); B.build_floats(); B.build_tail()
+    hybrid_wing(); hybrid_floats(); hybrid_tail()
+    env = B.w0_envelope()
+    for name, (x0, x1) in G.MODX.items():
+        log('module', name)
+        sh, outer, feats = B.hull_module(name, x0, x1)
+        if name in ('M2', 'M3', 'M4'):
+            sh = B.add_rails(sh, outer, x0 + G.T + 0.2, x1 - (G.L_SP + 0.2), feats)
+        if name in ('M3', 'M4'):
+            sh = sh.cut(env); feats = [f.cut(env) for f in feats]
+        if name == 'M3':
+            for (x, y) in ((322.0, 21.0), (322.0, -21.0), (470.0, 21.0), (470.0, -21.0)):
+                yy = 1 if y > 0 else -1; zt = 30.0 if x < 400 else 12.0
+                boss = cyl((x, y, zt - 6), (x, y, zt + 8), 3.0).fuse(bx(x - 2.5, x + 2.5, min(y, yy * 29.5), max(y, yy * 29.5), zt - 6, zt + 8)).intersect(outer).cut(env)
+                boss = boss.cut(cyl((x, y, zt - 10), (x, y, zt + 8 - 1.5), G.M2_INS['hole'] / 2))
+                feats.append(boss); sh = sh.fuse(boss)
+            sh, feats = m3_extras(sh, outer, feats)
+        if name == 'M1':
+            sh, f2 = B.edf_install(sh, outer); feats += f2
+        if name == 'M2':
+            inner = B.hloft_any(x0 + G.T, x0 + 40, G.T)
+            shelf = bx(x0 + G.T, x0 + 34, -22, 22, 62.0, 63.6).intersect(inner)
+            cupw = bx(x0 + 3, x0 + 25, -21, -5, 63.6, 70.0).cut(bx(x0 + 4.2, x0 + 23.8, -19.8, -6.2, 63.6, 71.0))
+            gus = [bx(x0 + G.T, x0 + 34, s_ * 20.5 - 0.8, s_ * 20.5 + 0.8, 50.0, 63.6).intersect(inner) for s_ in (1, -1)]
+            sh_ = fuse_all([shelf, cupw] + gus); feats.append(sh_); sh = sh.fuse(sh_)
+        for hn, h in G.HATCHES.items():
+            if h['mod'] == name:
+                sh = B.hatch(sh, outer, h['x'], name, feats)
+        sh = B.bulkhead_windows(sh, x0, name)
+        if name == 'M5':
+            F = G.FIN; xl, c = B.fin_x(F['z_root']); tp = B.fin_sec(c, 'main', 1.0 - 0.2)
+            sock_v = loft([section_wire_xy(tp, xl, 0, F['z_root'] - 8.3), section_wire_xy(tp, xl, 0, F['z_root'] + 3)], ruled=True)
+            sock_w = bx(xl - 2, xl + 0.7 * c + 2, -9.5, 9.5, F['z_root'] - 10.0, F['z_root'] + 1).intersect(outer)
+            feats.append(sock_w); sh = sh.fuse(sock_w).cut(sock_v)
+            for xx in (xl + 0.25 * c, xl + 0.55 * c):
+                b = G.hull_params(xx, True)[0]
+                for s in (1, -1):
+                    t = cyl((xx, s * (b + 1), 77.0), (xx, s * 5.0, 77.0), 2.4).intersect(outer); feats.append(t); sh = sh.fuse(t).cut(sock_v)
+                sh = sh.cut(cyl((xx, b + 2, 77.0), (xx, -b - 2, 77.0), G.M2_CLR / 2))
+            sh = sh.cut(cyl((xl + 0.3 * c, 0, 60), (xl + 0.3 * c, 0, F['z_root'] - 7), 3.0))
+        PARTS['_' + name + '_outer'] = dict(shape=outer)
+        add(f'{name}_hull_' + dict(M1='bow_edf_swingnose', M2='fwd_esc_power_bay', M3='centre_battery_servo_bay', M4='aft_step', M5='tailcone_fin_socket')[name],
+            largest_solid(sh.clean()), name, feats=feats)
+    vent_lid()
+    # sleds: battery unchanged; ESC/FC unchanged; upper avionics shortened (servos hang aft of 452); PAB/5 A BEC sled on the lower rails
+    # hybrid layout (CG): battery moves aft to the M3 lower rails under the extended H3; ESC/FC + PAB/BEC move to M2 (short EDF leads);
+    # no upper M3 sled (GPS on the lid underside); walk/run pockets (O4 TX, Meshtastic) on the M4 aft sled
+    B.sled('SLED_esc_fc_M2', 196.0, 256.0, G.Z_RAIL[0], posts=[(226 + dx, dy) for dx in (-15.25, 15.25) for dy in (-15.25, 15.25)], mod='M2')
+    B.sled('SLED_pab_bec_M2', 259.0, 295.0, G.Z_RAIL[0], mod='M2')
+    B.sled('SLED_battery_M3', HY['batt_sled_x0'], HY['batt_sled_x0'] + 80.0, G.Z_RAIL[0], mod='M3')
+    B.sled('SLED_aft_M4', 504.0, 576.0, G.Z_RAIL[1], mod='M4', cups=[(526.0, 35.0, 35.0, 6.0), (561.0, 18.0, 16.0, 6.0)])
+    json.dump(HY, open(os.path.join(B.OUT, 'hybrid_params.json'), 'w'), indent=1)
+    B.export()
+
+if __name__ == '__main__':
+    main()

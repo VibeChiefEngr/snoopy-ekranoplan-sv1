@@ -1,0 +1,5 @@
+{
+ "_note": "v6.7 design of record (2026-12-06): elevator ES08MA II pushrod on the 7.0 mm servo-arm hole (E1b, design of record since the owner's approval 2026-12-06 23:04 ET; E1 was 7.5 mm), horn 13 mm [CAD]; parallel-arm kinematics surface = asin(arm*sin(servo)/horn). Rudder unchanged (12/13 mm, linear ratio like v6.6). Delete this file to get the v6.6 12 mm linear elevator. Fixed-ratio (worst-case) check: set kinematics to linear.",
+ "elevator": {"arm_mm": 7.0, "horn_mm": 13.0, "kinematics": "parallel_arm"},
+ "rudder":   {"arm_mm": 12.0, "horn_mm": 13.0, "kinematics": "linear"}
+}

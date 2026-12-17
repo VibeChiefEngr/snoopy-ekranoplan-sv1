@@ -1,0 +1,19 @@
+id,item,delta_g (negative = saved),status,basis
+A1,3S 1500 mAh (143.5 g) -> 3S 1000 mAh (98 g listing),-45.5,APPLIED,vendor listing weights; weigh the real pack
+A2,no paint: sealer/paint 2.5 % of printed mass + 8 g sealant -> 4 g joint/ledge/servo-exit sealant,-11.7,APPLIED,15.7 g -> 4.0 g
+A3,battery lead 0.20 m + XT90 pair (12 g) -> 0.14 m socket lead + XT90 pair (8 g),-6.8,APPLIED,"24.8 g -> 18.0 g (connector at the fwd end of the cradle, closer to the PAB)"
+A4,quick-swap carrier: old rail sled (PETG) -> fixed cradle + drop-in shoe + straps,+17.0,8.9 g -> cradle+shoe 24.9 g + straps 1.0 g
+A5,"two lids (battery H3 + servo H4, 2 cams) instead of one long H3 lid",+2.4,lid 4.8 g -> lids 4.2 g + cams 3.0 g
+A6,extra gasket length (3rd hatch),+0.5,tape
+A7,"hull/hatch geometry changes (split hatch H3|H4, bridge rib, no M2 pad change, cradle keys)",+0.8,residual of the CAD roll-up difference
+O1,hull walls 1.0 -> 0.8 mm above z = 40 mm (keel/bottom and joints stay 1.0),-14.8,upper bound (area includes some internal feature faces): 598 cm2 skin x 0.2 mm x 0.62 g/cm3; 0.8 mm = 2 x 0.4 mm lines (print test needed; slam/splash dents)
+O2,fin fairing walls 1.0 -> 0.8 mm,-5.1,410 cm2
+O3,hatch lids 1.0 -> 0.8 mm,-1.3,lids 6.7 g; thinner lids flex under the gasket/cam load
+O4,ESC/PAB/aft sleds PETG -> LW-PLA (rails creep/crack; not the battery cradle),-12.4,24.3 g of PETG sleds
+O5,"hull features (collars, spigots, rails, bosses, channels) printed at foamed density instead of solid PLA",-62.6,"100.9 cm3 of features; weakens every joint, dovetail and M2 insert boss"
+O5b,"trim 20 % of the solid-PLA joint features (shorter spigots, pocketed rail roots, thinner collars) - CAD rework + joint tests",-25.0,"about 20 % of the feature mass; needs a redesign pass, not a print setting"
+O6,lightening cut-outs in the 4 module bulkheads (55 % open),-6.1,"bulkhead area 180 cm2 x 1.0 mm = 11.1 g; opening them joins the compartments (flooding/splash isolation, hull stiffness at the joints)"
+O7,1.5 mm laser-ply bulkheads (replacing the printed 1.0 mm bulkheads),+5.0,"ply 0.6 g/cm3 x 1.5 mm vs LW-PLA 0.62 g/cm3 x 1.0 mm; stiffer, but heavier; needs the cut-outs below to break even"
+O8,1.5 mm ply bulkheads + 55 % cut-outs + 0.8 mm shell above z 40,-18.7,"combined; ply with 55 % cut-outs, thinner shell"
+O9,EPP 30 g/L -> 20 g/L for the wing/float/tail surfaces (not a print item),-13.4,"40 g of EPP now; 20 g/L is softer (dents, flutter risk on thin tail)"
+O10,true hot-swap backup cell,+0.0,owner swaps powered-off between flights; one README line only

@@ -1,0 +1,33 @@
+{
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H5a_fin_socket_PRINT_fwd-joint-down_centered_v5.stl",
+  "up": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "x0": 920.0,
+  "x1": 1090.0,
+  "step_volume_mm3": 79958.24815238439,
+  "step_valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+    119.46610260009766,
+    86.06400299072266,
+    169.9999998999997
+  ],
+  "zmin": 1.0000030670198612e-07,
+  "center_xy": [
+    0.00669097900390625,
+    0.0
+  ],
+  "volume_cm3": 79.98,
+  "hyper_g": 99.2,
+  "lw_g": 49.6,
+  "centroid_assy": [
+    999.5620488109727,
+    0.04359237107116795,
+    72.97072616032594
+  ],
+  "info": {}
+}

@@ -1,0 +1,33 @@
+{
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_H4a_servo_bay_PRINT_fwd-joint-down_centered_v5.stl",
+  "up": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "x0": 690.0,
+  "x1": 805.0,
+  "step_volume_mm3": 76334.23933522776,
+  "step_valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+    139.125,
+    99.25,
+    114.99999989999992
+  ],
+  "zmin": 1.0000007932831068e-07,
+  "center_xy": [
+    0.0,
+    0.0
+  ],
+  "volume_cm3": 76.33,
+  "hyper_g": 94.7,
+  "lw_g": 47.3,
+  "centroid_assy": [
+    744.3079244571359,
+    0.07933321779555919,
+    51.74190116856987
+  ],
+  "info": {}
+}

@@ -1,0 +1,9 @@
+{
+ "file": "tail_drive_lim23_V1.csv",
+ "columns": [
+  "V_mps",
+  "Tmax_N"
+ ],
+ "generator": "tools/make_drive_cap.jl",
+ "meaning": "tail thrust ceiling vs airspeed at the 23 A ESC current limit, from the T8 quasi-static tail-drive twin (src/dyad_power_tests.jl)"
+}

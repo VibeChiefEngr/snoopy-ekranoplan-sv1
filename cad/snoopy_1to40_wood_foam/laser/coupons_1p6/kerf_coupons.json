@@ -1,0 +1,27 @@
+{
+ "thickness_mm": 1.6,
+ "square_mm": 25.0,
+ "ladder_slices": 10,
+ "ladder_pitch_mm": 3.0,
+ "slot_widths_mm": [
+  1.4,
+  1.45,
+  1.5,
+  1.55,
+  1.6,
+  1.65,
+  1.7,
+  1.75,
+  1.8
+ ],
+ "kerf_comp_mm": 0.0,
+ "sheet_mm": [
+  110.0,
+  59.0
+ ],
+ "how_to_read": {
+  "square": "kerf = 25 - measured",
+  "ladder": "kerf = (30 - stack width) / 10",
+  "comb": "pick narrowest notch that slides with finger pressure; use that width in the rib table"
+ }
+}

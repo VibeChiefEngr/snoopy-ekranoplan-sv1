@@ -1,0 +1,373 @@
+{
+ "out": {
+  "A": {
+   "lw_g": 965.88,
+   "petg_g": 89.17,
+   "print_h": 101.04650000000001,
+   "wood_foam_g": 0,
+   "hands_h": 20.0,
+   "laser_h": 0.0,
+   "cost_lo": null,
+   "cost_hi": null,
+   "AUW_heavy": 1646.25
+  },
+  "B": {
+   "lw_g": 91.09,
+   "petg_g": 98.37,
+   "print_h": 14.0275,
+   "wood_foam_g": 409.49,
+   "hands_h": 60.2391653421319,
+   "laser_h": 5.239165342131894,
+   "cost_lo": null,
+   "cost_hi": null,
+   "AUW_heavy": 1260.0225
+  },
+  "C": {
+   "lw_g": 597.98,
+   "petg_g": 99.17,
+   "print_h": 64.7565,
+   "wood_foam_g": 154.23,
+   "hands_h": 35.559167547550295,
+   "laser_h": 0.5591675475502942,
+   "cost_lo": null,
+   "cost_hi": null,
+   "AUW_heavy": 1476.3374999999999
+  },
+  "D": {
+   "lw_g": 508.76,
+   "petg_g": 99.17,
+   "print_h": 55.834500000000006,
+   "wood_foam_g": 180.32,
+   "hands_h": 41.420867309022775,
+   "laser_h": 0.9208673090227747,
+   "cost_lo": null,
+   "cost_hi": null,
+   "AUW_heavy": 1441.23
+  }
+ },
+ "table": [
+  {
+   "config": "A  v6 all-printed (baseline)",
+   "AUW_g": 1646,
+   "AUW_heavy_build_g": 1646,
+   "dM_vs_A": 0,
+   "nose_ballast_g": 32.5,
+   "tail_ballast_g": 0.0,
+   "battery_aft_mm": 0,
+   "TW": 0.75,
+   "TW_heavy": 0.75,
+   "wing_loading_gdm2": 66.1,
+   "V_stall_GE_ms": 9.86,
+   "Iyy_ratio": 1.0,
+   "Ixx_ratio": 1.0,
+   "print_h": 101,
+   "laser_h": 0.0,
+   "hands_on_h": 20,
+   "cost_usd": "60-76"
+  },
+  {
+   "config": "B  wood/foam max (minimal prints)",
+   "AUW_g": 1158,
+   "AUW_heavy_build_g": 1260,
+   "dM_vs_A": -489,
+   "nose_ballast_g": 0.0,
+   "tail_ballast_g": 0.0,
+   "battery_aft_mm": 300,
+   "TW": 1.07,
+   "TW_heavy": 0.98,
+   "wing_loading_gdm2": 46.5,
+   "V_stall_GE_ms": 8.27,
+   "Iyy_ratio": 0.54,
+   "Ixx_ratio": 0.51,
+   "print_h": 14,
+   "laser_h": 5.2,
+   "hands_on_h": 60,
+   "cost_usd": "227-347"
+  },
+  {
+   "config": "C  printed hull + tail, wood wing, foam floats",
+   "AUW_g": 1438,
+   "AUW_heavy_build_g": 1476,
+   "dM_vs_A": -208,
+   "nose_ballast_g": 27.7,
+   "tail_ballast_g": 0.0,
+   "battery_aft_mm": 0,
+   "TW": 0.86,
+   "TW_heavy": 0.84,
+   "wing_loading_gdm2": 57.8,
+   "V_stall_GE_ms": 9.21,
+   "Iyy_ratio": 0.98,
+   "Ixx_ratio": 0.58,
+   "print_h": 65,
+   "laser_h": 0.6,
+   "hands_on_h": 36,
+   "cost_usd": "149-224"
+  },
+  {
+   "config": "D  printed hull, wood wing + tail",
+   "AUW_g": 1396,
+   "AUW_heavy_build_g": 1441,
+   "dM_vs_A": -250,
+   "nose_ballast_g": 0.0,
+   "tail_ballast_g": 49.2,
+   "battery_aft_mm": 25,
+   "TW": 0.88,
+   "TW_heavy": 0.86,
+   "wing_loading_gdm2": 56.1,
+   "V_stall_GE_ms": 9.08,
+   "Iyy_ratio": 0.8,
+   "Ixx_ratio": 0.51,
+   "print_h": 56,
+   "laser_h": 0.9,
+   "hands_on_h": 41,
+   "cost_usd": "159-239"
+  }
+ ],
+ "hands": {
+  "A": [
+   [
+    "print prep, cleanup, pins, glue, sanding",
+    12
+   ],
+   [
+    "systems install + linkages",
+    8
+   ]
+  ],
+  "B": [
+   [
+    "wing pair: ribs on the board, spar, bottom sheet, D-box, caps, LE, glass bottom, film, controls",
+    14
+   ],
+   [
+    "tailplane + elevators",
+    5
+   ],
+   [
+    "fin box + rudder",
+    3
+   ],
+   [
+    "hull: former/keel jig, Depron planking, sanding",
+    11
+   ],
+   [
+    "hull: glass + fill + sand, hatch frames, nose-module bond",
+    9
+   ],
+   [
+    "XPS floats: cut, shape, glass",
+    3
+   ],
+   [
+    "systems install in a new layout (battery over the wing)",
+    10
+   ]
+  ],
+  "C": [
+   [
+    "v6 hull + tail print prep, cleanup, glue",
+    10
+   ],
+   [
+    "wing pair (as B)",
+    14
+   ],
+   [
+    "XPS floats",
+    3
+   ],
+   [
+    "systems install + linkages",
+    8
+   ]
+  ],
+  "D": [
+   [
+    "v6 hull print prep, cleanup, glue",
+    9
+   ],
+   [
+    "wing pair (as B)",
+    14
+   ],
+   [
+    "tailplane + elevators + rudder",
+    6
+   ],
+   [
+    "XPS floats",
+    3
+   ],
+   [
+    "systems install + linkages",
+    8
+   ],
+   [
+    "tail lead + CG trim",
+    0.5
+   ]
+  ]
+ },
+ "cost": {
+  "A": [
+   [
+    "eSUN ePLA-LW 1 kg x 2 (v6 BOM)",
+    58,
+    74
+   ],
+   [
+    "PETG (on hand)",
+    2,
+    2
+   ]
+  ],
+  "B": [
+   [
+    "Depron 6 mm, 2 x 1 m2 sheets (n/a each, RCLeo) + oversize shipping",
+    40,
+    60
+   ],
+   [
+    "balsa 1/16 x 4 x 36 x 12 (n/a-5 each)",
+    36,
+    60
+   ],
+   [
+    "balsa 3/32 + 1/8 sheet x 4 (controls)",
+    16,
+    24
+   ],
+   [
+    "balsa/spruce sticks (LE, longerons, caps)",
+    10,
+    15
+   ],
+   [
+    "lite ply 3 mm 600x400 x 2 (n/a) + 1.5 mm birch ply",
+    15,
+    20
+   ],
+   [
+    "0.75 oz glass, 2 sq yd (n/a each, Radical RC)",
+    30,
+    35
+   ],
+   [
+    "Z-Poxy finishing resin 12 oz (n/a-30)",
+    25,
+    30
+   ],
+   [
+    "Oralight 2 m roll (~GBP 25) or UltraCote Lite",
+    20,
+    35
+   ],
+   [
+    "glues: aliphatic, foam-safe CA, UHU Por, 5-min epoxy",
+    20,
+    30
+   ],
+   [
+    "XPS offcut (floats, tailcone)",
+    0,
+    15
+   ],
+   [
+    "LW-PLA/PETG for the printed bits (~0.15 kg)",
+    5,
+    8
+   ],
+   [
+    "blades, sandpaper, pins, tape",
+    10,
+    15
+   ]
+  ],
+  "C": [
+   [
+    "eSUN ePLA-LW 1 kg x 1 (hull + tail ~0.6 kg)",
+    29,
+    37
+   ],
+   [
+    "balsa sheet x 9 + sticks",
+    35,
+    55
+   ],
+   [
+    "lite ply + 1.5 mm ply",
+    10,
+    15
+   ],
+   [
+    "0.75 oz glass 1 sq yd",
+    15,
+    17
+   ],
+   [
+    "Z-Poxy finishing resin 12 oz",
+    25,
+    30
+   ],
+   [
+    "Oralight 2 m roll",
+    20,
+    35
+   ],
+   [
+    "glues",
+    15,
+    20
+   ],
+   [
+    "XPS offcut",
+    0,
+    15
+   ]
+  ],
+  "D": [
+   [
+    "eSUN ePLA-LW 1 kg x 1",
+    29,
+    37
+   ],
+   [
+    "balsa sheet x 12 + sticks",
+    45,
+    70
+   ],
+   [
+    "lite ply + 1.5 mm ply",
+    10,
+    15
+   ],
+   [
+    "0.75 oz glass 1 sq yd",
+    15,
+    17
+   ],
+   [
+    "Z-Poxy finishing resin 12 oz",
+    25,
+    30
+   ],
+   [
+    "Oralight 2 m roll",
+    20,
+    35
+   ],
+   [
+    "glues",
+    15,
+    20
+   ],
+   [
+    "XPS offcut",
+    0,
+    15
+   ]
+  ]
+ },
+ "tools": "Not counted: a covering iron + sock (n/a-40) and a hot-wire bow (n/a-40) if not owned; the laser and printer are on hand."
+}

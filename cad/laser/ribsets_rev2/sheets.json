@@ -1,0 +1,242 @@
+[
+ {
+  "file": "balsa2p4_sheet01",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "W2-F",
+   "W2-F",
+   "W1-A",
+   "W1-A",
+   "W2-A",
+   "W2-A",
+   "W3-A",
+   "W3-A",
+   "W4-A"
+  ],
+  "hull_util": 0.74
+ },
+ {
+  "file": "balsa2p4_sheet02",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "W3-F",
+   "W3-F",
+   "W4-A",
+   "W4-A",
+   "W4-A",
+   "W5-A",
+   "W5-A",
+   "W6-A",
+   "W6-A",
+   "W7-A",
+   "W7-A"
+  ],
+  "hull_util": 0.7
+ },
+ {
+  "file": "balsa2p4_sheet03",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "W4-F",
+   "W4-F",
+   "W8-A",
+   "W8-A",
+   "W9-A",
+   "W9-A"
+  ],
+  "hull_util": 0.61
+ },
+ {
+  "file": "balsa2p4_sheet04",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "C0-a",
+   "W5-F"
+  ],
+  "hull_util": 0.56
+ },
+ {
+  "file": "balsa2p4_sheet05",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "C1-a",
+   "W5-F"
+  ],
+  "hull_util": 0.54
+ },
+ {
+  "file": "balsa2p4_sheet06",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "C1-a",
+   "W6-F"
+  ],
+  "hull_util": 0.52
+ },
+ {
+  "file": "balsa2p4_sheet07",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "C2-a",
+   "C2-a"
+  ],
+  "hull_util": 0.51
+ },
+ {
+  "file": "balsa2p4_sheet08",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "W6-F",
+   "W7-F"
+  ],
+  "hull_util": 0.47
+ },
+ {
+  "file": "balsa2p4_sheet09",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "W7-F",
+   "W8-F"
+  ],
+  "hull_util": 0.43
+ },
+ {
+  "file": "balsa2p4_sheet10",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "W8-F",
+   "C0-b",
+   "C1-b"
+  ],
+  "hull_util": 0.56
+ },
+ {
+  "file": "balsa2p4_sheet11",
+  "material": "balsa2.4",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "C1-b",
+   "C2-b",
+   "C2-b"
+  ],
+  "hull_util": 0.49
+ },
+ {
+  "file": "ply3_sheet01",
+  "material": "ply3",
+  "W": 300.0,
+  "H": 300.0,
+  "parts": [
+   "W1-F",
+   "W1-F",
+   "TRAY",
+   "C3-a",
+   "C3-a",
+   "FIN4-F",
+   "W9-F",
+   "C3-b",
+   "SRV0",
+   "SRV1",
+   "SRV2",
+   "SRV3",
+   "WBP0",
+   "WBP1",
+   "WBP2"
+  ],
+  "hull_util": 0.73
+ },
+ {
+  "file": "ply3_sheet02",
+  "material": "ply3",
+  "W": 300.0,
+  "H": 300.0,
+  "parts": [
+   "W9-F",
+   "C3-b",
+   "FIN0-F",
+   "H0",
+   "H0",
+   "H1-F",
+   "H1-F",
+   "WBP3"
+  ],
+  "hull_util": 0.31
+ },
+ {
+  "file": "balsa1p6_sheet01",
+  "material": "balsa1.6",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "FIN3-F",
+   "FIN2-F",
+   "FIN1-F",
+   "H3-F",
+   "H4-F",
+   "FIN4-A",
+   "H5-F",
+   "FIN3-A",
+   "H6-F",
+   "H6-F",
+   "H2-A",
+   "H2-A",
+   "H8-F",
+   "H5-A",
+   "H5-A",
+   "H6-A",
+   "H7-A",
+   "H7-A",
+   "H8-A",
+   "H8-A"
+  ],
+  "hull_util": 0.74
+ },
+ {
+  "file": "balsa1p6_sheet02",
+  "material": "balsa1.6",
+  "W": 300.0,
+  "H": 101.6,
+  "parts": [
+   "H2-F",
+   "H2-F",
+   "H3-F",
+   "H4-F",
+   "H5-F",
+   "FIN2-A",
+   "FIN1-A",
+   "FIN0-A",
+   "H1-A",
+   "H1-A",
+   "H7-F",
+   "H7-F",
+   "H3-A",
+   "H3-A",
+   "H8-F",
+   "H4-A",
+   "H4-A",
+   "H6-A"
+  ],
+  "hull_util": 0.43
+ }
+]

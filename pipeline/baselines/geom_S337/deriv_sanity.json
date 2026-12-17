@@ -1,0 +1,137 @@
+{
+ "stage": "deriv_sanity",
+ "status": "ok",
+ "metrics": {
+  "sanity_fails": 0,
+  "sanity_checks": 15,
+  "cl_da_strip_from_cad": 0.1659,
+  "cl_da_model_over_strip": 0.808,
+  "tail_volume_VH": 1.0478,
+  "fin_volume_VV": 0.0488,
+  "flap_area_ratio_to_wing": 0.0575,
+  "aileron_area_ratio_to_wing": 0.0557
+ },
+ "notes": [],
+ "rows": [
+  {
+   "name": "CLa(85mm)",
+   "value": 5.577000835623244,
+   "lo": 3.0,
+   "hi": 8.0,
+   "ok": true,
+   "why": "lift slope per rad, GE raises it above free-air ~4.5"
+  },
+  {
+   "name": "Cma(85mm)",
+   "value": -2.5337732481460327,
+   "lo": -6.0,
+   "hi": -0.1,
+   "ok": true,
+   "why": "must be negative (statically stable)"
+  },
+  {
+   "name": "CL_de",
+   "value": 0.766720142509724,
+   "lo": 0.2,
+   "hi": 1.2,
+   "ok": true,
+   "why": "elevator lift per rad"
+  },
+  {
+   "name": "Cm_de",
+   "value": -2.209611729757809,
+   "lo": -4.0,
+   "hi": -0.5,
+   "ok": true,
+   "why": "TE-down elevator pitches nose down"
+  },
+  {
+   "name": "Cm_q",
+   "value": -22.337640595259142,
+   "lo": -60.0,
+   "hi": -5.0,
+   "ok": true,
+   "why": "pitch damping"
+  },
+  {
+   "name": "Cl_p",
+   "value": -0.45465739104546443,
+   "lo": -1.0,
+   "hi": -0.1,
+   "ok": true,
+   "why": "roll damping"
+  },
+  {
+   "name": "Cn_r",
+   "value": -0.05853820833345649,
+   "lo": -0.5,
+   "hi": -0.02,
+   "ok": true,
+   "why": "yaw damping"
+  },
+  {
+   "name": "Cl_b",
+   "value": -0.08660158990892557,
+   "lo": -0.3,
+   "hi": -0.005,
+   "ok": true,
+   "why": "dihedral effect negative"
+  },
+  {
+   "name": "CY_b",
+   "value": -0.26815117384709514,
+   "lo": -2.0,
+   "hi": -0.1,
+   "ok": true,
+   "why": "side force negative"
+  },
+  {
+   "name": "Cl_da",
+   "value": 0.1340451343290923,
+   "lo": 0.05,
+   "hi": 0.6,
+   "ok": true,
+   "why": "roll power"
+  },
+  {
+   "name": "Cn_dr",
+   "value": 0.046230362611369376,
+   "lo": 0.01,
+   "hi": 0.2,
+   "ok": true,
+   "why": "rudder yaw (dr + = yaw right)"
+  },
+  {
+   "name": "CLa_free / lifting-line(AR)",
+   "value": 1.1362314735067311,
+   "lo": 0.7,
+   "hi": 1.4,
+   "ok": true,
+   "why": "CFD free-air slope vs Helmbold LL 4.02/rad from CAD AR 4.34"
+  },
+  {
+   "name": "|Cm_de / CL_de| x MAC / tail arm",
+   "value": 1.0877837948181197,
+   "lo": 0.7,
+   "hi": 1.4,
+   "ok": true,
+   "why": "tail arm 644 mm from CAD x_ac_tail - x_cg"
+  },
+  {
+   "name": "tail volume V_H",
+   "value": 1.047750695852627,
+   "lo": 0.6,
+   "hi": 1.8,
+   "ok": true,
+   "why": "T-tail volume coefficient from CAD areas"
+  },
+  {
+   "name": "fin volume V_V",
+   "value": 0.04875206226077679,
+   "lo": 0.02,
+   "hi": 0.12,
+   "ok": true,
+   "why": "fin volume from CAD"
+  }
+ ]
+}

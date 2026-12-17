@@ -1,0 +1,72 @@
+# Adaptive cruise height (SV1): manager, reference shaping, speed-height mixing and estimator filters.
+# Generated from the SV1 controller configuration on 2026-12-16; units SI (m, s, m/s, rad unless the key says deg).
+# Values are identical to the ones baked into lua/snoopy_gea_sv1.lua (CONFIG).
+
+[ge_adaptive]
+HRM_ACC_DN = 0.02   # m/s^2 entry: reaches RATE_DN 0.02 m/s in 1 s; a 25 mm descent takes 2.25 s (ramp: 1.25 s); peak command accel 0.02 m/s^2 = 0.2 % g
+HRM_ACC_UP = 1.0   # m/s^2 normal climb-back: 25 mm in 0.32 s (triangular, peak 0.16 m/s < RATE_UP 0.30); urgent exits keep the ramp
+HRM_APPROACH_DIST = 30.0   # m before the homing-leg power cut the planner clears FD.low_ok (landing calibrated from 110 mm)
+HRM_A_ENTER = 0.015   # m wave-crest estimate allowed for entry / exit (hysteresis)
+HRM_A_EXIT = 0.02
+HRM_DH_MIN = 0.005   # m go low only if the floor is at least this far below nominal
+HRM_D_FLOAT = 0.03   # m float keel below the wing reference: 27.9 mm (V1 trim, CAD points) + 2 mm gust-pitch allowance
+HRM_ENABLE = 1.0
+HRM_E_SENS = 0.01   # m 3 x RSS(T7 est_h_rms 1.44, T7 hold_rms 2.84 mm) = 9.5 -> 10 mm
+HRM_G_ENTER = 0.6   # m/s G_KPK x gust RMS allowed for entry / exit
+HRM_G_EXIT = 0.9
+HRM_G_KPK = 3.0   # peak factor on the ISM gust RMS
+HRM_G_MIN = 0.5   # m/s minimum admissible unwarned gust while low (1/3 of the 1.5 m/s design gust; full design gust verified no-strike at 85 mm)
+HRM_H_LOW = 0.085   # m low-cruise height (target floor; never commanded lower)
+HRM_H_NOM = 0.11   # m nominal cruise ([cruise] h_m); the manager only acts while the FD commands it (+/- HRM_H_NOM_TOL)
+HRM_H_NOM_TOL = 0.002
+HRM_M_CLR = 0.025   # m float clearance kept under g_adm = T5.lgust/T5.vgust gate
+HRM_PHI_ENTER = 3.0   # deg bank
+HRM_PHI_EXIT = 6.0
+HRM_RATE_DN = 0.02   # m/s descent of the reference decrement
+HRM_RATE_UP = 0.3   # m/s climb back (HT reference model then limits at UPMAX 0.35)
+HRM_REJ_ENTER = 1.0   # 1/s ToF reject rate (RM innovation gate) allowed for entry; above REJ_EXIT = sensor fault
+HRM_REJ_EXIT = 2.5
+HRM_SHAPE = 1.0   # [2026-12-16 smoothing] 2nd-order acceleration-limited S-curve on the decrement (0 = legacy ramp)
+HRM_S_G = 0.029   # m closed-loop heave per m/s longitudinal gust (V1 worst, 85-110 mm, gea_study_A)
+HRM_T_ENTER = 3.0   # s all conditions held before stepping down
+HRM_T_REENTRY = 8.0   # s after an exit
+HRM_T_REENTRY_FAULT = 20.0   # s after a sensor fault
+HRM_V_HI = 15.5
+HRM_V_HYS = 0.3
+HRM_V_LO = 13.0   # m/s airspeed band (cruise 14; widened by V_HYS once low)
+
+[speed_height_mix]
+SHM_K_DC = 1.0   # commanded-speed elevator schedule = exact plant trim at constant height (K_VSDE 2.5 over-trimmed slow speed changes: +29..49 mm excursion)
+SHM_K_TDE = 0.0
+SHM_SPLIT = 1.0   # command/deviation split of the airspeed->elevator schedule: commanded part x SHM_K_DC, deviation from the command x K_VSDE (gust response unchanged)
+SHM_TAU_ESC = 0.08   # s ESC/motor lag model for the thrust estimate (= plant throttle lag)
+SHM_VCMD_RATE = 0.5   # m/s^2 airspeed-command slew limit (speed changes ramp instead of stepping the throttle); 0 = legacy step
+
+[sensors]
+est_gust_env_tatk_s = 0.05   # gust RMS envelope attack (s)
+est_gust_env_tdcy_s = 5.0   # gust RMS envelope decay (s)
+est_gust_hp_s = 2.0   # turbulence estimator: high-pass of v_fast (s)
+est_gust_tvar_s = 0.5   # [2026-12-16 smoothing] unbiased variance EWMA of the high-passed v_fast (s)
+est_gust_vfast_sigma_mps = 0.091
+est_omega = 2.2   # was 2.5 (shared): lower ToF-glint-to-height-estimate bandwidth -> T7 glint estimate error 15.7 -> ~14.2 mm
+est_tlat_s = 0.03   # ToF latency compensation
+est_tof_med_n = 3.0   # [2026-12-16 smoothing] ToF spray/outlier filter: median of the last 3 accepted ToF innovations (1 = off). 50 Hz ToF: rejects single-sample spray/glints inside the RM gate; adds no ramp lag (innovation is referenced to its own inertial prediction); at most one-sample (20 ms) delay on the innovation path, which the observer weights only below est_omega (2.5 rad/s): see analysis/ge_adaptive_height_2026-12-16/FILTERS.md for the phase lag at the height-loop crossover
+est_tof_rej_tau_s = 2.0   # ToF reject-rate filter
+est_tof_spike_m = 0.02   # an accepted ToF sample the median moves by > 20 mm (= 5 sigma of the 4 mm ToF noise; 2.7x the 7.4 mm per-sample change of a 25 mm / 6 m wave at 14 m/s) counts as suspect in the reject rate, so a ToF bias step still trips the fail-safe as fast as before
+est_vatau_s = 0.25   # pitot airspeed filter (throttle, gain scaling)
+est_vfast_tau_s = 0.04   # fast pitot filter for PFCS gust alleviation
+est_wave_env_tatk_s = 0.05   # crest envelope attack (s): ~one FACS frame, so the envelope adds no exit delay
+est_wave_env_tdcy_s = 4.0   # crest envelope decay (s): holds through wave groups (~9 encounter periods) -> no entry/exit chatter; re-entry is held 8 s anyway (HRM_T_REENTRY)
+est_wave_kpk = 2.0   # crest = 2 sigma: the significant-wave amplitude of a random sea (Hs/2 = 2 sigma) - kept for safety; a pure sine reads sqrt(2) = 1.41x high by design
+est_wave_tof_sigma_m = 0.003
+est_wave_tvar_s = 0.35   # [2026-12-16 smoothing] sea-state estimator: UNBIASED (symmetric) variance EWMA of the filtered innovation. 0.35 s ~ one encounter period of the 6 m wave at 14 m/s (0.43 s); chosen so the 25 mm wave-onset exit is no slower than the old estimator (0.50 s gave 0.58 s vs 0.52 s); the envelope below removes the extra ripple
+
+[trim]   # elevator trim schedule vs height (deg) at V_REF and at V_REF + DV_TAB, used by the speed-height mixing feed-forward
+V_REF = 14
+h_m = [0.01, 0.02, 0.029999999999999999, 0.044999999999999998, 0.059999999999999998, 0.085000000000000006, 0.10000000000000001, 0.13, 0.16400000000000001, 0.25]
+de0_deg = [5.6589104595907092, 4.9845656126800071, 4.5036101975653153, 3.9370292740250115, 3.163114900498063, 2.5538617291359214, 2.3717970038354492, 2.1023320627034563, 1.9881907935955601, 1.8909865875203185]
+de1_deg = [6.6645340789540244, 6.1849126579353007, 5.84427287074337, 5.4442705152032751, 4.9741519755884713, 4.5899499941051811, 4.3813683927979632, 4.0696050651958409, 3.9565921578871746, 3.8309574973593277]
+K_VSDE = 2.5
+DV_TAB = 2
+TS_TOF = 0.02
+TS_PIT = 0.01

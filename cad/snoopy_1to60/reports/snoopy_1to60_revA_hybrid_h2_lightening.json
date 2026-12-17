@@ -1,0 +1,136 @@
+{
+ "rows": [
+  {
+   "id": "A1",
+   "item": "3S 1500 mAh (143.5 g) -> 3S 1000 mAh (98 g listing)",
+   "delta_g": -45.5,
+   "status": "APPLIED",
+   "basis": "vendor listing weights; weigh the real pack"
+  },
+  {
+   "id": "A2",
+   "item": "no paint: sealer/paint 2.5 % of printed mass + 8 g sealant -> 4 g joint/ledge/servo-exit sealant",
+   "delta_g": -11.67,
+   "status": "APPLIED",
+   "basis": "15.7 g -> 4.0 g"
+  },
+  {
+   "id": "A3",
+   "item": "battery lead 0.20 m + XT90 pair (12 g) -> 0.14 m socket lead + XT90 pair (8 g)",
+   "delta_g": -6.84,
+   "status": "APPLIED",
+   "basis": "24.8 g -> 18.0 g (connector at the fwd end of the cradle, closer to the PAB)"
+  },
+  {
+   "id": "A4",
+   "item": "quick-swap carrier: old rail sled (PETG) -> fixed cradle + drop-in shoe + straps",
+   "delta_g": 17.04,
+   "status": "APPLIED (cost)",
+   "basis": "8.9 g -> cradle+shoe 24.9 g + straps 1.0 g"
+  },
+  {
+   "id": "A5",
+   "item": "two lids (battery H3 + servo H4, 2 cams) instead of one long H3 lid",
+   "delta_g": 2.4299999999999997,
+   "status": "APPLIED (cost)",
+   "basis": "lid 4.8 g -> lids 4.2 g + cams 3.0 g"
+  },
+  {
+   "id": "A6",
+   "item": "extra gasket length (3rd hatch)",
+   "delta_g": 0.5,
+   "status": "APPLIED (cost)",
+   "basis": "tape"
+  },
+  {
+   "id": "A7",
+   "item": "hull/hatch geometry changes (split hatch H3|H4, bridge rib, no M2 pad change, cradle keys)",
+   "delta_g": 0.8442411956963625,
+   "status": "APPLIED (cost)",
+   "basis": "residual of the CAD roll-up difference"
+  },
+  {
+   "id": "O1",
+   "item": "hull walls 1.0 -> 0.8 mm above z = 40 mm (keel/bottom and joints stay 1.0)",
+   "delta_g": -14.822375603964177,
+   "status": "OPTION (best candidate)",
+   "basis": "upper bound (area includes some internal feature faces): 598 cm2 skin x 0.2 mm x 0.62 g/cm3; 0.8 mm = 2 x 0.4 mm lines (print test needed; slam/splash dents)"
+  },
+  {
+   "id": "O2",
+   "item": "fin fairing walls 1.0 -> 0.8 mm",
+   "delta_g": -5.0844316089324755,
+   "status": "OPTION",
+   "basis": "410 cm2"
+  },
+  {
+   "id": "O3",
+   "item": "hatch lids 1.0 -> 0.8 mm",
+   "delta_g": -1.34452939503931,
+   "status": "OPTION",
+   "basis": "lids 6.7 g; thinner lids flex under the gasket/cam load"
+  },
+  {
+   "id": "O4",
+   "item": "ESC/PAB/aft sleds PETG -> LW-PLA (rails creep/crack; not the battery cradle)",
+   "delta_g": -12.416155437658125,
+   "status": "OPTION (not recommended)",
+   "basis": "24.3 g of PETG sleds"
+  },
+  {
+   "id": "O5",
+   "item": "hull features (collars, spigots, rails, bosses, channels) printed at foamed density instead of solid PLA",
+   "delta_g": -62.57821948489491,
+   "status": "OPTION (not recommended)",
+   "basis": "100.9 cm3 of features; weakens every joint, dovetail and M2 insert boss"
+  },
+  {
+   "id": "O5b",
+   "item": "trim 20 % of the solid-PLA joint features (shorter spigots, pocketed rail roots, thinner collars) - CAD rework + joint tests",
+   "delta_g": -25.03128779395796,
+   "status": "OPTION",
+   "basis": "about 20 % of the feature mass; needs a redesign pass, not a print setting"
+  },
+  {
+   "id": "O6",
+   "item": "lightening cut-outs in the 4 module bulkheads (55 % open)",
+   "delta_g": -6.131976531038446,
+   "status": "OPTION (not recommended)",
+   "basis": "bulkhead area 180 cm2 x 1.0 mm = 11.1 g; opening them joins the compartments (flooding/splash isolation, hull stiffness at the joints)"
+  },
+  {
+   "id": "O7",
+   "item": "1.5 mm laser-ply bulkheads (replacing the printed 1.0 mm bulkheads)",
+   "delta_g": 5.03505404308142,
+   "status": "OPTION (adds mass)",
+   "basis": "ply 0.6 g/cm3 x 1.5 mm vs LW-PLA 0.62 g/cm3 x 1.0 mm; stiffer, but heavier; needs the cut-outs below to break even"
+  },
+  {
+   "id": "O8",
+   "item": "1.5 mm ply bulkheads + 55 % cut-outs + 0.8 mm shell above z 40",
+   "delta_g": -18.688577815615986,
+   "status": "OPTION (not recommended)",
+   "basis": "combined; ply with 55 % cut-outs, thinner shell"
+  },
+  {
+   "id": "O9",
+   "item": "EPP 30 g/L -> 20 g/L for the wing/float/tail surfaces (not a print item)",
+   "delta_g": -13.409999999999998,
+   "status": "OPTION",
+   "basis": "40 g of EPP now; 20 g/L is softer (dents, flutter risk on thin tail)"
+  },
+  {
+   "id": "O10",
+   "item": "true hot-swap backup cell",
+   "delta_g": 0.0,
+   "status": "DROPPED",
+   "basis": "owner swaps powered-off between flights; one README line only"
+  }
+ ],
+ "total_h1_crawl_g": 904.6760915112484,
+ "total_h2_crawl_g": 861.4803327069448,
+ "applied_net_g": -43.19575880430364,
+ "applied_savings_g": -64.01,
+ "option_total_not_recommended_g": -99.81492926920747,
+ "option_recommended_g": -59.69262440189392
+}

@@ -1,0 +1,48 @@
+{
+  "compiled": true,
+  "solved": true,
+  "machine": "build host A (Dyad seat; build host B has no Dyad CLI / JuliaHub Dyad Julia)",
+  "dyad_cli": "~3/.cursor/extensions/juliacomputing.dyad-studio-3.6.0-universal/out/dyad-cli.js",
+  "dyad_studio_version": "3.6.0",
+  "library": "SnoopySystems (~/c5_trade/wt copy + dyad/snoopy_t8_power.dyad)",
+  "compile_s": 3,
+  "solve_wall_s": 13,
+  "generated_files": 323,
+  "t8_components": [
+    "SnoopyBatteryCNHL1300T8",
+    "SnoopyBatteryCNHL3300x4ST8",
+    "SnoopyEscT8",
+    "SnoopyT8Bench3S",
+    "SnoopyT8Bench3SRun",
+    "SnoopyT8Bench4S",
+    "SnoopyTailDriveT8"
+  ],
+  "compile_errors": [],
+  "solve": {
+    "benches": {
+      "3S": {
+        "build_s": 5.785099983215332,
+        "model": "SnoopySystems.SnoopyT8Bench3S",
+        "n_equations": 7,
+        "n_unknowns": 7,
+        "points": 7,
+        "solve_s": 3.2012369632720947,
+        "success": 7
+      },
+      "4S": {
+        "build_s": 1.4534339904785156,
+        "model": "SnoopySystems.SnoopyT8Bench4S",
+        "n_equations": 7,
+        "n_unknowns": 7,
+        "points": 3,
+        "solve_s": 0.040390968322753906,
+        "success": 3
+      }
+    },
+    "host": "build host As-Mac-mini.local",
+    "julia": "1.13.4",
+    "load_s": 0.02255392074584961
+  },
+  "dyad_source_sha256": "fce6d4aa45599df083b45755d4cbb56fcbcbb69fd3955f9b539c109a5e789bc2",
+  "checked_local": "2026-12-12 16:46:15 America/New_York"
+}

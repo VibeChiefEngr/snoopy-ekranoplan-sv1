@@ -1,0 +1,82 @@
+{
+ "skid3_rud": {
+  "label": "rudder only",
+  "track_change_12s_deg": 74.5,
+  "heading_change_12s_deg": 73.5,
+  "t_to_45deg_track_s": 5.82,
+  "mean_radius_m": 96.0,
+  "max_beta_deg": 16.4,
+  "max_bank_deg": 5.3,
+  "min_clr_mm": -0.1
+ },
+ "skid3_rud_edf": {
+  "label": "rudder + differential EDF",
+  "track_change_12s_deg": 69.7,
+  "heading_change_12s_deg": 64.8,
+  "t_to_45deg_track_s": 5.0,
+  "mean_radius_m": 81.0,
+  "max_beta_deg": 16.5,
+  "max_bank_deg": 6.5,
+  "min_clr_mm": -1.5
+ },
+ "skid3_rudfail": {
+  "label": "rudder stuck, no EDF",
+  "track_change_12s_deg": 2.6,
+  "heading_change_12s_deg": 2.6,
+  "t_to_45deg_track_s": null,
+  "mean_radius_m": 3472.0,
+  "max_beta_deg": 0.1,
+  "max_bank_deg": 0.6,
+  "min_clr_mm": 28.1
+ },
+ "skid3_rudfail_edf": {
+  "label": "rudder stuck, EDF only",
+  "track_change_12s_deg": 6.5,
+  "heading_change_12s_deg": 7.1,
+  "t_to_45deg_track_s": null,
+  "mean_radius_m": 1442.0,
+  "max_beta_deg": 0.7,
+  "max_bank_deg": 0.9,
+  "min_clr_mm": -0.2
+ },
+ "it4_b45": {
+  "label": "it4 props only",
+  "t_to_045m_s": 3.12,
+  "V_at_045m": 14.93,
+  "Vmax_before": 14.94,
+  "V_min_after_045m": 14.08,
+  "speed_loss_ms": 0.86
+ },
+ "it4_edf": {
+  "label": "it4 props + EDF burst",
+  "t_to_045m_s": 1.48,
+  "V_at_045m": 15.3,
+  "Vmax_before": 15.34,
+  "V_min_after_045m": 13.81,
+  "speed_loss_ms": 1.53
+ },
+ "it7_b45": {
+  "label": "it7 props only",
+  "t_to_045m_s": 3.44,
+  "V_at_045m": 14.88,
+  "Vmax_before": 14.89,
+  "V_min_after_045m": 14.12,
+  "speed_loss_ms": 0.76
+ },
+ "it7_edf": {
+  "label": "it7 props + EDF burst",
+  "t_to_045m_s": 1.42,
+  "V_at_045m": 15.16,
+  "Vmax_before": 15.19,
+  "V_min_after_045m": 13.83,
+  "speed_loss_ms": 1.36
+ },
+ "it4_zoom": {
+  "label": "zoom climb (bird-style)",
+  "t_to_045m_s": 3.54,
+  "V_at_045m": 14.97,
+  "Vmax_before": 15.5,
+  "V_min_after_045m": 14.31,
+  "speed_loss_ms": 1.19
+ }
+}

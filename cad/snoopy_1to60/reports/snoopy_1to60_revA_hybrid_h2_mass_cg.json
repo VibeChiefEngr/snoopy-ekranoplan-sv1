@@ -1,0 +1,131 @@
+{
+ "MAC_mm": 163.5812348270261,
+ "X_MAC_LE_mm": 336.68168180409907,
+ "target_mac": 0.48,
+ "rho_epp_g_per_L": 30.0,
+ "film_g_m2": {
+  "top": 42.0,
+  "bottom": 75.0
+ },
+ "film_area_dm2": 27.09103671429074,
+ "film_mass_g": 17.116116996088888,
+ "battery": {
+  "crawl": {
+   "x_centre_ideal": 424.6733771860266,
+   "cradle_detent_index": 9,
+   "x_centre_detent": 412.2,
+   "pack_offset_from_cradle_x0": 62.0,
+   "x_per_detent_shift_cg_mm": 0.568788376700744,
+   "in_range": false
+  },
+  "run": {
+   "x_centre_ideal": 410.3190425941885,
+   "cradle_detent_index": 9,
+   "x_centre_detent": 412.2,
+   "pack_offset_from_cradle_x0": 62.0,
+   "x_per_detent_shift_cg_mm": 0.5362925986907101,
+   "in_range": true
+  }
+ },
+ "configs": {
+  "crawl": {
+   "mass_g": 861.4803327069448,
+   "cg_mm": [
+    413.7817321287484,
+    -0.1406482141211039,
+    65.5474271012089
+   ],
+   "cg_mac": 0.4713257630447427,
+   "Ixx_kgm2": 0.0037777714298557422,
+   "Iyy_kgm2": 0.028782761845371107
+  },
+  "run": {
+   "mass_g": 913.6803327069447,
+   "cg_mm": [
+    415.40242322810946,
+    -0.36595476374660146,
+    65.96094624110056
+   ],
+   "cg_mac": 0.4812333242700557,
+   "Ixx_kgm2": 0.003795825365661082,
+   "Iyy_kgm2": 0.030238896125644534
+  },
+  "run_no_retrim": {
+   "mass_g": 913.6803327069447,
+   "cg_mm": [
+    415.40242322810946,
+    -0.36595476374660146,
+    65.96094624110056
+   ],
+   "cg_mac": 0.4812333242700557
+  }
+ },
+ "groups": {
+  "printed airframe": {
+   "crawl": 310.16673779028577,
+   "run": 310.16673779028577
+  },
+  "EPP foam surfaces": {
+   "crawl": 40.21039767498536,
+   "run": 40.21039767498536
+  },
+  "covering film": {
+   "crawl": 17.116116996088888,
+   "run": 17.116116996088888
+  },
+  "sleds (PETG)": {
+   "crawl": 49.1671802455847,
+   "run": 49.1671802455847
+  },
+  "finish": {
+   "crawl": 14.5,
+   "run": 14.5
+  },
+  "propulsion": {
+   "crawl": 113.0,
+   "run": 113.0
+  },
+  "power/avionics": {
+   "crawl": 63.5,
+   "run": 63.5
+  },
+  "battery": {
+   "crawl": 107.0,
+   "run": 107.0
+  },
+  "camera": {
+   "crawl": 16.8,
+   "run": 16.8
+  },
+  "servos": {
+   "crawl": 39.6,
+   "run": 39.6
+  },
+  "wiring": {
+   "crawl": 50.949999999999996,
+   "run": 50.949999999999996
+  },
+  "structure hw": {
+   "crawl": 20.431500000000003,
+   "run": 20.431500000000003
+  },
+  "linkage hw": {
+   "crawl": 19.0384,
+   "run": 19.0384
+  },
+  "walk/run hardware": {
+   "run": 52.2
+  }
+ },
+ "grade_split_crawl": {
+  "CAD": 399.5443157108558,
+  "A": 324.836016996089,
+  "B": 123.30000000000001,
+  "V": 13.799999999999999
+ },
+ "cg_shift_per_detent_mm": 0.568788376700744,
+ "target_band_g": [
+  720,
+  800
+ ]
+}

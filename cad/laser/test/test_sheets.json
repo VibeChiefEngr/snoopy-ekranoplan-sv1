@@ -1,0 +1,39 @@
+{
+ "sheets": [
+  {
+   "file": "T1_fit_test_1p6mm_balsa",
+   "W": 189,
+   "H": 52
+  },
+  {
+   "file": "T2_tip_rib_and_fit_test_2p4mm_balsa",
+   "W": 236,
+   "H": 80
+  },
+  {
+   "file": "T3_root_rib_2piece_2p4mm_balsa",
+   "W": 300,
+   "H": 101.6
+  },
+  {
+   "file": "T4_root_rib_1piece_2p4mm_balsa_OVER300",
+   "W": 374,
+   "H": 63
+  }
+ ],
+ "root": {
+  "chord": 390.70065736732414,
+  "x_end": 374.8150386382272,
+  "spar_depth": 51.516041934061604,
+  "tube_clear": 14.4080209670308,
+  "holes": 10
+ },
+ "tip": {
+  "chord": 253.9554272887607,
+  "x_end": 237.39020989745634,
+  "spar_depth": 32.37414370061596,
+  "holes": 6
+ },
+ "root_cut_length": 365.3150386382272,
+ "root_height": 54.691817430279336
+}

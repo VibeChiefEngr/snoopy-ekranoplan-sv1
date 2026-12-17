@@ -1,0 +1,53 @@
+CONTRA PAIR (Himax CR2816-1100, APC 8x6E + 8x6EP, APC data at 12000 rpm): static at 11.1 V (3S): 1750 gf total (front 952 + rear 798), 34.3 A total (16.2 + 18.1), 10621 rpm  [Himax says 6-16 A per rotor efficient, 20 A max 15 s]
+CONTRA PAIR full throttle on 4S (15.2 V bus, 15 m/s): 14.28 N (front 7.97 + rear 6.31), 38.1 A (20.0 + 18.1 A per rotor, cap 20 A), 11307 rpm, 450 W electrical
+SERVOS at 7.2 V BEC: Savox SV-1250MGP Ts=7.51 kgf.cm, 0.097 s/60deg (618 deg/s), stall 1.94 A, line eff 0.57 | KST X10 Mini V8 Ts=6.61 kgf.cm, 0.123 s/60deg (488 deg/s), stall 1.35 A (EST.)
+COUPLING: twin Thrust.Tmax set from the motor/prop/battery model: 14.28 N at 15 m/s, 15.2 V (flight-model default was 12 N)
+SEG A cruise+waves+1 m/s gust         : V 15.0..15.1 m/s, thrust 2.45..2.83 N (mean 2.80), h_TE 4.8..123.9 mm, elevator -8.0..-3.0 deg, max |rate| 32 deg/s
+SEG B turn drag x1.35 + 0.7 m/s gust  : V 14.9..15.1 m/s, thrust 2.83..3.63 N (mean 3.52), h_TE 13.1..107.7 mm, elevator -7.7..-4.0 deg, max |rate| 23 deg/s
+SEG C fast 18 m/s, 40 mm              : V 15.0..18.6 m/s, thrust 2.83..12.52 N (mean 3.58), h_TE 16.9..165.5 mm, elevator -9.3..+0.5 deg, max |rate| 33 deg/s
+MISSION: 630 s (10.5 min), 63000 samples; phases: arm 10 s, EDF-assist takeoff 15 s, cruise 5x60 s, figure-8 3x40 s, low&fast 40 s, cruise 2x60 s, landing 20 s, idle 5 s
+POWER BUDGET by phase (battery-side average W | energy Wh | peak battery A | min Vbus):
+   arm                       15 s: tail    0.0  EDFs     0.0  servos 0.54  avionics 4.96  =     5.5 W |  0.02 Wh |   0.4 A ( 0.1C) | 15.43 V
+   EDF-assist takeoff               15 s: tail  479.4  EDFs   875.8  servos 1.11  avionics 4.96  =  1359.4 W |  5.66 Wh | 111.8 A (33.9C) | 13.40 V
+   cruise (waves+gust)      420 s: tail   73.7  EDFs     0.0  servos 0.60  avionics 4.96  =    79.3 W |  9.25 Wh |   5.2 A ( 1.6C) | 15.32 V
+   figure-8 turns           120 s: tail   92.4  EDFs     0.0  servos 0.68  avionics 4.96  =    98.0 W |  3.27 Wh |   6.5 A ( 2.0C) | 15.47 V
+   low & fast 18 m/s         40 s: tail  111.5  EDFs     0.0  servos 0.60  avionics 4.96  =   117.1 W |  1.30 Wh |  28.0 A ( 8.5C) | 14.99 V
+   landing                   20 s: tail    0.0  EDFs    49.5  servos 0.62  avionics 4.96  =    55.1 W |  0.31 Wh |   6.1 A ( 1.9C) | 15.29 V
+MISSION ENERGY 19.81 Wh of 48.8 Wh nominal; SOC 100% -> 60%; min Vbus 13.40 V (3.35 V/cell) at peak 112 A
+THRUST HEADROOM (tail, at sagged Vbus): min Tavail/Tdemand = 1.1 (demand max 12.52 N, available >= 13.13 N); motor terminal V max 11.4 V of 15.0 V bus
+TAKEOFF: static thrust at start 35.6 N (2 EDF 16.6 + tail 19.1) at Vbus 14.34 V -> T/W 1.15 (nominal 14.8 V would give 36.7 N); hump drag estimate W/5 = 6.2 N
+ENDURANCE (takeoff + cruise with waves/gusts, 79.3 W avg): 25.8 min of cruise to 20% SOC; loaded bus reaches 3.5 V/cell after 31.2 min
+   TIER base                               avionics   5.0 W, cruise  79.3 W battery-side, 25.8 min cruise to 20% SOC (3300 mAh)
+   TIER crawl: +tail cam + airspeed        avionics   9.1 W, cruise  83.4 W battery-side, 24.4 min cruise to 20% SOC (3300 mAh)
+   TIER walk: +bow cam + Pi 5 + Pi cam     avionics  20.9 W, cruise  95.2 W battery-side, 21.3 min cruise to 20% SOC (3300 mAh)
+   TIER run: +OAK-D Lite + O4 FPV + DLVR   avionics  33.2 W, cruise 107.5 W battery-side, 18.8 min cruise to 20% SOC (3300 mAh)
+   battery trade: 4S 2200 mAh 40C (~250 g, est.)        32.6 Wh, ~17.2 min cruise to 20% SOC (scaled from the 3300 sim), takeoff burst 112 A = 51C, mass -119 g vs chosen
+   battery trade: CNHL 4S 3300 mAh 40C (369 g)          48.8 Wh, ~25.8 min cruise to 20% SOC (scaled from the 3300 sim), takeoff burst 112 A = 34C, mass   +0 g vs chosen
+   battery trade: CNHL 4S 5000 mAh 40C (~540 g, est.)   74.0 Wh, ~39.0 min cruise to 20% SOC (scaled from the 3300 sim), takeoff burst 112 A = 22C, mass +171 g vs chosen
+SERVO DEMAND (mission max |hinge torque|; design = 2x safety factor; max-deflection case at V = 20 m/s, |alpha| = 8 deg):
+   elevator (each half)   Savox SV-1250MGP  mission   1.7 N.cm | max-defl   8.8 N.cm | design 1.80 kgf.cm vs 7.51 avail -> margin  4.2x | max rate    33 deg/s vs  544 avail at load
+   rudder                 KST X10 Mini V8   mission   3.9 N.cm | max-defl  16.8 N.cm | design 3.42 kgf.cm vs 6.61 avail -> margin  1.9x | max rate    21 deg/s vs  362 avail at load
+   flap (each)            KST X10 Mini V8   mission   2.1 N.cm | max-defl   3.7 N.cm | design 0.75 kgf.cm vs 6.61 avail -> margin  8.8x | max rate    22 deg/s vs  461 avail at load
+   aileron (each)         KST X10 Mini V8   mission   0.9 N.cm | max-defl   4.3 N.cm | design 0.88 kgf.cm vs 6.61 avail -> margin  7.5x | max rate    13 deg/s vs  456 avail at load
+   bow outlet (each)      KST X10 Mini V8   mission   9.5 N.cm | max-defl  10.6 N.cm | design 2.16 kgf.cm vs 6.61 avail -> margin  3.1x | max rate    22 deg/s vs  409 avail at load
+BEC (7.2 V, 9 servos): mission peak 0.16 A, RMS 0.08 A, mean 0.08 A; all-servo stall worst case 13.4 A (UBEC 12 A cont / 24 A burst)
+ELEVATOR duty in cruise seg A: RMS rate 3.1 deg/s, max 32 deg/s, moving >10 deg/s 0.8 % of time, RMS hinge torque 0.58 N.cm
+SERVO BANDWIDTH: closed-loop least-damped mode vs elevator servo time constant (model default 0.04 s):
+   tau 0.02 s (-3 dB 8.0 Hz): min zeta 0.287 at 1.06 Hz; max Re 0.000
+   tau 0.04 s (-3 dB 4.0 Hz): min zeta 0.278 at 1.06 Hz; max Re 0.000
+   tau 0.06 s (-3 dB 2.7 Hz): min zeta 0.270 at 1.06 Hz; max Re 0.000
+   tau 0.08 s (-3 dB 2.0 Hz): min zeta 0.262 at 1.06 Hz; max Re 0.000
+   tau 0.10 s (-3 dB 1.6 Hz): min zeta 0.254 at 1.06 Hz; max Re 0.000
+   tau 0.15 s (-3 dB 1.1 Hz): min zeta 0.235 at 1.06 Hz; max Re 0.000
+   Savox no-load slew 618 deg/s: a 5 deg step takes 8 ms + 3 ms frame (333 Hz) -> small-signal tau ~0.02-0.03 s; KST 488 deg/s -> ~0.03 s
+MASS: electrical/propulsion (core BOM) 1.32 kg + airframe ESTIMATE 1.82 kg = 3.14 kg vs 3.0 kg target -> -0.14 kg for ballast/CG/margin (negative = over target)
+   avionics        59 g
+   propulsion     352 g
+   sensors         20 g
+   power          667 g
+   servos         220 g
+   airframe: CAD airframe rev 2.1: LW-PLA hull+nacelle, cradle, tub, balsa wing/tail, film, hardware, bag 1821 g (estimate)
+COST: core BOM n/a (ARK boards n/a)
+   tier crawl adds    30 g, n/a  (cam_tail, aspd, tx)
+   tier walk  adds   101 g, n/a  (cam_bow, pi5, picam, cabling)
+   tier run   adds   108 g, n/a  (oak, o4, dlvr)

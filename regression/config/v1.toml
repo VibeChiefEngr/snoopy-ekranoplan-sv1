@@ -1,0 +1,16 @@
+# SV1 vehicle config (public baseline airframe).
+name = "V1"
+label = "Unclass V1 (v6.6 + nose ballast, fixed CAD EDF jets)"
+mass_mode = "base_plus_ballast"     # m = base.auw_g + ballast[cg].v66_g ; z_cg = base.cg_z
+cg_nominal_pct = 45
+cg_corners_pct = [42, 45, 48]
+cruise_CL_factor = 1.0
+cruise_CD_factor = 1.0597   # [2026-12-13 D] CFD #207/#208 in model ref (S 0.24896, MAC 0.24305): x1.3595 force / x1.8302 moment
+# bow EDF jets on the CAD thrust lines (0.79 fwd / 0.19 up)
+# EDF ramp-off (snoopy_edf_rampoff.lua): speed-only trigger
+rampoff_v_on = 8.0
+rampoff_h_enable = false
+rampoff_h_on = 0.030
+dCL0 = -0.05775   # [D] additive CL offset vs CFD #207/#208 (slope matches within 1 %)
+dCm0 = -0.02771   # [D] additive Cm (45 % MAC) offset vs CFD
+edf_max_duty = 0.98                # [2026-12-14 sv1-warns] EDF ESC output ceiling (duty) at takeoff/hump; < 1.0 trims the takeoff pack-current plateau (T8.pack_C)

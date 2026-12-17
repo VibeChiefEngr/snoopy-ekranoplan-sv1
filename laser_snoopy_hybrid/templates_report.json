@@ -1,0 +1,28 @@
+{
+ "kerf": 0.15,
+ "melt": 0.5,
+ "sheets": {
+  "S1_wing_hotwire_templates_spar_jig": {
+   "svg": "<repo>/laser_snoopy_hybrid/snoopy_1to60_revA_hybrid_S1_wing_hotwire_templates_spar_jig.svg",
+   "dxf": "<repo>/laser_snoopy_hybrid/snoopy_1to60_revA_hybrid_S1_wing_hotwire_templates_spar_jig.dxf",
+   "png": "<repo>/laser_snoopy_hybrid/snoopy_1to60_revA_hybrid_S1_wing_hotwire_templates_spar_jig_preview.png",
+   "n_cut": 5
+  },
+  "S2_tail_float_templates": {
+   "svg": "<repo>/laser_snoopy_hybrid/snoopy_1to60_revA_hybrid_S2_tail_float_templates.svg",
+   "dxf": "<repo>/laser_snoopy_hybrid/snoopy_1to60_revA_hybrid_S2_tail_float_templates.dxf",
+   "png": "<repo>/laser_snoopy_hybrid/snoopy_1to60_revA_hybrid_S2_tail_float_templates_preview.png",
+   "n_cut": 6
+  }
+ },
+ "notes": {
+  "wing_root_chord": 186.23398001175784,
+  "wing_tip_chord": 126.97771364438034,
+  "tip_LE_offset_mm": 60.958441278080386,
+  "panel_span_mm": 227.5,
+  "tail_root_chord": 115.63949771689498,
+  "tail_tip_chord": 33.25,
+  "tail_sweep_offset_mm": 206.79999999999998,
+  "tail_span_mm": 206.8
+ }
+}

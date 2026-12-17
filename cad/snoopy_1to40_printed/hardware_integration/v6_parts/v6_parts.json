@@ -1,0 +1,830 @@
+{
+ "PETG_tray_xt60_v6": {
+  "material": "PETG",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 23.887,
+  "mass_g": 30.34,
+  "centroid": [
+   344.61,
+   -0.0,
+   26.54
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   246.0,
+   -27.0,
+   22.0,
+   436.0,
+   27.0,
+   40.0
+  ],
+  "note": "glued (CA) on the H2 floor lands; stack M3 20x20 at x=266 (moved fwd 17 mm to clear the cage); XT60 female cage x 289.5-313, open top + open aft: drop the female plug in, CA; shoe holder slides 3.5+ mm into it to blind-mate"
+ },
+ "PETG_battery_shoe_v6": {
+  "material": "PETG",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 11.547,
+  "mass_g": 14.66,
+  "centroid": [
+   362.13,
+   0.41,
+   29.61
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   307.5,
+   -21.6,
+   24.0,
+   409.5,
+   21.6,
+   74.0
+  ],
+  "note": "v6.4 inside 80 x 40.0 (pack 78 x 39 x 19 + slack), 45-deg gable bail (underside >= 22.5 above the shoe floor, +1.9), XT60 male holder (16.2 x 8 plug), lead <= 40 mm"
+ },
+ "PETG_gps_shelf_v6": {
+  "material": "PETG",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 3.841,
+  "mass_g": 4.88,
+  "centroid": [
+   424.0,
+   -0.0,
+   104.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   412.0,
+   -42.03,
+   103.0,
+   436.0,
+   42.03,
+   105.0
+  ],
+  "note": "glued across H2 under the deck (CA); M10Q sits on it with 3M foam tape; prints on its fwd edge (x up)"
+ },
+ "PETG_camera_cradle_thumb_v6": {
+  "material": "PETG",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 4.239,
+  "mass_g": 5.38,
+  "centroid": [
+   217.35,
+   0.0,
+   128.88
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   190.0,
+   -11.5,
+   124.59,
+   248.0,
+   11.5,
+   135.16
+  ],
+  "note": "bonded on the deck across the H1b/H2 joint (x 190-248), underside = deck surface +0.1; camera seat z 128.16, velcro strap through 2 notches; lens window fwd"
+ },
+ "_camera": {
+  "seat_z": 128.16,
+  "x0": 192.0,
+  "x1": 246.0
+ },
+ "STDIN_runcam_thumb": {
+  "material": null,
+  "up": null,
+  "vol_cm3": 13.109,
+  "mass_g": null,
+  "centroid": [
+   -0.55,
+   0.0,
+   6.5
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   -28.0,
+   -9.5,
+   0.0,
+   26.0,
+   9.5,
+   13.0
+  ],
+  "note": "RunCam Thumb (orig.): 52 x 19 x 13 mm, 9.8 g (runcam.com); lens fwd at -x; bottom z=0, centered"
+ },
+ "STDIN_apc_7x5E_disc": {
+  "material": null,
+  "up": null,
+  "vol_cm3": 150.511,
+  "mass_g": null,
+  "centroid": [
+   0.0,
+   -0.0,
+   -0.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   -8.0,
+   -88.9,
+   -88.9,
+   8.0,
+   88.9,
+   88.9
+  ],
+  "note": "APC 7x5E swept disc r 88.9, 6 mm thick + hub (stock CR2805 combo props, T/W option)"
+ },
+ "T0_fin_lower_v6": {
+  "material": "LWPLA",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 37.024,
+  "mass_g": 22.96,
+  "centroid": [
+   987.22,
+   -0.28,
+   143.18
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   871.57,
+   -10.8,
+   109.0,
+   1111.87,
+   10.79,
+   192.51
+  ],
+  "note": "v6: rudder servo pocket 24.5, tab ledge, 2 x M2 pilot; sockets 3.4/4.4"
+ },
+ "T0_fin_upper_v6": {
+  "material": "LWPLA",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 38.218,
+  "mass_g": 23.69,
+  "centroid": [
+   1094.7,
+   0.48,
+   232.53
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   961.76,
+   -11.84,
+   192.49,
+   1198.98,
+   11.84,
+   262.0
+  ],
+  "note": "v6: elevator servo pocket 24.5, tab ledge, M2 pilots; top ramped aft of P4 (25.6/1000, 2.0 mm at the P3 screw, 4.73 mm at TE); P3 -> 8 mm boss with M3 heat-set insert (4.0 x 6), top z 260.0"
+ },
+ "FAIRING_rudder_servo_v6": {
+  "material": "LWPLA",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "vol_cm3": 2.284,
+  "mass_g": 1.42,
+  "centroid": [
+   993.39,
+   17.68,
+   150.07
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   976.1,
+   8.0,
+   135.0,
+   1013.1,
+   21.16,
+   165.0
+  ],
+  "note": "servo cap fairing, 1.0 wall, prints TOP-DOWN, open base conforms to the fin skin (glue), aft pushrod notch +-8 mm for the horn sweep"
+ },
+ "FAIRING_elevator_servo_v6": {
+  "material": "LWPLA",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 2.357,
+  "mass_g": 1.46,
+  "centroid": [
+   1108.34,
+   -18.84,
+   234.07
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   1090.85,
+   -22.59,
+   220.0,
+   1127.85,
+   -8.48,
+   250.0
+  ],
+  "note": "servo cap fairing, 1.0 wall, prints TOP-DOWN, open base conforms to the fin skin (glue), aft pushrod notch +-8 mm for the horn sweep"
+ },
+ "T0b_stub_pylon_v6": {
+  "material": "LWPLA",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "vol_cm3": 23.892,
+  "mass_g": 14.81,
+  "centroid": [
+   1130.76,
+   0.0,
+   273.85
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   1036.91,
+   -18.0,
+   262.0,
+   1242.95,
+   18.0,
+   293.63
+  ],
+  "note": "v6: tail incidence -2.5 deg built in; P4 = pivot (socket slotted +-0.4 in x), P3 -> M3 x 25 screw down through a 6 mm access hole into the fin insert, 0.5 mm PETG washers between (nominal 4 = 2.0 mm, 0..8 = +/-1.46 deg); needs tree support under the stub"
+ },
+ "T0c_nacelle_cr2805_v6": {
+  "material": "LWPLA",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "vol_cm3": 24.021,
+  "mass_g": 14.89,
+  "centroid": [
+   1057.38,
+   -0.0,
+   311.51
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   975.0,
+   -20.62,
+   293.62,
+   1162.95,
+   20.62,
+   331.88
+  ],
+  "note": "v6: regen_v6 nacelle (sockets 3.4/4.4) + CR2805 firewall: bore 30, 4 x M2 on BC 37 at 45 deg, 4 bosses 5.2 x 6 (pilot 1.6)"
+ },
+ "_fin_servos": {
+  "rudder": {
+   "xc": 994.5991935483871,
+   "zz": 145.0,
+   "side": 1,
+   "y_skin": 10.161388843164518,
+   "y_ledge": 8.561388843164519,
+   "y_case_bottom": -6.938611156835481,
+   "spline_x": 988.8491935483871,
+   "case_top_y": 13.561388843164519,
+   "horn_top_y": 18.66138884316452,
+   "pocket_floor_wall": 2.899366322574017
+  },
+  "elevator": {
+   "xc": 1109.3513929618769,
+   "zz": 240.0,
+   "side": -1,
+   "y_skin": 11.587626908693311,
+   "y_ledge": 9.987626908693311,
+   "y_case_bottom": 5.512373091306689,
+   "spline_x": 1103.6013929618769,
+   "case_top_y": -14.987626908693311,
+   "horn_top_y": -20.087626908693313,
+   "pocket_floor_wall": 5.734428922271774
+  }
+ },
+ "_tailkit_v6": {
+  "x_pivot": 1088.5013440860216,
+  "x_screw": 1166.7513440860216,
+  "arm": 78.25,
+  "slope": 0.025559105431309903,
+  "z_top_at_screw": 260.0
+ },
+ "PETG_horn_flap_L_v6": {
+  "material": "PETG",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 0.507,
+  "mass_g": 0.64,
+  "centroid": [
+   721.59,
+   19.52,
+   5.45
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   711.4,
+   17.0,
+   0.83,
+   732.1,
+   22.0,
+   10.23
+  ],
+  "note": "v6 flap torque horn: 5.0 thick (was 6), sits 5.1 mm further inboard on the brass sleeve (y 17.0-22.0) to clear the H4a floor (0.7) and the fwd stub bulkhead (0.4); cut the brass sleeve 5 mm longer inboard; M3 grub as before"
+ },
+ "PETG_horn_flap_R_v6": {
+  "material": "PETG",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "vol_cm3": 0.507,
+  "mass_g": 0.64,
+  "centroid": [
+   721.59,
+   -19.52,
+   5.45
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   711.4,
+   -22.0,
+   0.83,
+   732.1,
+   -17.0,
+   10.23
+  ],
+  "note": "v6 flap torque horn: 5.0 thick (was 6), sits 5.1 mm further inboard on the brass sleeve (y 17.0-22.0) to clear the H4a floor (0.7) and the fwd stub bulkhead (0.4); cut the brass sleeve 5 mm longer inboard; M3 grub as before"
+ },
+ "STDIN_ov9281_mini": {
+  "material": null,
+  "vol_cm3": 6.018,
+  "mass_g": null,
+  "centroid": [
+   15.81,
+   0.0,
+   109.26
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   4.29,
+   -12.5,
+   97.31,
+   27.03,
+   12.5,
+   122.13
+  ],
+  "note": "Arducam OV9281 mini board 25x24 mm, lens 150 deg D; placed tilted 35 deg fwd-down, lens centre (14,0,108); mass 3 g UNCONFIRMED"
+ },
+ "PETG_vision_bow_saddle_v6": {
+  "material": "PETG",
+  "vol_cm3": 8.054,
+  "mass_g": 10.23,
+  "centroid": [
+   23.93,
+   -0.0,
+   99.29
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   1.28,
+   -14.1,
+   83.16,
+   44.0,
+   14.1,
+   124.19
+  ],
+  "note": "bonded (CA) over the H1a bow x 10-44 (H1a unmodified); holds the OV9281 mini tilted 35 deg fwd-down; velcro/zip through riser"
+ },
+ "STDIN_pizero2w": {
+  "material": null,
+  "vol_cm3": 3.46,
+  "mass_g": null,
+  "centroid": [
+   287.06,
+   -0.0,
+   65.02
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   256.0,
+   -15.0,
+   64.0,
+   321.0,
+   15.0,
+   67.0
+  ],
+  "note": "Raspberry Pi Zero 2 W 65x30x5.3 mm, 10.0 g (Adafruit 5291 listing); CSI connector at the fwd short edge"
+ },
+ "PETG_vision_pi_shelf_v6": {
+  "material": "PETG",
+  "vol_cm3": 5.488,
+  "mass_g": 6.97,
+  "centroid": [
+   286.47,
+   -0.0,
+   63.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   252.0,
+   -30.0,
+   62.0,
+   322.0,
+   30.0,
+   64.0
+  ],
+  "note": "cross shelf glued to the H2 inner walls (CA), x 252-322 z 62-64, 4 x M2.5 standoff posts not modelled (rails at x 258-262 & 314-318); relieved 0.35 mm to H2"
+ },
+ "STDIN_as5600": {
+  "material": null,
+  "vol_cm3": 0.57,
+  "mass_g": null,
+  "centroid": [
+   250.0,
+   9.1,
+   -13.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   241.1,
+   8.2,
+   -21.9,
+   258.9,
+   10.0,
+   -4.1
+  ],
+  "note": "Adafruit AS5600 STEMMA QT 17.8x17.8 mm approx (listing 6357; dims ~ from product photo/UNCONFIRMED), mass ~1.5 g UNCONFIRMED; conformal coat + potting required"
+ },
+ "STDIN_wand_rod_ski": {
+  "material": null,
+  "vol_cm3": 1.352,
+  "mass_g": null,
+  "centroid": [
+   338.28,
+   0.1,
+   -54.54
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   246.5,
+   -7.0,
+   -86.2,
+   404.07,
+   7.0,
+   -9.5
+  ],
+  "note": "wand: 2 mm CF rod 155 mm + 30x14x1.5 ski + hub with 6x2.5 diametric magnet; shown at 25 deg below horizontal (aft end DOWN); mass 1.9 g est."
+ },
+ "PETG_wand_bracket_v6": {
+  "material": "PETG",
+  "vol_cm3": 5.477,
+  "mass_g": 6.96,
+  "centroid": [
+   249.29,
+   0.36,
+   -10.51
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   237.0,
+   -8.0,
+   -22.4,
+   263.0,
+   8.0,
+   -2.0
+  ],
+  "note": "bonded (CA) under the H2 keel x 237-263 across the H1b/H2 joint, pivot 7.5 mm below the keel; 7.6 mm hub bore on y axis at (250,0,-13); AS5600 board on the +y cheek (y 8.2-10); fairing the leading edge recommended"
+ },
+ "_vision": {
+  "cam_lens": [
+   14.0,
+   0,
+   108.0
+  ],
+  "tilt_deg": 35.0,
+  "pi_shelf_z": 62.0,
+  "wand_pivot": [
+   250.0,
+   0,
+   -13.0
+  ],
+  "wand_len": 155.0
+ },
+ "PETG_wand_pod_v6": {
+  "material": "PETG",
+  "vol_cm3": 4.284,
+  "mass_g": 5.44,
+  "centroid": [
+   745.48,
+   536.26,
+   19.95
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   733.0,
+   528.0,
+   5.5,
+   757.0,
+   551.0,
+   30.5
+  ],
+  "note": "PETG 4 perimeters 100% (watertight), bonded to FLb outer face with epoxy; dry cavity y 533.0-538.3 for the AS5600, open at top, potted (MG 832C) and sealed; 1.2 mm wall to the hub magnet; C-arm and plate hold the 3 mm SS pin"
+ },
+ "PETG_wand_hub_v6": {
+  "material": "PETG",
+  "vol_cm3": 1.509,
+  "mass_g": 1.92,
+  "centroid": [
+   747.02,
+   544.13,
+   16.89
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   738.0,
+   539.8,
+   6.86,
+   760.09,
+   548.2,
+   25.0
+  ],
+  "note": "hub 14 x 6 on the 3 mm SS pin; diametric magnet pocket faces the pod wall; rod boss with a magnetic break-away socket (shim sets the fuse force); drawn at phi 30.0 deg"
+ },
+ "PETG_wand_cap_v6": {
+  "material": "PETG",
+  "vol_cm3": 0.278,
+  "mass_g": 0.35,
+  "centroid": [
+   758.53,
+   544.0,
+   10.19
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   753.46,
+   540.0,
+   5.09,
+   763.37,
+   548.0,
+   14.85
+  ],
+  "note": "expendable rod cap: 6 mm plug (holds a 6 x 1 steel disc at the plug face, fuse partner of the hub magnet), rod glued into the 2.5 mm bore"
+ },
+ "PETG_wand_skid_v6": {
+  "material": "PETG",
+  "vol_cm3": 0.364,
+  "mass_g": 0.46,
+  "centroid": [
+   935.53,
+   544.0,
+   -93.68
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   928.53,
+   538.0,
+   -95.0,
+   942.53,
+   550.0,
+   -90.0
+  ],
+  "note": "expendable skid 14 x 12 x 1.8 + post (UHMW tape 0.25 mm on the underside), level to the water at every angle in the model (real skid hangs on a 2 mm pin hinge or is bent 25 deg, tune on the bench)"
+ },
+ "STDIN_wand_rod": {
+  "material": null,
+  "vol_cm3": 0.895,
+  "mass_g": null,
+  "centroid": [
+   848.45,
+   544.0,
+   -41.73
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   760.77,
+   542.81,
+   -93.03,
+   936.12,
+   545.19,
+   9.58
+  ],
+  "note": "3/32 in carbon rod, 131 mm, glued into the cap; drawn at phi 30.0"
+ },
+ "STDIN_wand_pin": {
+  "material": null,
+  "vol_cm3": 0.054,
+  "mass_g": null,
+  "centroid": [
+   745.0,
+   547.2,
+   18.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   743.5,
+   543.4,
+   16.5,
+   746.5,
+   551.0,
+   19.5
+  ],
+  "note": "3 mm stainless dowel (BOM 1.12), 8.9 mm of it used; pressed into the pod plate, hub rotates on it"
+ },
+ "STDIN_as5600_wall": {
+  "material": null,
+  "vol_cm3": 0.634,
+  "mass_g": null,
+  "centroid": [
+   745.0,
+   537.2,
+   18.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   736.1,
+   536.2,
+   9.1,
+   753.9,
+   538.2,
+   26.9
+  ],
+  "note": "Adafruit AS5600 STEMMA QT 6357 stand-in (17.8 sq, UNCONFIRMED dims), chip centre on the pivot axis, 1.6 mm behind the hub magnet face (0.1 + 1.2 wall + 0.3 clearance), die ~0.5 mm below the package top: ~2.1 mm magnet-to-die"
+ },
+ "STDIN_wand_magnet": {
+  "material": null,
+  "vol_cm3": 0.071,
+  "mass_g": null,
+  "centroid": [
+   745.0,
+   541.05,
+   18.0
+  ],
+  "n_solids": 1,
+  "valid": true,
+  "bbox": [
+   742.0,
+   539.8,
+   15.0,
+   748.0,
+   542.3,
+   21.0
+  ],
+  "note": "diametric NdFeB 6 x 2.5 mm (K&J D42DIA class / BOM 2.20) in the hub pocket"
+ },
+ "_wand": {
+  "pivot": [
+   745.0,
+   18.0
+  ],
+  "y_hub": 544.0,
+  "L": 220.0,
+  "phi_drawn": 30.0,
+  "wall": 1.2,
+  "gap_chip_mm": 2.1
+ },
+ "H3b_wing_stub_tof_v6": {
+  "material": "PETG",
+  "vol_cm3": 90.284,
+  "mass_g": 114.66,
+  "centroid": [
+   631.16,
+   0.14,
+   47.63
+  ],
+  "note": "H3b with a 12.4 x 10.4 window hole through the 1.2 mm flat wing-bottom skin at x 640, y -40 (print file: regenerate STL; print flat as before)",
+  "valid": true,
+  "n_solids": 1
+ },
+ "STDIN_tof_window": {
+  "material": null,
+  "vol_cm3": 0.144,
+  "mass_g": 0.2,
+  "centroid": [
+   640.0,
+   -40.0,
+   0.6
+  ],
+  "note": "cast PMMA (or PC) 12 x 10 x 1.2, flush with the wing bottom, silicone-sealed all round; hydrophobic coating on the outer face",
+  "valid": true,
+  "n_solids": 1
+ },
+ "STDIN_tof_gasket": {
+  "material": null,
+  "vol_cm3": 0.068,
+  "mass_g": 0.05,
+  "centroid": [
+   640.0,
+   -40.0,
+   1.6
+  ],
+  "note": "black (940 nm opaque) EVA/silicone gasket 0.8 mm: TX and RX apertures with an opaque septum between (ST AN5231)",
+  "valid": true,
+  "n_solids": 1
+ },
+ "STDIN_tof_module": {
+  "material": null,
+  "vol_cm3": 0.2,
+  "mass_g": 0.5,
+  "centroid": [
+   636.38,
+   -40.0,
+   3.85
+  ],
+  "note": "VL53L1X (Pololu 3415 / Adafruit 3967) or VL53L4CD (Pololu 3692 / Adafruit 5396) carrier, chip face DOWN; chip 4.9 x 2.5 x 1.56 mm; board 17.8 x 12.7 x 0.8; ~0.5 g without header",
+  "valid": true,
+  "n_solids": 1
+ },
+ "PETG_tof_frame_v6": {
+  "material": "PETG",
+  "vol_cm3": 0.466,
+  "mass_g": 0.59,
+  "centroid": [
+   633.72,
+   -40.0,
+   2.75
+  ],
+  "note": "PETG frame glued (epoxy) to the skin inside around the window hole: lower pocket for gasket+chip, ledge under the PCB at z 3.56, upper pocket for the PCB, wire notch; potting/coating over the module after bench cal",
+  "valid": true,
+  "n_solids": 1
+ },
+ "PETG_tof_hood_v6": {
+  "material": "PETG",
+  "vol_cm3": 0.077,
+  "mass_g": 0.1,
+  "centroid": [
+   632.28,
+   -40.0,
+   -0.92
+  ],
+  "note": "outside spray lip 2 mm tall x 3 x 16, chamfered at the bow side, 8 mm ahead of the window centre, glued to the skin; open at the sides and aft, no pockets (it drains)",
+  "valid": true,
+  "n_solids": 1
+ },
+ "_tof": {
+  "window": [
+   640.0,
+   -40.0
+  ],
+  "z_window": [
+   0.0,
+   1.2
+  ],
+  "chip_z": [
+   2.0,
+   3.56
+  ],
+  "board_cx": 636.0
+ }
+}

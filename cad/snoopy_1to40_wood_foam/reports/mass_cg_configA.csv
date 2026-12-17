@@ -1,0 +1,90 @@
+item,group,category,mass_g,x_mm,y_mm,z_mm,source
+"glue for permanent joints (hull, fin, floats, stub): ~8 g medium CA / 5-min epoxy",fasteners,hardware + internals,8.0,650.0,0.0,60.0,v6 CSV: base CSV (unchanged part)
+M3 nylon screws (2) + M3 heat-set inserts (2) + M2.5 motor screws (4) + servo screws,fasteners,hardware + internals,4.0,600.0,0.0,40.0,v6 CSV: base CSV (unchanged part)
+"gasket tape (hatch), grease (bushings), sealant",fasteners,hardware + internals,3.0,580.0,0.0,70.0,v6 CSV: base CSV (unchanged part)
+2 x steel aileron torque rod 2 mm x 506 mm (24.7 g/m),linkage hw,hardware + internals,25.0,724.1,0.0,7.5,v6 CSV: base CSV (unchanged part)
+pushrods 1.2 mm steel ~0.55 m + 6 clevises / Z-bends,linkage hw,hardware + internals,7.9,820.0,0.0,120.0,v6 CSV: base CSV (unchanged part)
+2 mm carbon elevator spine 2 x 374 mm + 3 mm carbon rudder rod 140 mm,linkage hw,hardware + internals,5.0,1150.0,0.0,260.0,v6 CSV: base CSV (unchanged part)
+2 x carbon flap torque tube 4/3 x 260 mm (8.5 g/m),linkage hw,hardware + internals,4.4,716.7,0.0,5.5,v6 CSV: base CSV (unchanged part)
+FLa_float_nose,printed float,floats,15.1,589.7,525.9,4.1,v6 CSV: base CSV (unchanged part)
+FRa_float_nose,printed float,floats,15.1,589.7,-525.9,4.1,v6 CSV: base CSV (unchanged part)
+FRb_float_tail,printed float,floats,6.8,727.2,-525.4,3.4,v6 CSV: base CSV (unchanged part)
+FLb_float_tail,printed float,floats,6.8,727.2,525.4,3.4,v6 CSV: base CSV (unchanged part)
+PETG_wing_key_L,printed internal,hardware + internals,4.8,643.3,49.4,14.8,v6 CSV: base CSV (unchanged part)
+PETG_wing_key_R,printed internal,hardware + internals,4.8,643.3,-49.4,14.8,v6 CSV: base CSV (unchanged part)
+PETG_cam_bar_1,printed internal,hardware + internals,1.3,290.8,-0.0,116.3,v6 CSV: base CSV (unchanged part)
+PETG_cam_bar_2,printed internal,hardware + internals,1.3,407.2,-0.0,116.3,v6 CSV: base CSV (unchanged part)
+PETG_cam_bar_3,printed internal,hardware + internals,1.0,708.0,-0.0,115.3,v6 CSV: base CSV (unchanged part)
+PETG_cam_knob_1,printed internal,hardware + internals,0.8,290.8,-0.0,129.5,v6 CSV: base CSV (unchanged part)
+PETG_cam_knob_2,printed internal,hardware + internals,0.8,407.2,-0.0,129.5,v6 CSV: base CSV (unchanged part)
+PETG_cam_knob_3,printed internal,hardware + internals,0.8,708.0,-0.0,128.5,v6 CSV: base CSV (unchanged part)
+PETG_horn_aileron_L,printed internal,hardware + internals,0.8,720.8,10.1,5.5,v6 CSV: base CSV (unchanged part)
+PETG_horn_aileron_R,printed internal,hardware + internals,0.8,720.8,-10.1,5.5,v6 CSV: base CSV (unchanged part)
+PIN_P4_D4x16,printed pins,hardware + internals,5.0,632.5,0.0,0.1,v6 CSV: base CSV (unchanged part)
+PIN_P3_D3x12,printed pins,hardware + internals,1.8,632.5,0.0,0.1,v6 CSV: base CSV (unchanged part)
+CAR_aileron,printed wing,wing,6.9,752.5,-395.6,3.8,v6 CSV: base CSV (unchanged part)
+CAL_aileron,printed wing,wing,6.9,752.5,395.6,3.8,v6 CSV: base CSV (unchanged part)
+CFR_flap,printed wing,wing,4.6,735.0,-217.4,4.5,v6 CSV: base CSV (unchanged part)
+CFL_flap,printed wing,wing,4.6,735.0,217.4,4.5,v6 CSV: base CSV (unchanged part)
+carbon spar tube 8/6 x 792 mm (34 g/m),structure hw,hardware + internals,26.9,584.8,0.0,17.2,v6 CSV: base CSV (unchanged part)
+2 x carbon tail spar 4/2 x 262 mm (14.6 g/m),structure hw,hardware + internals,7.7,1207.6,0.0,271.5,v6 CSV: base CSV (unchanged part)
+"wiring: 4 x 3 tail phase leads 20 AWG ~0.75 m, EDF leads 18 AWG, pack lead 14 AWG, servo/GPS/RX leads, bullets, shrink",wiring,hardware + internals,80.0,600.0,0.0,80.0,v6 CSV: base CSV (unchanged part)
+"H1a_bow (v4, unchanged)",printed hull,hull,11.07,51.7,-0.0,71.8,v6 CSV: hull_v4_parts.tsv vol x 0.62
+"H5b_tailcone (v4, unchanged)",printed hull,hull,14.7,1116.0,-0.0,84.7,v6 CSV: hull_v4_parts.tsv vol x 0.62
+H1b_edf_camera (v6),printed hull,hull,70.69,167.9,0.0,77.7,v6 CSV: hull_v6 vol x 0.62
+H2_battery_avionics_bay (v6),printed hull,hull,60.51,355.3,0.0,59.2,v6 CSV: hull_v6 vol x 0.62
+H3a_wing_stub (v6),printed hull,hull,58.74,517.0,0.1,47.1,v6 CSV: hull_v6 vol x 0.62
+H3b_wing_stub (v6),printed hull,hull,57.8,631.2,0.1,47.5,v6 CSV: hull_v6 vol x 0.62
+H4a_servo_bay (v6),printed hull,hull,54.18,741.6,0.1,51.7,v6 CSV: hull_v6 vol x 0.62
+H4b_aft (v6),printed hull,hull,43.02,861.3,0.1,60.4,v6 CSV: hull_v6 vol x 0.62
+H5a_fin_socket (v6),printed hull,hull,49.59,999.6,0.0,73.0,v6 CSV: hull_v6 vol x 0.62
+LID_battery_hatch (v6),printed hull,hull,8.1,347.2,-0.0,124.8,v6 CSV: hull_v6 vol x 0.62
+LID_servo_hatch (v6),printed hull,hull,1.75,729.4,0.0,122.0,v6 CSV: hull_v6 vol x 0.62
+"W1L_wing_inboard (0.8 mm, 3.4/4.4)",printed wing,wing,85.24,614.1,149.5,14.2,"v6 CSV: regen_v6 wing, LW 0.62"
+"W2L_wing_outboard (0.8 mm, 3.4/4.4)",printed wing,wing,65.31,648.5,384.4,12.4,"v6 CSV: regen_v6 wing, LW 0.62"
+"W1R_wing_inboard (0.8 mm, 3.4/4.4)",printed wing,wing,85.24,614.1,-149.5,14.2,"v6 CSV: regen_v6 wing, LW 0.62"
+"W2R_wing_outboard (0.8 mm, 3.4/4.4)",printed wing,wing,65.31,648.5,-384.4,12.4,"v6 CSV: regen_v6 wing, LW 0.62"
+CR_rudder (-2.5 deg),printed tail,tail + fin,7.58,1140.4,0.3,195.2,"v6 CSV: regen_v6 tail, LW 0.62"
+T1L_tailplane_inboard (-2.5 deg),printed tail,tail + fin,15.35,1220.7,70.9,266.5,"v6 CSV: regen_v6 tail, LW 0.62"
+T2L_tailplane_middle (-2.5 deg),printed tail,tail + fin,10.34,1322.8,189.3,273.3,"v6 CSV: regen_v6 tail, LW 0.62"
+T3L_tailplane_outboard (-2.5 deg),printed tail,tail + fin,5.6,1420.9,304.9,279.7,"v6 CSV: regen_v6 tail, LW 0.62"
+E1L_elevator_inboard (-2.5 deg),printed tail,tail + fin,4.29,1305.8,72.5,269.9,"v6 CSV: regen_v6 tail, LW 0.62"
+E2L_elevator_outboard (-2.5 deg),printed tail,tail + fin,5.24,1418.4,242.4,278.8,"v6 CSV: regen_v6 tail, LW 0.62"
+T1R_tailplane_inboard (-2.5 deg),printed tail,tail + fin,15.35,1220.7,-70.9,266.5,"v6 CSV: regen_v6 tail, LW 0.62"
+T2R_tailplane_middle (-2.5 deg),printed tail,tail + fin,10.34,1322.8,-189.3,273.3,"v6 CSV: regen_v6 tail, LW 0.62"
+T3R_tailplane_outboard (-2.5 deg),printed tail,tail + fin,5.6,1420.9,-304.9,279.7,"v6 CSV: regen_v6 tail, LW 0.62"
+E1R_elevator_inboard (-2.5 deg),printed tail,tail + fin,4.29,1305.8,-72.5,269.9,"v6 CSV: regen_v6 tail, LW 0.62"
+E2R_elevator_outboard (-2.5 deg),printed tail,tail + fin,5.24,1418.4,-242.4,278.8,"v6 CSV: regen_v6 tail, LW 0.62"
+T0_fin_lower_v6,printed tail,tail + fin,23.53,987.4,-0.2,144.5,"v6 CSV: v6_parts, LW 0.62"
+T0_fin_upper_v6,printed tail,tail + fin,23.79,1094.7,0.3,231.1,"v6 CSV: v6_parts, LW 0.62"
+T0b_stub_pylon_v6,printed tail,tail + fin,14.81,1130.8,0.0,273.9,"v6 CSV: v6_parts, LW 0.62"
+T0c_nacelle_cr2805_v6,printed tail,tail + fin,14.89,1057.4,-0.0,311.5,"v6 CSV: v6_parts, LW 0.62"
+FAIRING_rudder_servo_v6,printed tail,tail + fin,0.79,994.1,16.0,144.8,"v6 CSV: v6_parts, LW 0.62"
+FAIRING_elevator_servo_v6,printed tail,tail + fin,0.8,1108.9,-17.4,239.8,"v6 CSV: v6_parts, LW 0.62"
+PETG_tray_xt60_v6,printed internal,hardware + internals,30.39,344.4,-0.0,26.5,"v6 CSV: v6_parts, PETG 1.27"
+PETG_battery_shoe_v6,printed internal,hardware + internals,14.28,362.0,0.4,30.5,"v6 CSV: v6_parts, PETG 1.27"
+PETG_gps_shelf_v6,printed internal,hardware + internals,4.91,424.0,-0.0,104.0,"v6 CSV: v6_parts, PETG 1.27"
+PETG_camera_cradle_thumb_v6,printed internal,hardware + internals,5.38,217.3,0.0,128.9,"v6 CSV: v6_parts, PETG 1.27"
+PETG_horn_flap_L_v6,printed internal,hardware + internals,0.64,721.6,19.5,5.5,"v6 CSV: v6_parts, PETG 1.27"
+PETG_horn_flap_R_v6,printed internal,hardware + internals,0.64,721.6,-19.5,5.5,"v6 CSV: v6_parts, PETG 1.27"
+"BALLAST_POD_nose (empty, PETG)",ballast,hardware + internals,5.42,60.0,0.0,68.8,"v6 CSV: new_parts, PETG 1.27"
+"BALLAST_POD_cap (empty, PETG)",ballast,hardware + internals,1.95,77.2,0.0,70.0,"v6 CSV: new_parts, PETG 1.27"
+tail shim kit: 4 x 0.5 PETG washers + M3x25 nylon + M3 insert,fasteners,hardware + internals,1.56,1166.8,0.0,261.0,v6 CSV: est.
+"CNHL Black 3S 1300 100C (78x35x28, 125 g)",battery,hardware + internals,125.0,363.0,0.0,39.6,v6 CSV: listing; shoe front stop x 324
+XT60 pair (lead <= 40 mm) + 2 velcro straps,battery,hardware + internals,7.5,305.0,0.0,32.0,v6 CSV: base CSV mass
+SpeedyBee F405 WING MINI (stack x 266),avionics,hardware + internals,19.0,267.5,0.0,41.5,v6 CSV: listing 19 g
+SpeedyBee BLS 35A Mini Ver.2 4-in-1 (stack x 266),avionics,hardware + internals,7.2,266.0,0.0,27.8,v6 CSV: listing
+470 uF ESC cap,avionics,hardware + internals,2.0,236.5,8.0,30.0,v6 CSV: est.
+"Hobbywing UBEC 5A (bay +y wall, 3+ mm gap)",avionics,hardware + internals,21.0,370.0,36.0,45.0,v6 CSV: listing 21 g
+Matek M10Q-5883 GPS on the v6 shelf,avionics,hardware + internals,9.0,424.0,0.0,111.0,v6 CSV: Matek 9 g
+"RadioMaster RP1 Ver.2 (antenna vertical, -y wall)",avionics,hardware + internals,2.2,298.5,-36.0,48.0,v6 CSV: listing 2.2 g
+"RunCam Thumb (52x19x13, 9.8 g) on the PETG cradle",camera,hardware + internals,9.8,220.0,0.0,134.7,v6 CSV: runcam.com 9.8 g
+"2 x AEO Power-X 30 mm EDF (25.8 g each, UNCONFIRMED Kv/length)",propulsion,hardware + internals,51.6,162.3,0.0,75.0,v6 CSV: listing 25.8 g each
+"Himax CR2805-1430 contra (est. 62.8 g, UNCONFIRMED)",propulsion,hardware + internals,62.8,973.7,0.0,311.2,v6 CSV: ESTIMATE - weigh it
+APC 7x5E + 7x5EP pair (APC 0.28 oz = 7.94 g each),propulsion,hardware + internals,15.9,948.3,0.0,311.2,v6 CSV: ESTIMATE
+"ES08MA II aileron (side-mount, -y web) + 2-arm horn",servos,hardware + internals,13.5,734.9,-19.0,55.0,v6 CSV: listing 12.9 + horn
+"ES08MA II flap (side-mount, +y web) + 1-arm horn",servos,hardware + internals,13.5,710.2,19.0,55.0,v6 CSV: listing 12.9 + horn
+ES08MA II rudder (lower fin) + horn,servos,hardware + internals,13.4,994.6,3.1,145.0,v6 CSV: listing
+ES08MA II elevator (upper fin) + horn,servos,hardware + internals,13.4,1109.4,-4.5,240.0,v6 CSV: listing
+"nose ballast (lead, pod x 60)",ballast,hardware + internals,32.5,60.0,0,68.8,to CG 45 % MAC
+TOTAL,,,1646.2,630.1,0.4,82.7,45.0 % MAC

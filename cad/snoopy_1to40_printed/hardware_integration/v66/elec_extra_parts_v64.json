@@ -1,0 +1,595 @@
+{
+ "U7_splice_3v3": {
+  "xyz": [
+   296,
+   26,
+   62
+  ],
+  "min_clearance_mm": 12.43,
+  "nearest": "H2_battery_avionics_bay",
+  "num": "19",
+  "label": "I2C splice + 3V3 LDO",
+  "color": "#117a65",
+  "kind": "box",
+  "dims": [
+   15,
+   10,
+   3
+  ]
+ },
+ "C1_cap_470uF": {
+  "xyz": [
+   775,
+   18,
+   45
+  ],
+  "min_clearance_mm": 13.0,
+  "nearest": "H4a_servo_bay",
+  "num": "20",
+  "label": "470 uF servo cap",
+  "color": "#6c3483",
+  "kind": "cyl",
+  "dims": [
+   4.0,
+   12.0
+  ]
+ },
+ "J2_wingroot_JST_SH4": {
+  "xyz": [
+   655,
+   38,
+   28
+  ],
+  "min_clearance_mm": 2.42,
+  "nearest": "H3b_wing_stub",
+  "num": "21",
+  "label": "J2 wing-root JST-SH",
+  "color": "#117a65",
+  "kind": "box",
+  "dims": [
+   8,
+   6,
+   4
+  ]
+ },
+ "_routes": {
+  "P1": {
+   "label": "pack XT60 -> PAB IN, 12 AWG",
+   "length_mm": 22,
+   "points": [
+    [
+     294,
+     0,
+     35
+    ],
+    [
+     291,
+     0,
+     48
+    ],
+    [
+     286,
+     0,
+     55
+    ]
+   ],
+   "rail": "vbat",
+   "dashed": false
+  },
+  "P2": {
+   "label": "PAB OUT -> ESC pads, 12 AWG",
+   "length_mm": 32,
+   "points": [
+    [
+     276,
+     11,
+     56
+    ],
+    [
+     284,
+     22,
+     44
+    ],
+    [
+     282,
+     20,
+     30
+    ]
+   ],
+   "rail": "vbat",
+   "dashed": false
+  },
+  "P7": {
+   "label": "PAB OUT -> servo BEC, 20 AWG",
+   "length_mm": 78,
+   "points": [
+    [
+     286,
+     8,
+     58
+    ],
+    [
+     300,
+     24,
+     58
+    ],
+    [
+     350,
+     30,
+     54
+    ],
+    [
+     355,
+     34,
+     52
+    ]
+   ],
+   "rail": "vbat",
+   "dashed": false
+  },
+  "P3": {
+   "label": "ESC M1 -> EDF-L, 18 AWG x3",
+   "length_mm": 68,
+   "points": [
+    [
+     250,
+     12,
+     30
+    ],
+    [
+     228,
+     16,
+     55
+    ],
+    [
+     200,
+     19,
+     74
+    ]
+   ],
+   "rail": "phase",
+   "dashed": false
+  },
+  "P4": {
+   "label": "ESC M2 -> EDF-R, 18 AWG x3",
+   "length_mm": 68,
+   "points": [
+    [
+     250,
+     -12,
+     30
+    ],
+    [
+     228,
+     -16,
+     55
+    ],
+    [
+     200,
+     -19,
+     74
+    ]
+   ],
+   "rail": "phase",
+   "dashed": false
+  },
+  "P5P6": {
+   "label": "ESC M3/M4 -> contra nacelle, 2 x 3 x 20 AWG twisted, 1.05 m",
+   "length_mm": 1073,
+   "points": [
+    [
+     288,
+     -14,
+     28
+    ],
+    [
+     291,
+     -20,
+     46
+    ],
+    [
+     310,
+     -36,
+     47
+    ],
+    [
+     455,
+     -36,
+     47
+    ],
+    [
+     690,
+     -38,
+     40
+    ],
+    [
+     805,
+     -36,
+     30
+    ],
+    [
+     940,
+     -2,
+     30
+    ],
+    [
+     948,
+     -2,
+     115
+    ],
+    [
+     958,
+     -2,
+     170
+    ],
+    [
+     1005,
+     -2,
+     205
+    ],
+    [
+     1062,
+     -2,
+     262
+    ],
+    [
+     1068,
+     -2,
+     292
+    ],
+    [
+     1060,
+     -2,
+     306
+    ],
+    [
+     993,
+     0,
+     311
+    ]
+   ],
+   "rail": "phase",
+   "dashed": false
+  },
+  "B1": {
+   "label": "BEC 5 V -> servo bus tap, 22 AWG",
+   "length_mm": 409,
+   "points": [
+    [
+     365,
+     38,
+     52
+    ],
+    [
+     455,
+     38,
+     34
+    ],
+    [
+     690,
+     38,
+     34
+    ],
+    [
+     770,
+     22,
+     45
+    ]
+   ],
+   "rail": "servo",
+   "dashed": false
+  },
+  "S2": {
+   "label": "FC PWM -> aileron + flap servos, 28 AWG pairs",
+   "length_mm": 515,
+   "points": [
+    [
+     285,
+     10,
+     41
+    ],
+    [
+     300,
+     34,
+     36
+    ],
+    [
+     455,
+     36,
+     36
+    ],
+    [
+     690,
+     34,
+     40
+    ],
+    [
+     690,
+     32,
+     66
+    ],
+    [
+     740,
+     -17,
+     64
+    ]
+   ],
+   "rail": "sig",
+   "dashed": false
+  },
+  "S3S4B2": {
+   "label": "FC PWM + 5 V -> rudder + elevator servos (S3, S4, B2)",
+   "length_mm": 565,
+   "points": [
+    [
+     690,
+     36,
+     38
+    ],
+    [
+     805,
+     36,
+     32
+    ],
+    [
+     940,
+     3,
+     32
+    ],
+    [
+     948,
+     3,
+     115
+    ],
+    [
+     975,
+     3,
+     140
+    ],
+    [
+     958,
+     3,
+     170
+    ],
+    [
+     1000,
+     3,
+     205
+    ],
+    [
+     1080,
+     2,
+     235
+    ],
+    [
+     1093,
+     -5,
+     240
+    ]
+   ],
+   "rail": "servo",
+   "dashed": false
+  },
+  "S5": {
+   "label": "FC GPS port -> splice -> GPS, JST-GH 6p",
+   "length_mm": 171,
+   "points": [
+    [
+     280,
+     5,
+     45
+    ],
+    [
+     296,
+     26,
+     62
+    ],
+    [
+     330,
+     30,
+     95
+    ],
+    [
+     416,
+     0,
+     108
+    ]
+   ],
+   "rail": "fc5",
+   "dashed": false
+  },
+  "S6": {
+   "label": "FC RC -> RP1 (CRSF), 4p",
+   "length_mm": 33,
+   "points": [
+    [
+     270,
+     -18,
+     45
+    ],
+    [
+     290,
+     -30,
+     45
+    ],
+    [
+     298,
+     -36,
+     45
+    ]
+   ],
+   "rail": "fc5",
+   "dashed": false
+  },
+  "I1": {
+   "label": "I2C trunk splice -> ToF, 30 AWG twisted",
+   "length_mm": 395,
+   "points": [
+    [
+     296,
+     26,
+     62
+    ],
+    [
+     301,
+     0,
+     62
+    ],
+    [
+     303,
+     -27,
+     60
+    ],
+    [
+     455,
+     -34,
+     44
+    ],
+    [
+     600,
+     -36,
+     30
+    ],
+    [
+     636,
+     -40,
+     8
+    ]
+   ],
+   "rail": "v33",
+   "dashed": false
+  },
+  "I2": {
+   "label": "I2C ToF -> wing-root J2 -> AS5600 wand, 30 AWG",
+   "length_mm": 594,
+   "points": [
+    [
+     636,
+     -36,
+     8
+    ],
+    [
+     645,
+     0,
+     22
+    ],
+    [
+     655,
+     38,
+     28
+    ],
+    [
+     665,
+     60,
+     12
+    ],
+    [
+     700,
+     300,
+     10
+    ],
+    [
+     735,
+     470,
+     8
+    ],
+    [
+     740,
+     500,
+     10
+    ],
+    [
+     745,
+     520,
+     16
+    ],
+    [
+     745,
+     537,
+     18
+    ]
+   ],
+   "rail": "v33",
+   "dashed": false
+  },
+  "I3": {
+   "label": "PAB INA238 I2C -> splice",
+   "length_mm": 23,
+   "points": [
+    [
+     286,
+     5,
+     60
+    ],
+    [
+     296,
+     26,
+     62
+    ]
+   ],
+   "rail": "v33",
+   "dashed": false
+  },
+  "C2": {
+   "label": "PAB 5.2 V -> RunCam Thumb (NEW), 26 AWG",
+   "length_mm": 74,
+   "points": [
+    [
+     258,
+     0,
+     61
+    ],
+    [
+     252,
+     0,
+     110
+    ],
+    [
+     245,
+     0,
+     134
+    ]
+   ],
+   "rail": "v52",
+   "dashed": false
+  },
+  "PITOT": {
+   "label": "reserved pitot path (not fitted)",
+   "length_mm": 320,
+   "points": [
+    [
+     0,
+     0,
+     71
+    ],
+    [
+     42,
+     0,
+     71
+    ],
+    [
+     60,
+     0,
+     86
+    ],
+    [
+     120,
+     0,
+     100
+    ],
+    [
+     240,
+     0,
+     100
+    ],
+    [
+     296,
+     26,
+     62
+    ]
+   ],
+   "rail": "v33",
+   "dashed": true
+  }
+ }
+}

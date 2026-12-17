@@ -1,0 +1,261 @@
+{
+ "assumptions": {
+  "Ch_delta": 0.6,
+  "Ch_alpha": 0.3,
+  "alpha_deg": 6.0,
+  "V_water": 2.5,
+  "F_seal_N": 0.3,
+  "T_bushing_Nm": 0.0015,
+  "mu": 0.2,
+  "joint_radial_clearance_mm": 0.05
+ },
+ "surfaces": {
+  "aileron": {
+   "servo": "ES08MA II",
+   "n_on_servo": 2,
+   "area_mm2_each": 2695.6,
+   "r_servo_horn_mm": 6.0,
+   "r_surface_horn_mm": 6.0,
+   "ratio": 0.5,
+   "full_deflection_deg": 20.0,
+   "servo_travel_deg": 40.0,
+   "V_air": 17.0,
+   "H_air_Nm_each": 0.0026432830648271347,
+   "H_water_Nm_each": 0.01826015386981714,
+   "friction_Nm_each": 0.00387157323425,
+   "T_servo_air_Nm": 0.006514856299077135,
+   "T_servo_water_Nm": 0.02213172710406714,
+   "T_servo_avail_Nm": 0.1569064,
+   "margin_air": 24.084399224926365,
+   "margin_water": 7.089659079121998,
+   "slop_pm_deg": 2.159859317102744,
+   "slop_with_ball_links_pm_deg": 0.8229577951308232,
+   "slop_joints_pm_deg": 1.909859317102744,
+   "slop_gear_pm_deg": 0.25,
+   "windup_deg_at_full_air_load": 0.7714437763205411
+  },
+  "flap": {
+   "servo": "ES08MA II",
+   "n_on_servo": 2,
+   "area_mm2_each": 1616.8999999999999,
+   "r_servo_horn_mm": 6.0,
+   "r_surface_horn_mm": 5.0,
+   "ratio": 1.2,
+   "full_deflection_deg": 35.0,
+   "servo_travel_deg": 29.166666666666668,
+   "V_air": 12.0,
+   "H_air_Nm_each": 0.0013052442743173491,
+   "H_water_Nm_each": 0.018254960424461675,
+   "friction_Nm_each": 0.003542783174,
+   "T_servo_air_Nm": 0.011635265875961637,
+   "T_servo_water_Nm": 0.05231458463630802,
+   "T_servo_avail_Nm": 0.1569064,
+   "margin_air": 13.485415947749619,
+   "margin_water": 2.999285975236471,
+   "slop_pm_deg": 3.4647889756541166,
+   "slop_with_ball_links_pm_deg": 1.4594366926962348,
+   "slop_joints_pm_deg": 2.8647889756541165,
+   "slop_gear_pm_deg": 0.6,
+   "windup_deg_at_full_air_load": 0.20508751688422738
+  },
+  "elevator": {
+   "servo": "ES9051",
+   "n_on_servo": 2,
+   "area_mm2_each": 4617.326999999999,
+   "r_servo_horn_mm": 6.0,
+   "r_surface_horn_mm": 8.0,
+   "ratio": 0.75,
+   "full_deflection_deg": 15.0,
+   "servo_travel_deg": 20.0,
+   "V_air": 17.0,
+   "H_air_Nm_each": 0.0034398205710977734,
+   "H_water_Nm_each": 0.0,
+   "friction_Nm_each": 0.0017,
+   "T_servo_air_Nm": 0.00770973085664666,
+   "T_servo_water_Nm": 0.0025499999999999997,
+   "T_servo_avail_Nm": 0.0784532,
+   "margin_air": 10.175867544372768,
+   "margin_water": 30.76596078431373,
+   "slop_pm_deg": 1.4952465548919114,
+   "slop_with_ball_links_pm_deg": 0.8685739664675735,
+   "slop_joints_pm_deg": 0.8952465548919113,
+   "slop_gear_pm_deg": 0.6000000000000001,
+   "windup_deg_at_full_air_load": 0.0
+  },
+  "rudder": {
+   "servo": "ES9051",
+   "n_on_servo": 1,
+   "area_mm2_each": 4306.5,
+   "r_servo_horn_mm": 6.0,
+   "r_surface_horn_mm": 8.0,
+   "ratio": 0.75,
+   "full_deflection_deg": 25.0,
+   "servo_travel_deg": 33.333333333333336,
+   "V_air": 17.0,
+   "H_air_Nm_each": 0.00972308972863,
+   "H_water_Nm_each": 0.0,
+   "friction_Nm_each": 0.0017,
+   "T_servo_air_Nm": 0.0085673172964725,
+   "T_servo_water_Nm": 0.0012749999999999999,
+   "T_servo_avail_Nm": 0.0784532,
+   "margin_air": 9.157265604286916,
+   "margin_water": 61.53192156862746,
+   "slop_pm_deg": 1.4952465548919114,
+   "slop_with_ball_links_pm_deg": 0.8685739664675735,
+   "slop_joints_pm_deg": 0.8952465548919113,
+   "slop_gear_pm_deg": 0.6000000000000001,
+   "windup_deg_at_full_air_load": 0.0
+  }
+ },
+ "aileron_differential": {
+  "servo_travel_deg": 30,
+  "table": [
+   {
+    "beta_bellcrank_deg": 0,
+    "beta_horn_deg": 0,
+    "beta_deg": 0,
+    "up_deg": 14.477512185929925,
+    "down_deg": 14.477512185929925,
+    "ratio_up_down": 1.0
+   },
+   {
+    "beta_bellcrank_deg": 15,
+    "beta_horn_deg": 0,
+    "beta_deg": 15,
+    "up_deg": 16.29927151900355,
+    "down_deg": 13.038580185719171,
+    "ratio_up_down": 1.2500802454592206
+   },
+   {
+    "beta_bellcrank_deg": 15,
+    "beta_horn_deg": 15,
+    "beta_deg": 30,
+    "up_deg": 17.647808347419605,
+    "down_deg": 13.09674552060662,
+    "ratio_up_down": 1.3474957056814056
+   },
+   {
+    "beta_bellcrank_deg": 25,
+    "beta_horn_deg": 0,
+    "beta_deg": 25,
+    "up_deg": 18.39172746568597,
+    "down_deg": 12.003171748797413,
+    "ratio_up_down": 1.5322389657157593
+   },
+   {
+    "beta_bellcrank_deg": 25,
+    "beta_horn_deg": 15,
+    "beta_deg": 40,
+    "up_deg": 20.05280057405638,
+    "down_deg": 12.085068592681205,
+    "ratio_up_down": 1.659303827716831
+   },
+   {
+    "beta_bellcrank_deg": 30,
+    "beta_horn_deg": 15,
+    "beta_deg": 45,
+    "up_deg": 22.179245731339126,
+    "down_deg": 11.502953733585272,
+    "ratio_up_down": 1.928134829107605
+   }
+  ],
+  "curve_25_15": [
+   {
+    "servo_deg": -35,
+    "surface_deg": -13.473375250919952
+   },
+   {
+    "servo_deg": -30,
+    "surface_deg": -12.085068592681205
+   },
+   {
+    "servo_deg": -25,
+    "surface_deg": -10.526252355656217
+   },
+   {
+    "servo_deg": -20,
+    "surface_deg": -8.791777701472382
+   },
+   {
+    "servo_deg": -15,
+    "surface_deg": -6.876953559845446
+   },
+   {
+    "servo_deg": -10,
+    "surface_deg": -4.7771077165004
+   },
+   {
+    "servo_deg": -5,
+    "surface_deg": -2.486994944144662
+   },
+   {
+    "servo_deg": 0,
+    "surface_deg": 0.0
+   },
+   {
+    "servo_deg": 5,
+    "surface_deg": 2.6929669439566384
+   },
+   {
+    "servo_deg": 10,
+    "surface_deg": 5.605077444289289
+   },
+   {
+    "servo_deg": 15,
+    "surface_deg": 8.756072404644804
+   },
+   {
+    "servo_deg": 20,
+    "surface_deg": 12.176400129406678
+   },
+   {
+    "servo_deg": 25,
+    "surface_deg": 15.914700600094795
+   },
+   {
+    "servo_deg": 30,
+    "surface_deg": 20.05280057405638
+   },
+   {
+    "servo_deg": 35,
+    "surface_deg": 24.74013733892622
+   }
+  ],
+  "recommend": "bellcrank skew 25 deg + horn offset 15 deg -> about +20 / -12 deg (1.66:1) at +/-30 deg servo; trim end-points on the TX"
+ },
+ "flap_curve": [
+  {
+   "servo_deg": 0,
+   "surface_deg": 0.0
+  },
+  {
+   "servo_deg": 5,
+   "surface_deg": 6.003366129846919
+  },
+  {
+   "servo_deg": 10,
+   "surface_deg": 12.027304876037336
+  },
+  {
+   "servo_deg": 15,
+   "surface_deg": 18.09435948798007
+  },
+  {
+   "servo_deg": 20,
+   "surface_deg": 24.231483406220974
+  },
+  {
+   "servo_deg": 25,
+   "surface_deg": 30.4736408983812
+  },
+  {
+   "servo_deg": 30,
+   "surface_deg": 36.86989764584401
+  }
+ ],
+ "rod_buckling_N": {
+  "vertical_40mm": 125.57542055521424,
+  "lateral_36mm": 155.03138340149906,
+  "elevator_free_20mm": 502.30168222085695
+ }
+}

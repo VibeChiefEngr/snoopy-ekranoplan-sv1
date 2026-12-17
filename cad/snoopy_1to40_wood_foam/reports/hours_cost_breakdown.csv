@@ -1,0 +1,58 @@
+config,kind,item,low,high
+A,hands-on h,"print prep, cleanup, pins, glue, sanding",12,12
+A,hands-on h,systems install + linkages,8,8
+A,laser h (attended),rib/former cutting,0.0,0.0
+A,printer h (unattended),all printed parts,101,101
+A,USD,eSUN ePLA-LW 1 kg x 2 (v6 BOM),58,74
+A,USD,PETG (on hand),2,2
+B,hands-on h,"wing pair: ribs on the board, spar, bottom sheet, D-box, caps, LE, glass bottom, film, controls",14,14
+B,hands-on h,tailplane + elevators,5,5
+B,hands-on h,fin box + rudder,3,3
+B,hands-on h,"hull: former/keel jig, Depron planking, sanding",11,11
+B,hands-on h,"hull: glass + fill + sand, hatch frames, nose-module bond",9,9
+B,hands-on h,"XPS floats: cut, shape, glass",3,3
+B,hands-on h,systems install in a new layout (battery over the wing),10,10
+B,laser h (attended),rib/former cutting,5.2,5.2
+B,printer h (unattended),all printed parts,14,14
+B,USD,"Depron 6 mm, 2 x 1 m2 sheets (n/a each, RCLeo) + oversize shipping",40,60
+B,USD,balsa 1/16 x 4 x 36 x 12 (n/a-5 each),36,60
+B,USD,balsa 3/32 + 1/8 sheet x 4 (controls),16,24
+B,USD,"balsa/spruce sticks (LE, longerons, caps)",10,15
+B,USD,lite ply 3 mm 600x400 x 2 (n/a) + 1.5 mm birch ply,15,20
+B,USD,"0.75 oz glass, 2 sq yd (n/a each, Radical RC)",30,35
+B,USD,Z-Poxy finishing resin 12 oz (n/a-30),25,30
+B,USD,Oralight 2 m roll (~GBP 25) or UltraCote Lite,20,35
+B,USD,"glues: aliphatic, foam-safe CA, UHU Por, 5-min epoxy",20,30
+B,USD,"XPS offcut (floats, tailcone)",0,15
+B,USD,LW-PLA/PETG for the printed bits (~0.15 kg),5,8
+B,USD,"blades, sandpaper, pins, tape",10,15
+C,hands-on h,"v6 hull + tail print prep, cleanup, glue",10,10
+C,hands-on h,wing pair (as B),14,14
+C,hands-on h,XPS floats,3,3
+C,hands-on h,systems install + linkages,8,8
+C,laser h (attended),rib/former cutting,0.6,0.6
+C,printer h (unattended),all printed parts,65,65
+C,USD,eSUN ePLA-LW 1 kg x 1 (hull + tail ~0.6 kg),29,37
+C,USD,balsa sheet x 9 + sticks,35,55
+C,USD,lite ply + 1.5 mm ply,10,15
+C,USD,0.75 oz glass 1 sq yd,15,17
+C,USD,Z-Poxy finishing resin 12 oz,25,30
+C,USD,Oralight 2 m roll,20,35
+C,USD,glues,15,20
+C,USD,XPS offcut,0,15
+D,hands-on h,"v6 hull print prep, cleanup, glue",9,9
+D,hands-on h,wing pair (as B),14,14
+D,hands-on h,tailplane + elevators + rudder,6,6
+D,hands-on h,XPS floats,3,3
+D,hands-on h,systems install + linkages,8,8
+D,hands-on h,tail lead + CG trim,0.5,0.5
+D,laser h (attended),rib/former cutting,0.9,0.9
+D,printer h (unattended),all printed parts,56,56
+D,USD,eSUN ePLA-LW 1 kg x 1,29,37
+D,USD,balsa sheet x 12 + sticks,45,70
+D,USD,lite ply + 1.5 mm ply,10,15
+D,USD,0.75 oz glass 1 sq yd,15,17
+D,USD,Z-Poxy finishing resin 12 oz,25,30
+D,USD,Oralight 2 m roll,20,35
+D,USD,glues,15,20
+D,USD,XPS offcut,0,15

@@ -1,0 +1,151 @@
+{
+  "sheet_mm": [
+    300.0,
+    200.0
+  ],
+  "units": "mm",
+  "kerf_comp_mm": 0.0,
+  "stations": [
+    {
+      "name": "H1",
+      "x": 225.0,
+      "tag": "H1  x225",
+      "note": "15 mm fwd of H1/H2 joint",
+      "beam": 89.25,
+      "z_keel": -4.326,
+      "width": 96.45,
+      "height": 82.326
+    },
+    {
+      "name": "H2-fwd",
+      "x": 255.0,
+      "tag": "H2  x255",
+      "note": "15 mm aft of H1/H2 joint",
+      "beam": 89.25,
+      "z_keel": -5.766,
+      "width": 96.45,
+      "height": 83.76599999999999
+    },
+    {
+      "name": "H2-aft",
+      "x": 441.0,
+      "tag": "H2  x441",
+      "note": "15 mm fwd of H2/H3 joint",
+      "beam": 89.25,
+      "z_keel": -11.963855421686747,
+      "width": 96.45,
+      "height": 89.96385542168674
+    }
+  ],
+  "saddle_infos": [
+    {
+      "x": 225.0,
+      "yL": -44.625,
+      "yR": 44.625,
+      "beam": 89.25,
+      "z_keel": -4.326,
+      "width": 96.45,
+      "height": 82.326,
+      "z_bot": -12.326,
+      "z_sup": 58.0,
+      "name": "H1",
+      "tag": "H1  x225",
+      "note": "15 mm fwd of H1/H2 joint",
+      "placed_bounds": [
+        2.3249999999999886,
+        49.49999999999999,
+        98.77499999999999,
+        131.826
+      ]
+    },
+    {
+      "x": 255.0,
+      "yL": -44.625,
+      "yR": 44.625,
+      "beam": 89.25,
+      "z_keel": -5.766,
+      "width": 96.45,
+      "height": 83.76599999999999,
+      "z_bot": -13.766,
+      "z_sup": 58.0,
+      "name": "H2-fwd",
+      "tag": "H2  x255",
+      "note": "15 mm aft of H1/H2 joint",
+      "placed_bounds": [
+        101.775,
+        49.49999999999999,
+        198.225,
+        133.266
+      ]
+    },
+    {
+      "x": 441.0,
+      "yL": -44.625,
+      "yR": 44.625,
+      "beam": 89.25,
+      "z_keel": -11.963855421686747,
+      "width": 96.45,
+      "height": 89.96385542168674,
+      "z_bot": -19.963855421686745,
+      "z_sup": 58.0,
+      "name": "H2-aft",
+      "tag": "H2  x441",
+      "note": "15 mm fwd of H2/H3 joint",
+      "placed_bounds": [
+        201.225,
+        49.5,
+        297.675,
+        139.46385542168673
+      ]
+    }
+  ],
+  "rail": {
+    "length": 252.0,
+    "width": 16.0,
+    "slot_w_drawn": 3.2,
+    "slot_l": 22.4,
+    "slot_spacing_mm": [
+      0.0,
+      30.0,
+      216.0
+    ],
+    "tab_gap": 40.0,
+    "n_rails": 2
+  },
+  "coupons": {
+    "squares_mm": 20.0,
+    "ladder": "10 slices of 2.00 mm in a 20 mm block; kerf=(20-stack)/10",
+    "comb_mm": [
+      2.8,
+      2.9,
+      3.0,
+      3.1,
+      3.2,
+      3.3,
+      3.4
+    ]
+  },
+  "power_grid": {
+    "power_pct": [
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "speed_mm_per_min": [
+      150,
+      200,
+      250,
+      300,
+      350
+    ],
+    "square_mm": 6.0
+  },
+  "how_to_read": {
+    "square": "kerf = 20.00 \u2212 measured side (average 2-3 places, both squares)",
+    "ladder": "stack all 10 slices on edge; kerf = (20 \u2212 stack width) / 10",
+    "comb": "tightest notch that accepts 3 mm ply with finger pressure; physical notch = label \u2212 kerf",
+    "grid": "the slowest/lowest-power square that falls free with a clean edge is your starting cut"
+  }
+}

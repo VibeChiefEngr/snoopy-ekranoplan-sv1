@@ -1,0 +1,4 @@
+[   1.0s]   dropped 728 sliver faces from snoopy_1to40_T0c_nacelle_cr2805_PRINT_firewall-down_centered_v65.stl
+T0c_nacelle_cr2805_v65 [38.25, 41.25, 187.95] vol 28.071 watertight True valid True
+PETG_tof_frame_v65 [36.0, 16.6, 3.8] vol 0.708 watertight True valid True
+STL DONE

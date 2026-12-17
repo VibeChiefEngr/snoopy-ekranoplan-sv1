@@ -1,0 +1,59 @@
+{
+  "source": "dyad",
+  "servo": {
+    "model": "EMAX ES08MA II",
+    "supply_v": 5.0,
+    "no_load_speed_s_per_60deg": 0.1167,
+    "stall_torque_kgfcm": 1.667,
+    "small_signal_lag_s": 0.01699,
+    "update_hz": 50,
+    "deadband_deg": 0.2,
+    "linkage_efficiency": 0.85
+  },
+  "surfaces": {
+    "aileron": {
+      "travel_deg": 25,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "bw_hz": 8.77,
+      "torque_sf_16": 4.62
+    },
+    "flap": {
+      "travel_deg": 30,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "bw_hz": 7.73,
+      "torque_sf_16": 4.6
+    },
+    "elevator": {
+      "travel_deg": 25,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "bw_hz": 9.37,
+      "torque_sf_16": 1.81
+    },
+    "rudder": {
+      "travel_deg": 25,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "bw_hz": 8.76,
+      "torque_sf_16": 3.33
+    }
+  },
+  "surfaces_S337": {
+    "aileron": {
+      "travel_deg": 25,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "bw_hz": 8.58,
+      "torque_sf_16": 6.18
+    },
+    "flap": {
+      "travel_deg": 30,
+      "Ch_delta": 0.9,
+      "Ch_alpha": 0.45,
+      "bw_hz": 8.09,
+      "torque_sf_16": 3.06
+    }
+  }
+}

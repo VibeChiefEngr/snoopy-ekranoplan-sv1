@@ -1,0 +1,18 @@
+case,window_lo_flap_mm,window_hi_aileron_mm,width_mm,S337_inside,S337_R2_travel_pct,S337_dCL30_free,max_edge_shift_mm,note
+baseline,328,353,25,True,45.1,0.172,0,"VLM*0.8 derivs, 1 m/s gust, V=10, spring VLM, dCL>=0.164, 50% travel"
+gust 2.0 m/s,328,274,-54,False,104.1,0.172,79,strong turbulence
+Cl_da x0.7 (viscous/tip loss worse),328,285,-43,False,64.4,0.172,68,ETA_D 0.8 -> 0.56
+dCL target 0.12 (V_LO gain 4%),278,353,75,True,45.1,0.172,50,
+hold bank 0 deg (no spring credit),328,305,-23,False,59.1,0.172,48,worst case: gust at wings-level
+Cl_da x1.8 (= 2-D strip upper bound),328,400,72,True,25.0,0.172,47,ETA_D 0.8 + ignoring 3-D loss
+gust 0.5 m/s,328,400,72,True,15.5,0.172,47,
+"flap CL_df x0.8 (strip-vs-VLM spread, flap eta)",375,353,-22,False,45.1,0.137,47,
+dCL target 0.20 (V_LO gain 7%),369,353,-16,False,45.1,0.172,41,
+travel limit 40 %,328,315,-13,False,45.1,0.172,38,
+Cl_da x1.3,328,387,59,True,34.7,0.172,34,
+flap CL_df x1.2,297,353,56,True,45.1,0.206,31,
+V=13 m/s (cruise) instead of 10,328,379,51,True,37.2,0.172,26,
+travel limit 60 % instead of 50 %,328,378,50,True,45.1,0.172,25,
+flap deflection 25 deg instead of 30,348,353,5,False,45.1,0.155,20,linkage/torque limited
+roll spring x0.7,328,339,11,True,49.3,0.172,14,GE roll-spring uncertainty
+roll spring x1.3,328,367,39,True,40.9,0.172,14,

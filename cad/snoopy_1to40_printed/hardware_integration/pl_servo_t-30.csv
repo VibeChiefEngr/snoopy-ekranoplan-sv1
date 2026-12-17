@@ -1,0 +1,14 @@
+instance,part,x,y,z,rx,ry,rz,anchor,group,color,mass_g,density,explode_x,explode_y,explode_z
+H4a_servo_bay,../shop_next/hull_v6_parts/H4a_servo_bay.step,0,0,0,0,0,0,origin,airframe,#d8d8d8,,1.24,0,0,0
+PETG_horn_aileron_L,../exports_semi/step/snoopy_1to40_printed_semi_PETG_horn_aileron_L.step,0,0,0,0,0,0,origin,PETG_horn_aileron_L,#ff9a3c,,1.27,0,0,0
+PETG_horn_aileron_R,../exports_semi/step/snoopy_1to40_printed_semi_PETG_horn_aileron_R.step,0,0,0,0,0,0,origin,PETG_horn_aileron_R,#ff9a3c,,1.27,0,0,0
+PETG_horn_flap_L_v6,v6_parts/PETG_horn_flap_L_v6.step,0,0,0,0,0,0,origin,PETG_horn_flap_L_v6,#ff9a3c,,1.27,0,0,0
+PETG_horn_flap_R_v6,v6_parts/PETG_horn_flap_R_v6.step,0,0,0,0,0,0,origin,PETG_horn_flap_R_v6,#ff9a3c,,1.27,0,0,0
+SERVO_aileron,vendor_step/modeled/emax_es08ma2_servo.step,734.85,-29.0,55.0,-90,0,0,origin,SERVO_aileron,#1a1a1a,12.9,,0,0,0
+SERVO_aileron_horn,v6_parts/link/horn_2arm_r10.step,729.1,-29.0,55.0,-90,-30,0,-5.75:0:0,SERVO_aileron,#f0f0f0,0.6,,0,0,0
+SERVO_flap,vendor_step/modeled/emax_es08ma2_servo.step,710.25,29.0,55.0,-90,0,180,origin,SERVO_flap,#1a1a1a,12.9,,0,0,0
+SERVO_flap_horn,v6_parts/link/horn_1arm_r13.step,716.0,29.0,55.0,-90,-30,180,-5.75:0:0,SERVO_flap,#f0f0f0,0.6,,0,0,0
+PUSHROD_aileron_L,v6_parts/link/PUSHROD_aileron_L_t-30.step,0,0,0,0,0,0,origin,rod_aileron_L,#b0b0b0,0.6,,0,0,0
+PUSHROD_aileron_R,v6_parts/link/PUSHROD_aileron_R_t-30.step,0,0,0,0,0,0,origin,rod_aileron_R,#b0b0b0,0.6,,0,0,0
+PUSHROD_flap_L,v6_parts/link/PUSHROD_flap_L_t-30.step,0,0,0,0,0,0,origin,rod_flap_L,#b0b0b0,0.6,,0,0,0
+PUSHROD_flap_R,v6_parts/link/PUSHROD_flap_R_t-30.step,0,0,0,0,0,0,origin,rod_flap_R,#b0b0b0,0.6,,0,0,0

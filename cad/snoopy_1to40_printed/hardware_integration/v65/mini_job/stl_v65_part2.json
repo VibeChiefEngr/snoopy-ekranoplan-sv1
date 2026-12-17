@@ -1,0 +1,42 @@
+[
+ {
+  "name": "T0c_nacelle_cr2805_v65",
+  "stl": "snoopy_1to40_T0c_nacelle_cr2805_PRINT_firewall-down_centered_v65.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   38.25,
+   41.25,
+   187.95
+  ],
+  "zmin": -1.926481359081577e-15,
+  "vol_cm3": 28.071
+ },
+ {
+  "name": "PETG_tof_frame_v65",
+  "stl": "snoopy_1to40_PETG_tof_frame_PRINT_flange-down_centered_v65.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   36.0,
+   16.6,
+   3.8
+  ],
+  "zmin": 0.0,
+  "vol_cm3": 0.708
+ }
+]

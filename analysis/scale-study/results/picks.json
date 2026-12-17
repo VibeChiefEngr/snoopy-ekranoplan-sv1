@@ -1,0 +1,105 @@
+{
+ "picks": {
+  "30": {
+   "tail": "CR2816+8x6E",
+   "edf": "XFly50",
+   "batt": "4S3300",
+   "servo": "SavoxKST",
+   "av": "full",
+   "nserv": 9,
+   "perception": true
+  },
+  "36": {
+   "tail": "CR2805+7x5E",
+   "edf": "AEO30",
+   "batt": "3S1500",
+   "servo": "ES08MAII",
+   "av": "micro",
+   "nserv": 9,
+   "perception": false
+  },
+  "40": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S850",
+   "servo": "ES08MAII",
+   "av": "micro",
+   "nserv": 9,
+   "perception": false
+  },
+  "45": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S2200",
+   "servo": "ES08MAII",
+   "av": "compact",
+   "nserv": 9,
+   "perception": false
+  },
+  "48": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S2200",
+   "servo": "ES9051",
+   "av": "compact",
+   "nserv": 9,
+   "perception": false
+  },
+  "50": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S2200",
+   "servo": "ES9051",
+   "av": "compact",
+   "nserv": 7,
+   "perception": false
+  },
+  "55": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S2200",
+   "servo": "ES9051",
+   "av": "compact",
+   "nserv": 7,
+   "perception": false
+  },
+  "60": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S1500",
+   "servo": "ES9051",
+   "av": "compact",
+   "nserv": 7,
+   "perception": false
+  },
+  "64": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S850",
+   "servo": "ES9051",
+   "av": "compact",
+   "nserv": 7,
+   "perception": false
+  },
+  "72": {
+   "tail": "CR2805+6x4E",
+   "edf": "AEO30",
+   "batt": "3S850",
+   "servo": "ES9051",
+   "av": "micro",
+   "nserv": 7,
+   "perception": false
+  }
+ },
+ "req": {
+  "TW_min": 0.7,
+  "hump_margin_min": 2.0,
+  "hump_tail_only_min": 1.1,
+  "cruise_margin_min": 2.0,
+  "endur_min": 12.0,
+  "C_use": 0.8,
+  "servo_torque_sf": 3.0,
+  "I_peak_small": 60.0
+ },
+ "wire_k": 1.8301682657354823
+}

@@ -1,0 +1,5 @@
+cells,V_loaded,V_full,I_takeoff_PAR50_A,I_takeoff_full_A,I_cruise_A,connector,wire_awg,hardware
+2,7.15,8.4,34.1,61.6,4.36,XT90,12,"QX-Motor 30 mm QF1611-14000Kv is 2S-only (215 g, 19.3 A each @7.4 V - ideal-condition data); CR2805 on 2S needs 9x4.7/8x6 props (Himax: uncommon, not sold as combo) = 2.4x scale prop"
+3,10.7,12.6,22.7,41.1,2.9,XT60,14,PICK: CR2805-1430 combo is 3S; AEO 30 mm 8000Kv and XFly 40 mm both rated 3S; CNHL 3S packs fit the sled
+4,14.3,16.8,17,30.8,2.18,XT60,16,"XFly 40 mm is 3-4S, but CR2805 is 2-3S only -> needs a different tail motor (not in catalog); 4S packs ~35-37 mm thick"
+6,21.5,25.2,11.4,20.5,1.45,XT30 ok (est. rule: <= 25 A peak),16,no 30-40 mm EDF or 28-size contra in the catalog rated 6S; 6S packs too long/thick for a 50 mm sled; not practical at 1:60

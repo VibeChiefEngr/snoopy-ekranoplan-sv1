@@ -1,0 +1,62 @@
+{
+ "stage": "trim_stab",
+ "status": "ok",
+ "metrics": {
+  "static_margin_85mm": 0.4543,
+  "np_pct_mac_85mm": 90.43,
+  "trim_alpha_deg_85mm": 3.25,
+  "trim_de_deg_85mm": 2.47,
+  "static_margin_hc0.2": 0.389,
+  "np_pct_mac_hc0.2": 83.9,
+  "trim_alpha_deg_hc0.2": 2.37,
+  "trim_de_deg_hc0.2": 3.88,
+  "static_margin_hc0.3": 0.4623,
+  "np_pct_mac_hc0.3": 91.23,
+  "trim_alpha_deg_hc0.3": 3.1,
+  "trim_de_deg_hc0.3": 2.61,
+  "static_margin_hc0.5": 0.429,
+  "np_pct_mac_hc0.5": 87.9,
+  "trim_alpha_deg_hc0.5": 3.71,
+  "trim_de_deg_hc0.5": 2.09,
+  "trim_de_frac_of_travel_85mm": 0.099,
+  "trim_alpha_to_stall_deg_85mm": 8.05,
+  "trim_thrust_req_N_85mm": 1.536,
+  "trim_thrust_margin_85mm": 4.36,
+  "nose_up_alpha_at_full_up_de_deg": 22.33,
+  "nose_up_alpha_margin_vs_trim_deg": 19.08,
+  "roll_rate_ss_full_aileron_dps": 213.8,
+  "aileron_authority_ratio": 2.06,
+  "aileron_req_Cl_da_50pct": 0.0971,
+  "rudder_crosswind_beta_deg": 12.5
+ },
+ "notes": [],
+ "trim_full": {
+  "10.0": {
+   "V": 10.0,
+   "CL": 1.1423599608903978,
+   "alpha_deg": 8.385946653892974,
+   "de_deg": -5.732962392811946,
+   "CD": 0.0903723061193758,
+   "T_req_N": 1.3780706053790752,
+   "Cm_thr": -0.08645847255443416
+  },
+  "12.5": {
+   "V": 12.5,
+   "CL": 0.7311103749698545,
+   "alpha_deg": 3.2491341945418206,
+   "de_deg": 2.468879185400028,
+   "CD": 0.06447176431050278,
+   "T_req_N": 1.5361219169404468,
+   "Cm_thr": -0.061679628467292816
+  },
+  "13.0": {
+   "V": 13.0,
+   "CL": 0.6759526395801171,
+   "alpha_deg": 2.56373804526891,
+   "de_deg": 3.5368621723300917,
+   "CD": 0.06186274959261341,
+   "T_req_N": 1.5942338571114223,
+   "Cm_thr": -0.05918360466235873
+  }
+ }
+}

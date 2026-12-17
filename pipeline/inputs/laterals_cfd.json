@@ -1,0 +1,11 @@
+{
+  "_note": "As-built v6.7 tail lateral-directional derivatives [OpenFOAM], per radian. Source: analysis/sideslip_2026-12-06/REPORT.md (finished 2026-12-07 01:45 ET). Condition: 13 m/s, h_w 85 mm, alpha 3.0 deg, moving ground, one-sided derivative (beta +5 deg minus beta 0), last 100 of 650 iterations, 5.8 M cells, ref S 0.2490 m2, b 1.0395 m, moments about the v6.7 45 % MAC CG (mesh CG 0.634 m). These REPLACE the VLM values (and the old Cn_b = 0.05 what-if) as the pipeline model of record; VLM is kept as *_vlm for comparison. Sensitivity band for Cn_b: 0.08-0.13 [JUDGMENT: single mesh, no grid-convergence, one-sided 0/+5 deg].",
+  "source": "openfoam",
+  "tag": "[OpenFOAM]",
+  "report": "analysis/sideslip_2026-12-06/REPORT.md",
+  "condition": {"V_mps": 13.0, "h_w_m": 0.085, "alpha_deg": 3.0, "method": "one-sided +5 deg"},
+  "Cn_b": 0.104,
+  "Cl_b": -0.097,
+  "CY_b": -0.737,
+  "Cn_b_band": [0.08, 0.13]
+}

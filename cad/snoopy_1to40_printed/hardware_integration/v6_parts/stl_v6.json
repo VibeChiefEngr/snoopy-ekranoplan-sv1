@@ -1,0 +1,502 @@
+[
+ {
+  "name": "T1L_tailplane_inboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T1L_tailplane_inboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   223.46,
+   25.29,
+   120.53
+  ],
+  "zmin": 1.0000059091908042e-07,
+  "vol_cm3": 24.752
+ },
+ {
+  "name": "T1R_tailplane_inboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T1R_tailplane_inboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   223.46,
+   25.29,
+   120.53
+  ],
+  "zmin": 1.0000000116860974e-07,
+  "vol_cm3": 24.752
+ },
+ {
+  "name": "T2L_tailplane_middle",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T2L_tailplane_middle_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   190.69,
+   20.33,
+   120.83
+  ],
+  "zmin": 1.0000024985856726e-07,
+  "vol_cm3": 16.671
+ },
+ {
+  "name": "T2R_tailplane_middle",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T2R_tailplane_middle_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   190.69,
+   20.33,
+   120.83
+  ],
+  "zmin": 9.999999406318238e-08,
+  "vol_cm3": 16.671
+ },
+ {
+  "name": "T3L_tailplane_outboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T3L_tailplane_outboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   157.61,
+   15.37,
+   120.83
+  ],
+  "zmin": 1.0000024985856726e-07,
+  "vol_cm3": 9.026
+ },
+ {
+  "name": "T3R_tailplane_outboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T3R_tailplane_outboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   157.61,
+   15.37,
+   120.83
+  ],
+  "zmin": 1.0000013617172954e-07,
+  "vol_cm3": 9.026
+ },
+ {
+  "name": "W1L_wing_inboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_W1L_wing_inboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "zmin": 1.0000048433767006e-07,
+  "vol_cm3": 137.485
+ },
+ {
+  "name": "W1R_wing_inboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_W1R_wing_inboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "zmin": 1.000000580120286e-07,
+  "vol_cm3": 137.485
+ },
+ {
+  "name": "W2L_wing_outboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_W2L_wing_outboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   223.04,
+   33.13,
+   248.0
+  ],
+  "zmin": 1.0001969030781765e-07,
+  "vol_cm3": 105.334
+ },
+ {
+  "name": "W2R_wing_outboard",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_W2R_wing_outboard_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LW-PLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   223.04,
+   33.13,
+   248.0
+  ],
+  "zmin": 1.0001969030781765e-07,
+  "vol_cm3": 105.334
+ },
+ {
+  "name": "T0_fin_lower",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T0_fin_lower_PRINT_root-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "LWPLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   240.3,
+   21.59,
+   83.51
+  ],
+  "zmin": 9.999999406318238e-08,
+  "vol_cm3": 38.032
+ },
+ {
+  "name": "T0_fin_upper",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T0_fin_upper_PRINT_bulkhead-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "LWPLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   237.22,
+   23.68,
+   69.51
+  ],
+  "zmin": 0.0,
+  "vol_cm3": 38.463
+ },
+ {
+  "name": "T0b_stub_pylon",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T0b_stub_pylon_PRINT_fin-face-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "LWPLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   206.03,
+   36.0,
+   31.62
+  ],
+  "zmin": 1.000001930151484e-07,
+  "vol_cm3": 23.892
+ },
+ {
+  "name": "T0c_nacelle_cr2805",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_T0c_nacelle_cr2805_PRINT_rear-face-down_centered_v6.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "material": "LWPLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   38.25,
+   41.25,
+   187.95
+  ],
+  "zmin": -1.926481359081577e-15,
+  "vol_cm3": 24.021
+ },
+ {
+  "name": "FAIRING_rudder_servo",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_FAIRING_rudder_servo_PRINT_base-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "LWPLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   37.0,
+   16.2,
+   12.61
+  ],
+  "zmin": 9.999999406318238e-08,
+  "vol_cm3": 1.027
+ },
+ {
+  "name": "FAIRING_elevator_servo",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_FAIRING_elevator_servo_PRINT_base-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "LWPLA",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   37.0,
+   16.2,
+   12.62
+  ],
+  "zmin": 1.0000000116860974e-07,
+  "vol_cm3": 1.031
+ },
+ {
+  "name": "PETG_tray_xt60",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_tray_xt60_PRINT_floor-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   190.0,
+   54.0,
+   18.0
+  ],
+  "zmin": 1.0000000116860974e-07,
+  "vol_cm3": 24.089
+ },
+ {
+  "name": "PETG_battery_shoe",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_battery_shoe_PRINT_floor-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   102.0,
+   40.2,
+   58.0
+  ],
+  "zmin": 0.0,
+  "vol_cm3": 11.247
+ },
+ {
+  "name": "PETG_gps_shelf",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_gps_shelf_PRINT_flat_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   24.0,
+   81.57,
+   2.0
+  ],
+  "zmin": 1.0000002248489182e-07,
+  "vol_cm3": 3.664
+ },
+ {
+  "name": "PETG_camera_cradle_thumb",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_camera_cradle_thumb_PRINT_rim-down_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   -1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   58.0,
+   23.0,
+   10.66
+  ],
+  "zmin": 9.999999406318238e-08,
+  "vol_cm3": 4.574
+ },
+ {
+  "name": "PETG_horn_flap_L",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_horn_flap_L_PRINT_side-down_centered_v6.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   20.7,
+   9.4,
+   5.0
+  ],
+  "zmin": 1.0000000116860974e-07,
+  "vol_cm3": 0.507
+ },
+ {
+  "name": "PETG_horn_flap_R",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_PETG_horn_flap_R_PRINT_side-down_centered_v6.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   20.7,
+   9.4,
+   5.0
+  ],
+  "zmin": 1.0000000116860974e-07,
+  "vol_cm3": 0.507
+ },
+ {
+  "name": "BALLAST_POD_nose",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_BALLAST_POD_nose_PRINT_closed-end-down_centered_v6.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   31.7,
+   24.0,
+   32.0
+  ],
+  "zmin": -1.3322676295501878e-15,
+  "vol_cm3": 4.268
+ },
+ {
+  "name": "BALLAST_POD_cap",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_BALLAST_POD_cap_PRINT_flange-down_centered_v6.stl",
+  "up": [
+   -1,
+   0,
+   0
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   24.0,
+   24.0,
+   4.2
+  ],
+  "zmin": -1.3322676295501878e-15,
+  "vol_cm3": 1.533
+ },
+ {
+  "name": "TAILKIT_shim_washer_0p5",
+  "stl": "<repo>/cad/snoopy_1to40_printed/exports_semi/stl_print/snoopy_1to40_TAILKIT_shim_washer_0p5_PRINT_flat_centered_v6.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "material": "PETG",
+  "valid": true,
+  "n_solids": 1,
+  "watertight": true,
+  "extents": [
+   10.0,
+   10.0,
+   0.5
+  ],
+  "zmin": 0.0,
+  "vol_cm3": 0.035
+ }
+]

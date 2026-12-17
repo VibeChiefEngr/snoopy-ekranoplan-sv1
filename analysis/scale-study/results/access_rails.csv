@@ -1,0 +1,11 @@
+scale,B_mm,B_int_mm,tray_w_mm,hatch_w_mm,box_h_fwd_mm,box_h_ctr_mm,rail_wxh,rail_pitch_buttline_mm,wl_rail_z_mm,hand_entry,two_finger,ark4in1_on_sled,xt60_pinch_in_joint,joint_screws
+30,119,116.6,106.8,95.2,100,94,6.0x4.0,112.6,"(25.0, 70.0)",True,True,True,True,"internal flanges, reach by hand"
+36,99.17,97.17,88.7,79.33,83.33,78.33,5.0x3.3,93.83,"(20.833333333333336, 58.333333333333336)",True,True,True,True,"internal flanges, reach by hand"
+40,89.25,87.25,79.45,71.4,75,70.5,4.5x3.0,84.25,"(18.75, 52.5)",True,True,True,True,"internal flanges, reach by hand"
+45,79.33,77.33,70.2,63.47,66.67,62.67,4.0x2.7,74.67,"(16.666666666666664, 46.66666666666666)",True,True,True,True,"internal flanges, reach by hand"
+48,74.38,72.38,65.58,59.5,62.5,58.75,3.8x2.5,69.88,"(15.625, 43.75)",False,True,True,True,"radial M2 screws from outside (flush, underside)"
+50,71.4,69.4,62.6,57.12,60,56.4,3.6x2.5,66.9,"(15.0, 42.0)",False,True,True,True,"radial M2 screws from outside (flush, underside)"
+55,64.91,62.91,56.11,51.93,54.55,51.27,3.3x2.5,60.41,"(13.636363636363635, 38.18181818181817)",False,True,True,True,"radial M2 screws from outside (flush, underside)"
+60,59.5,57.5,50.7,47.6,50,47,3.0x2.5,55,"(12.5, 35.0)",False,True,True,True,"radial M2 screws from outside (flush, underside)"
+64,55.78,53.78,46.98,44.62,46.88,44.06,3.0x2.5,51.28,"(11.71875, 32.8125)",False,True,True,True,"radial M2 screws from outside (flush, underside)"
+72,49.58,47.58,40.78,39.58,41.67,39.17,3.0x2.5,45.08,"(10.416666666666668, 29.166666666666668)",False,False,False,True,"radial M2 screws from outside (flush, underside)"

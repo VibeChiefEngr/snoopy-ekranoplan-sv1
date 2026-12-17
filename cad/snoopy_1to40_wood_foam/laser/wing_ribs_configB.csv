@@ -1,0 +1,12 @@
+name,station_mm,chord_mm,thickness_scale,qty,sheet_thickness_mm,airfoil,n1_x,n1_w,n1_d,n1_side,n2_x,n2_w,n2_d,n2_side,n3_x,n3_w,n3_d,n3_side
+WR0,49.6,280.4,0.9185,2,3.0,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8618,1.7,6.9,hole,,,,
+WR1,96.3,271.3,0.9157,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8572,1.7,6.9,hole,,,,
+WR2,143.0,262.2,0.9128,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8522,1.7,6.9,hole,,,,
+WR3,189.8,253.1,0.9097,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8469,1.7,6.8,hole,,,,
+WR4,236.5,244.0,0.9063,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8412,1.7,6.8,hole,,,,
+WR5,283.2,235.0,0.9027,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8351,1.7,6.7,hole,,,,
+WR6,329.9,225.9,0.8988,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8285,1.7,6.6,hole,,,,
+WR7,376.6,216.8,0.8946,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,8.3,,round,0.8213,1.7,6.6,hole,,,,
+WR8,423.3,207.7,0.89,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,3.2,8.0,top,0.8135,1.7,6.5,hole,,,,
+WR9,470.0,198.7,0.8849,2,1.6,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,3.2,8.0,top,0.8049,1.7,6.4,hole,,,,
+WR10,516.8,189.6,0.8794,2,1.5,<repo>/cad/snoopy_1to40_wood_foam/laser/clarky14_flat_v6.dat,0.28,3.2,8.0,top,0.7956,1.7,6.4,hole,,,,

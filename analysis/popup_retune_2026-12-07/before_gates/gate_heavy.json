@@ -1,0 +1,69 @@
+{
+ "tier": "heavy",
+ "status": "FAIL",
+ "fails": 1,
+ "warns": 0,
+ "rows": [
+  {
+   "id": "sitl_done",
+   "tier": "heavy",
+   "metric": "sitl_all_completed",
+   "op": "==",
+   "value": true,
+   "severity": "fail",
+   "desc": "all 5 SITL turns complete the 180 deg",
+   "actual": false,
+   "result": "FAIL"
+  },
+  {
+   "id": "sitl_gap_fail",
+   "tier": "heavy",
+   "metric": "sitl_min_float_gap_mm",
+   "op": ">=",
+   "value": 25.0,
+   "severity": "fail",
+   "desc": "SITL min float gap >= 25 mm (hard)",
+   "actual": 30.3,
+   "result": "PASS"
+  },
+  {
+   "id": "sitl_gap",
+   "tier": "heavy",
+   "metric": "sitl_min_float_gap_mm",
+   "op": ">=",
+   "value": 30.0,
+   "severity": "warn",
+   "desc": "SITL min float gap >= 30 mm (design margin)",
+   "actual": 30.3,
+   "result": "PASS"
+  },
+  {
+   "id": "sitl_w4",
+   "tier": "heavy",
+   "metric": "sitl_tsc4_width_over_ref",
+   "op": "between",
+   "value": [
+    0.8,
+    1.25
+   ],
+   "severity": "warn",
+   "desc": "20 deg turn width within 25 % of the 2026-12-06 SITL reference",
+   "actual": null,
+   "result": "n/a"
+  },
+  {
+   "id": "sitl_w5",
+   "tier": "heavy",
+   "metric": "sitl_tsc5_width_over_ref",
+   "op": "between",
+   "value": [
+    0.8,
+    1.25
+   ],
+   "severity": "warn",
+   "desc": "45 deg pop-up width within 25 % of the reference",
+   "actual": null,
+   "result": "n/a"
+  }
+ ]
+}

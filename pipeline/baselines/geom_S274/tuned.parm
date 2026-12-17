@@ -1,0 +1,20 @@
+# STATUS: tuning_ok=FALSE - NOT A VALID DESIGN, DO NOT FLY: rate loop tuning found no design meeting PM>=55/GM>=9/bw<=0.4*servo; servo too slow for this airframe | roll attitude loop: no K meets margins | height-pitch damping pass: pitch-rate P x1.3, K_TH x1.00 -> closed-loop zeta 0.182 -> 0.205 (min over plants); margins spent: rate PM 60/GM 6.8 dB, attitude PM 60/GM 9.1 dB (design rule 55/9 relaxed to the 45/6.5 gate level; rate-loop bandwidth capped at 0.65 x servo bandwidth) | Dyad point (10 m/s, h/c 0.2): closed-loop height-pitch damping 0.212 (baseline gains 0.087) < 0.30: not reachable inside the gate margins (PM>=45, GM>=6.5 dB) and the rate-loop bandwidth cap with the current servo (dyad) and 20 ms controller frame; levers: faster control frame (100 Hz rate loop / Lua gave ~0.28 in a sensitivity run), more tail Mq (area/arm), or >= 12.5 m/s while in ground effect | time-domain unstable: tuned_hc0p5 roll=false height=true | time-domain unstable: tuned_hc0p3 roll=false height=true | time-domain unstable: tuned_hc0p2 roll=false height=true | time-domain unstable: tuned_v10_hc0p2 roll=false height=true | time-domain unstable: tuned_cruise85mm roll=false height=true | time-domain validation unstable on at least one h/c plant with these gains
+# ArduPilot rate-loop parameters tuned by the Snoopy pipeline (rate PID units: rad/s in, notional-rad out with 45 deg = full scale (AP_FW_Controller); needs SCALING_SPEED ~ cruise EAS; interim=no actuator model)
+RLL_RATE_FF 0.5407
+RLL_RATE_P 0.03927
+RLL_RATE_I 0.03927
+RLL_RATE_D 0
+RLL2SRV_TCONST 1
+PTCH_RATE_FF 0.45381
+PTCH_RATE_P 0.48875
+PTCH_RATE_I 1.9458
+PTCH_RATE_D 0.0046037
+PTCH2SRV_TCONST 0.2577
+# Lua (snoopy_popup.lua) height-hold / attitude / speed gains: set as SGT_* parameters
+SGT_K_PHI 1
+SGT_K_TH 3.8806
+SGT_K_H 0.53032
+SGT_K_GAM_GE 2
+SGT_I_GAM 0.5
+SGT_K_V 20
+SGT_I_V 10

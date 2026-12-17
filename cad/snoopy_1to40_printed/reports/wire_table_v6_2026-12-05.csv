@@ -1,0 +1,27 @@
+id,wire,awg,mm2,conductors,length_mm,I_cruise_A,I_burst_A,ampacity_chassis_A,v_drop_burst_V,v_drop_pct,connector,mass_g,x,y,z,waterproofing,check
+P1,Pack XT60 lead -> PAB battery pads (+/-),12,3.31,2,45,25,57,41,0.027,0.2,XT60 (pack side) / soldered at PAB pads,3.02,285,0,48,dry bay,"BURST>AMPACITY (<=60 s, <=0.2 m run)"
+P2,PAB battery pass-through -> ESC power pads (+/-),12,3.31,2,50,25,57,41,0.03,0.2,soldered both ends + heat-shrink,3.35,267,0,40,dry bay,"BURST>AMPACITY (<=60 s, <=0.2 m run)"
+P3,ESC M1 -> EDF-L phases (bow),18,0.823,3,160,7,17.6,16,0.118,0.9,ESC: solder; EDF end: 3.5 mm bullets (3 pr),4.49,215,-10,52,dry bay -> H1b dry,"BURST>AMPACITY (<=60 s, <=0.2 m run)"
+P4,ESC M2 -> EDF-R phases (bow),18,0.823,3,165,7,17.6,16,0.122,1.0,ESC: solder; EDF end: 3.5 mm bullets (3 pr),4.63,215,10,52,dry bay -> H1b dry,"BURST>AMPACITY (<=60 s, <=0.2 m run)"
+P5,ESC M3 -> CR2805 front rotor phases (tail nacelle),20,0.518,3,1050,4,11,11,0.769,6.1,ESC: solder; motor end: solder + shrink (no bullets: nacelle is wet),19.61,722.0,0.0,73.0,fin conduit + nacelle potting,OK
+P6,ESC M4 -> CR2805 rear rotor phases (tail nacelle),20,0.518,3,1050,4,11,11,0.769,6.1,ESC: solder; motor end: solder + shrink,19.61,722.0,0.0,73.0,fin conduit + nacelle potting,OK
+P7,"Pack lead (at PAB input pads) -> servo BEC VIN (+/-), Pololu D24V50F5",20,0.518,2,110,0.3,1.7,11,0.012,0.1,soldered both ends + heat-shrink (BEC has reverse-voltage protection),1.37,335,18,50,dry bay,OK
+B1,5 V servo BEC out -> servo bus tap at wing-root bay (V+/GND),22,0.326,2,420,0.4,2.8,7,0.125,2.5,soldered,3.4,560,0,45,servo bay is closed; dry,OK
+B2,5 V servo bus -> rudder + elevator servos (V+/GND),22,0.326,2,650,0.2,1.4,7,0.096,1.9,soldered; servo leads re-pinned to JR,5.26,900,0,120,fin: hatch + conduit,OK
+B3,"5.2 V PAB out -> RP1 (V+/GND, short; PAB rail no longer powers servos, FC regulator is the RP1 primary)",22,0.326,2,90,0.2,0.5,7,0.005,0.1,JST-GH pigtail,0.73,290,-15,50,dry bay,OK
+S1,"ARK FPV <-> ARK 4IN1 8-pin cable (VBAT, CURR, telem RX, CH1-4, GND) - vendor cable",28,0.081,8,60,0.05,0.1,1.4,0.003,0.1,JST-GH 8-pin both ends (vendor),0.62,267,0,36,dry bay,OK
+S2,FC PWM-EXTRA -> aileron + flap servos signal+GND twisted pairs,28,0.081,4,520,0.01,0.05,1.4,0.011,0.3,JST-SH 6-pin at FC; solder to JR leads,2.7,500,0,45,dry bay -> servo bay,OK
+S3,FC PWM-EXTRA -> rudder servo signal+GND twisted pair,28,0.081,2,860,0.01,0.05,1.4,0.018,0.6,JST-SH 6-pin (shared housing); solder to JR lead,2.23,722.0,0.0,73.0,fin conduit,OK
+S4,FC PWM-EXTRA -> elevator servo signal+GND twisted pair,28,0.081,2,1000,0.01,0.05,1.4,0.021,0.6,JST-SH 6-pin (shared housing); solder to JR lead,2.59,722.0,0.0,73.0,fin conduit,OK
+S5,"FC GPS port -> ARK SAM GPS MINI (5 V, TX, RX, SCL, SDA, GND) custom length",28,0.081,6,250,0.02,0.03,1.4,0.003,0.1,JST-GH 6-pin both ends,1.95,350,0,85,dry bay,OK
+S6,"FC RC port -> RP1 (5 V, TX, RX, GND), CRSF",28,0.081,4,70,0.1,0.15,1.4,0.004,0.1,JST-GH 4-pin at FC; RP1 pads soldered,0.36,285,-20,48,dry bay,OK
+I1,"I2C trunk: GPS-port splice -> ToF VL53L1X (SDA, SCL, 3V3, GND)",30,0.051,4,450,0.02,0.03,0.86,0.009,0.3,solder to splice board + JST-SH 4-pin at ToF,1.56,450,-25,40,wing-stub void is semi-dry: conformal coat,OK
+I2,"I2C branch: ToF -> wing-root connector -> AS5600 in port-float wand pod (SDA, SCL, 3V3, GND)",30,0.051,4,1000,0.01,0.02,0.86,0.014,0.4,JST-SH 4-pin at wing root (wings detach); pod end potted,3.46,640,280,20,wing root connector sealed; pod potted in 832C epoxy,OK
+I3,"PAB INA238 I2C (SDA, SCL) -> splice board",28,0.081,2,90,0.01,0.02,1.4,0.001,0.0,solder,0.23,290,0,48,dry bay,OK
+X1,3.5 mm bullet connectors: 6 pairs (EDF leads),,,,,,,,,,,3.3,200,0,50,,ESTIMATE 0.55 g/pair
+X2,"JST-GH/SH housings + crimps (8-pin x2, 6-pin x3, 4-pin x3, SH 6-pin, SH 4-pin x3)",,,,,,,,,,,4.6,300,0,50,,ESTIMATE 0.2-0.45 g each
+X3,"Solder (60/40 ~1.2 g/joint-cluster x 14), heat-shrink, 2 mm adhesive-lined shrink at pass-throughs",,,,,,,,,,,3.2,600,0,40,,ESTIMATE
+X4,Hull pass-through glands / potting: wand pod + wing-root connector seal + fin conduit PTFE sleeve + nacelle potting (silicone/epoxy),,,,,,,,,,,4.0,700,0,60,,ESTIMATE
+X5,Wire ties / PETG clips / Kapton at stack,,,,,,,,,,,0.8,300,0,40,,ESTIMATE
+X6,Servo-bus reservoir cap 470 uF low-ESR 10 V at the servo bay (BEC output transients),,,,,,,,,,,1.0,700,0,45,,ESTIMATE
+X7,BEC PETG pad + VHB/foam tape on the +y hull wall,,,,,,,,,,,1.0,365,34,50,,ESTIMATE

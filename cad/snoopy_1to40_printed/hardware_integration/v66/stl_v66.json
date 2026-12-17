@@ -1,0 +1,348 @@
+{
+ "PRINT_spar_joiner_12deg_v66": {
+  "stl": "snoopy_1to40_PRINT_spar_joiner_12deg_PRINT_base-down_centered_v66.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "watertight": true,
+  "volume_cm3": 21.711,
+  "brep_vol_cm3": 21.701,
+  "faces": 39732,
+  "extents": [
+   23.19,
+   95.16,
+   20.66
+  ],
+  "bodies": 1,
+  "s": 0.4
+ },
+ "H3a_wing_stub_v66": {
+  "stl": "snoopy_1to40_H3a_wing_stub_PRINT_fwd-joint-down_centered_v66.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "watertight": true,
+  "volume_cm3": 89.337,
+  "brep_vol_cm3": 89.331,
+  "faces": 249580,
+  "extents": [
+   139.69,
+   99.25,
+   117.0
+  ],
+  "bodies": 1,
+  "s": 3.9
+ },
+ "H5a_fin_socket_v66": {
+  "stl": "snoopy_1to40_H5a_fin_socket_PRINT_fwd-joint-down_centered_v66.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 80.567,
+  "brep_vol_cm3": 79.851,
+  "faces": 11344,
+  "extents": [
+   119.46,
+   86.06,
+   170.0
+  ],
+  "bodies": 1,
+  "sealed_cells": 0,
+  "accepted": true,
+  "s": 5.3
+ },
+ "T0_fin_lower_v66": {
+  "stl": "snoopy_1to40_T0_fin_lower_PRINT_base-down_centered_v66.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 36.909,
+  "brep_vol_cm3": 36.91,
+  "faces": 6250,
+  "extents": [
+   240.3,
+   21.59,
+   83.51
+  ],
+  "bodies": 7,
+  "sealed_cells": 6,
+  "accepted": true,
+  "s": 8.0
+ },
+ "T0b_stub_pylon_v66": {
+  "stl": "snoopy_1to40_T0b_stub_pylon_PRINT_base-down_centered_v66.stl",
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "route": "occ 0.005+fill_holes",
+  "watertight": true,
+  "volume_cm3": 26.215,
+  "brep_vol_cm3": 26.152,
+  "faces": 129042,
+  "extents": [
+   206.03,
+   36.0,
+   31.6
+  ],
+  "bodies": 3,
+  "sealed_cells": 2,
+  "accepted": true,
+  "s": 48.2
+ },
+ "T0c_nacelle_cr2805_v66": {
+  "stl": "snoopy_1to40_T0c_nacelle_cr2805_PRINT_fwd-joint-down_centered_v66.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "route": "occ 0.005",
+  "watertight": true,
+  "volume_cm3": 27.997,
+  "brep_vol_cm3": 28.007,
+  "faces": 15794,
+  "extents": [
+   38.25,
+   41.25,
+   187.95
+  ],
+  "bodies": 3,
+  "sealed_cells": 2,
+  "accepted": true,
+  "s": 6.1
+ },
+ "H3b_wing_stub_v66": {
+  "stl": "snoopy_1to40_H3b_wing_stub_PRINT_fwd-joint-down_centered_v66.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 90.111,
+  "brep_vol_cm3": 90.199,
+  "faces": 11924,
+  "extents": [
+   139.12,
+   99.25,
+   117.0
+  ],
+  "bodies": 5,
+  "sealed_cells": 4,
+  "accepted": true,
+  "s": 5.2
+ },
+ "H4a_servo_bay_v66": {
+  "stl": "snoopy_1to40_H4a_servo_bay_PRINT_fwd-joint-down_centered_v66.stl",
+  "up": [
+   1,
+   0,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 88.356,
+  "brep_vol_cm3": 88.357,
+  "faces": 15866,
+  "extents": [
+   139.12,
+   99.25,
+   115.0
+  ],
+  "bodies": 1,
+  "sealed_cells": 0,
+  "accepted": true,
+  "s": 6.7
+ },
+ "W2L_wing_outboard_v66": {
+  "stl": "snoopy_1to40_W2L_wing_outboard_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 105.281,
+  "brep_vol_cm3": 105.284,
+  "faces": 14324,
+  "extents": [
+   223.04,
+   33.13,
+   248.0
+  ],
+  "bodies": 17,
+  "sealed_cells": 16,
+  "accepted": true,
+  "s": 8.9
+ },
+ "W1L_wing_inboard_v66": {
+  "stl": "snoopy_1to40_W1L_wing_inboard_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 160.805,
+  "brep_vol_cm3": 160.805,
+  "faces": 14364,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 24,
+  "sealed_cells": 23,
+  "accepted": true,
+  "s": 10.5
+ },
+ "W1R_wing_inboard_v66": {
+  "stl": "snoopy_1to40_W1R_wing_inboard_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 161.147,
+  "brep_vol_cm3": 161.148,
+  "faces": 11814,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 28,
+  "sealed_cells": 27,
+  "accepted": true,
+  "s": 9.7
+ },
+ "W1L_wing_inboard_v66_b1": {
+  "stl": "snoopy_1to40_W1L_wing_inboard_b1_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 146.306,
+  "brep_vol_cm3": 146.302,
+  "faces": 11706,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 29,
+  "sealed_cells": 28,
+  "accepted": true,
+  "s": 9.9
+ },
+ "W1L_wing_inboard_v66_b2": {
+  "stl": "snoopy_1to40_W1L_wing_inboard_b2_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 146.63,
+  "brep_vol_cm3": 146.625,
+  "faces": 11758,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 29,
+  "sealed_cells": 28,
+  "accepted": true,
+  "s": 10.1
+ },
+ "W1L_wing_inboard_v66_c1": {
+  "stl": "snoopy_1to40_W1L_wing_inboard_c1_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 147.193,
+  "brep_vol_cm3": 147.189,
+  "faces": 11886,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 29,
+  "sealed_cells": 28,
+  "accepted": true,
+  "s": 10.8
+ },
+ "W1L_wing_inboard_v66_c2": {
+  "stl": "snoopy_1to40_W1L_wing_inboard_c2_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 147.328,
+  "brep_vol_cm3": 147.325,
+  "faces": 11930,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 29,
+  "sealed_cells": 28,
+  "accepted": true,
+  "s": 10.5
+ },
+ "W1L_wing_inboard_v66_c3": {
+  "stl": "snoopy_1to40_W1L_wing_inboard_c3_PRINT_root-down_centered_v66.stl",
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "route": "occ 0.02",
+  "watertight": true,
+  "volume_cm3": 161.148,
+  "brep_vol_cm3": 161.148,
+  "faces": 11846,
+  "extents": [
+   289.87,
+   39.22,
+   226.12
+  ],
+  "bodies": 28,
+  "sealed_cells": 27,
+  "accepted": true,
+  "s": 10.6
+ }
+}
